@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "fits_verified": 6,
+  "evaluations_verified": 12,
+  "predict_checks": 384,
+  "methods": "Independent source/role checks, training-statistic recomputation, unique-score threshold aggregation, rank-based AP/AUC integration, set-based event counts and saved-model prediction checks. No classifier refit.",
+  "summary_sha256": "7280c5e186ce17b0410f39aeae3178157f39e59518cb7d8e304ec4804b66eee8",
+  "fits": [
+    {
+      "key": "train_A_values",
+      "source_only_fit_and_validation": true,
+      "training_only_preprocessing_reproduced": true,
+      "patient_splits_disjoint": true,
+      "validation_budget_threshold_reproduced": true,
+      "both_confirmation_row_sets_exact": true,
+      "metrics_and_event_captures_reproduced": true,
+      "saved_model_predictions_checked": 64
+    },
+    {
+      "key": "train_A_observation",
+      "source_only_fit_and_validation": true,
+      "training_only_preprocessing_reproduced": true,
+      "patient_splits_disjoint": true,
+      "validation_budget_threshold_reproduced": true,
+      "both_confirmation_row_sets_exact": true,
+      "metrics_and_event_captures_reproduced": true,
+      "saved_model_predictions_checked": 64
+    },
+    {
+      "key": "train_A_combined",
+      "source_only_fit_and_validation": true,
+      "training_only_preprocessing_reproduced": true,
+      "patient_splits_disjoint": true,
+      "validation_budget_threshold_reproduced": true,
+      "both_confirmation_row_sets_exact": true,
+      "metrics_and_event_captures_reproduced": true,
+      "saved_model_predictions_checked": 64
+    },
+    {
+      "key": "train_B_values",
+      "source_only_fit_and_validation": true,
+      "training_only_preprocessing_reproduced": true,
+      "patient_splits_disjoint": true,
+      "validation_budget_threshold_reproduced": true,
+      "both_confirmation_row_sets_exact": true,
+      "metrics_and_event_captures_reproduced": true,
+      "saved_model_predictions_checked": 64
+    },
+    {
+      "key": "train_B_observation",
+      "source_only_fit_and_validation": true,
+      "training_only_preprocessing_reproduced": true,
+      "patient_splits_disjoint": true,
+      "validation_budget_threshold_reproduced": true,
+      "both_confirmation_row_sets_exact": true,
+      "metrics_and_event_captures_reproduced": true,
+      "saved_model_predictions_checked": 64
+    },
+    {
+      "key": "train_B_combined",
+      "source_only_fit_and_validation": true,
+      "training_only_preprocessing_reproduced": true,
+      "patient_splits_disjoint": true,
+      "validation_budget_threshold_reproduced": true,
+      "both_confirmation_row_sets_exact": true,
+      "metrics_and_event_captures_reproduced": true,
+      "saved_model_predictions_checked": 64
+    }
+  ]
+}

@@ -1,0 +1,2126 @@
+[
+  {
+    "fold": 0,
+    "thresholds": {
+      "clock_xgboost": 0.7818406820297241,
+      "simple_time_lactate": 0.0636702003550596
+    },
+    "fitting_rows": 250000,
+    "calibration_patients": 3720,
+    "held_patients": 9303,
+    "evaluation": [
+      {
+        "source": "all",
+        "clock_stratum": "all",
+        "hours": 303273,
+        "patients": 9303,
+        "positive_hours": 3237,
+        "prevalence": 0.010673551552561554,
+        "models": {
+          "clock_xgboost": {
+            "n": 303273,
+            "positive": 3237,
+            "negative": 300036,
+            "confusion": {
+              "tn": 291627,
+              "fp": 8409,
+              "fn": 2515,
+              "tp": 722
+            },
+            "metrics": {
+              "prevalence": 0.010673551552561554,
+              "precision": 0.0790712955864637,
+              "recall": 0.22304603027494593,
+              "specificity": 0.9719733631964165,
+              "f1": 0.1167529107373868,
+              "accuracy": 0.9639796486993567,
+              "roc_auc": 0.7892974643063428,
+              "average_precision": 0.05285048995163219,
+              "pr_auc_trapezoid": 0.052690924405007056,
+              "predicted_positive_fraction": 0.030108186353549442,
+              "false_positive_per_1000_negative_hours": 28.02663680358357
+            }
+          },
+          "simple_time_lactate": {
+            "n": 303273,
+            "positive": 3237,
+            "negative": 300036,
+            "confusion": {
+              "tn": 284737,
+              "fp": 15299,
+              "fn": 2092,
+              "tp": 1145
+            },
+            "metrics": {
+              "prevalence": 0.010673551552561554,
+              "precision": 0.06963026027730479,
+              "recall": 0.3537225826382453,
+              "specificity": 0.9490094521990694,
+              "f1": 0.11635587622580154,
+              "accuracy": 0.942655627108249,
+              "roc_auc": 0.7286706596135248,
+              "average_precision": 0.04057609331074182,
+              "pr_auc_trapezoid": 0.06339822459225349,
+              "predicted_positive_fraction": 0.05422177378137849,
+              "false_positive_per_1000_negative_hours": 50.99054780093056
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "1_24",
+        "hours": 193576,
+        "patients": 9303,
+        "positive_hours": 1140,
+        "prevalence": 0.005889159813199984,
+        "models": {
+          "clock_xgboost": {
+            "n": 193576,
+            "positive": 1140,
+            "negative": 192436,
+            "confusion": {
+              "tn": 192257,
+              "fp": 179,
+              "fn": 1132,
+              "tp": 8
+            },
+            "metrics": {
+              "prevalence": 0.005889159813199984,
+              "precision": 0.0427807486631016,
+              "recall": 0.007017543859649123,
+              "specificity": 0.9990698206156852,
+              "f1": 0.012057272042200452,
+              "accuracy": 0.99322746621482,
+              "roc_auc": 0.6899953568522941,
+              "average_precision": 0.01361092382476841,
+              "pr_auc_trapezoid": 0.01351135909162604,
+              "predicted_positive_fraction": 0.0009660288465512253,
+              "false_positive_per_1000_negative_hours": 0.9301793843147852
+            }
+          },
+          "simple_time_lactate": {
+            "n": 193576,
+            "positive": 1140,
+            "negative": 192436,
+            "confusion": {
+              "tn": 192436,
+              "fp": 0,
+              "fn": 1140,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.005889159813199984,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9941108401868001,
+              "roc_auc": 0.5594180366368331,
+              "average_precision": 0.007037919284847396,
+              "pr_auc_trapezoid": 0.03824685801475221,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "25_48",
+        "hours": 88088,
+        "patients": 6084,
+        "positive_hours": 683,
+        "prevalence": 0.007753610026337299,
+        "models": {
+          "clock_xgboost": {
+            "n": 88088,
+            "positive": 683,
+            "negative": 87405,
+            "confusion": {
+              "tn": 87383,
+              "fp": 22,
+              "fn": 683,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.007753610026337299,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 0.9997482981522796,
+              "f1": 0.0,
+              "accuracy": 0.9919966397239125,
+              "roc_auc": 0.7223282454416312,
+              "average_precision": 0.019892684920173327,
+              "pr_auc_trapezoid": 0.019723284785109624,
+              "predicted_positive_fraction": 0.00024975024975024975,
+              "false_positive_per_1000_negative_hours": 0.2517018477203821
+            }
+          },
+          "simple_time_lactate": {
+            "n": 88088,
+            "positive": 683,
+            "negative": 87405,
+            "confusion": {
+              "tn": 87405,
+              "fp": 0,
+              "fn": 683,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.007753610026337299,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9922463899736627,
+              "roc_auc": 0.5901249070000535,
+              "average_precision": 0.009826623968092741,
+              "pr_auc_trapezoid": 0.27770940624237656,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "49_plus",
+        "hours": 21609,
+        "patients": 924,
+        "positive_hours": 1414,
+        "prevalence": 0.06543569808875932,
+        "models": {
+          "clock_xgboost": {
+            "n": 21609,
+            "positive": 1414,
+            "negative": 20195,
+            "confusion": {
+              "tn": 11987,
+              "fp": 8208,
+              "fn": 700,
+              "tp": 714
+            },
+            "metrics": {
+              "prevalence": 0.06543569808875932,
+              "precision": 0.08002689979825152,
+              "recall": 0.504950495049505,
+              "specificity": 0.5935627630601634,
+              "f1": 0.13815789473684212,
+              "accuracy": 0.5877643574436577,
+              "roc_auc": 0.5691102451241834,
+              "average_precision": 0.08575328904087651,
+              "pr_auc_trapezoid": 0.08538328458915403,
+              "predicted_positive_fraction": 0.4128835207552409,
+              "false_positive_per_1000_negative_hours": 406.43723693983657
+            }
+          },
+          "simple_time_lactate": {
+            "n": 21609,
+            "positive": 1414,
+            "negative": 20195,
+            "confusion": {
+              "tn": 4896,
+              "fp": 15299,
+              "fn": 269,
+              "tp": 1145
+            },
+            "metrics": {
+              "prevalence": 0.06543569808875932,
+              "precision": 0.06963026027730479,
+              "recall": 0.8097595473833098,
+              "specificity": 0.242436246595692,
+              "f1": 0.12823384477545077,
+              "accuracy": 0.2795594428247489,
+              "roc_auc": 0.5187693153002917,
+              "average_precision": 0.06703881620302742,
+              "pr_auc_trapezoid": 0.1147259981722621,
+              "predicted_positive_fraction": 0.760979221620621,
+              "false_positive_per_1000_negative_hours": 757.563753404308
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "all",
+        "hours": 153747,
+        "patients": 4694,
+        "positive_hours": 2074,
+        "prevalence": 0.013489694107852512,
+        "models": {
+          "clock_xgboost": {
+            "n": 153747,
+            "positive": 2074,
+            "negative": 151673,
+            "confusion": {
+              "tn": 145922,
+              "fp": 5751,
+              "fn": 1581,
+              "tp": 493
+            },
+            "metrics": {
+              "prevalence": 0.013489694107852512,
+              "precision": 0.07895579756566304,
+              "recall": 0.23770491803278687,
+              "specificity": 0.9620829020326623,
+              "f1": 0.11853811012262563,
+              "accuracy": 0.9523112646100411,
+              "roc_auc": 0.783222947446176,
+              "average_precision": 0.05687074711897061,
+              "pr_auc_trapezoid": 0.056617998080891116,
+              "predicted_positive_fraction": 0.04061217454649522,
+              "false_positive_per_1000_negative_hours": 37.917097967337625
+            }
+          },
+          "simple_time_lactate": {
+            "n": 153747,
+            "positive": 2074,
+            "negative": 151673,
+            "confusion": {
+              "tn": 143590,
+              "fp": 8083,
+              "fn": 1339,
+              "tp": 735
+            },
+            "metrics": {
+              "prevalence": 0.013489694107852512,
+              "precision": 0.08335223406668178,
+              "recall": 0.3543876567020251,
+              "specificity": 0.9467077198974109,
+              "f1": 0.13496143958868895,
+              "accuracy": 0.9387175034309613,
+              "roc_auc": 0.7223312840435968,
+              "average_precision": 0.051531473549790666,
+              "pr_auc_trapezoid": 0.07466392025271157,
+              "predicted_positive_fraction": 0.05735396463020417,
+              "false_positive_per_1000_negative_hours": 53.292280102589125
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "1_24",
+        "hours": 98605,
+        "patients": 4694,
+        "positive_hours": 773,
+        "prevalence": 0.007839359058871254,
+        "models": {
+          "clock_xgboost": {
+            "n": 98605,
+            "positive": 773,
+            "negative": 97832,
+            "confusion": {
+              "tn": 97670,
+              "fp": 162,
+              "fn": 765,
+              "tp": 8
+            },
+            "metrics": {
+              "prevalence": 0.007839359058871254,
+              "precision": 0.047058823529411764,
+              "recall": 0.01034928848641656,
+              "specificity": 0.9983441000899501,
+              "f1": 0.016967126193001062,
+              "accuracy": 0.9905988540134881,
+              "roc_auc": 0.6871291461762947,
+              "average_precision": 0.017132947051459645,
+              "pr_auc_trapezoid": 0.016967679856501786,
+              "predicted_positive_fraction": 0.0017240505045383093,
+              "false_positive_per_1000_negative_hours": 1.6558999100498815
+            }
+          },
+          "simple_time_lactate": {
+            "n": 98605,
+            "positive": 773,
+            "negative": 97832,
+            "confusion": {
+              "tn": 97832,
+              "fp": 0,
+              "fn": 773,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.007839359058871254,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9921606409411288,
+              "roc_auc": 0.5721876478694581,
+              "average_precision": 0.009740452376379178,
+              "pr_auc_trapezoid": 0.048604271096018586,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "25_48",
+        "hours": 44529,
+        "patients": 3117,
+        "positive_hours": 436,
+        "prevalence": 0.009791371914931842,
+        "models": {
+          "clock_xgboost": {
+            "n": 44529,
+            "positive": 436,
+            "negative": 44093,
+            "confusion": {
+              "tn": 44076,
+              "fp": 17,
+              "fn": 436,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.009791371914931842,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 0.9996144512734447,
+              "f1": 0.0,
+              "accuracy": 0.9898268544094859,
+              "roc_auc": 0.7291748029654586,
+              "average_precision": 0.026715851138997094,
+              "pr_auc_trapezoid": 0.026393421121210982,
+              "predicted_positive_fraction": 0.00038177367558220484,
+              "false_positive_per_1000_negative_hours": 0.38554872655523553
+            }
+          },
+          "simple_time_lactate": {
+            "n": 44529,
+            "positive": 436,
+            "negative": 44093,
+            "confusion": {
+              "tn": 44093,
+              "fp": 0,
+              "fn": 436,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.009791371914931842,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9902086280850682,
+              "roc_auc": 0.5686793000282764,
+              "average_precision": 0.011539457186868638,
+              "pr_auc_trapezoid": 0.2940763520545564,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "49_plus",
+        "hours": 10613,
+        "patients": 466,
+        "positive_hours": 865,
+        "prevalence": 0.08150381607462547,
+        "models": {
+          "clock_xgboost": {
+            "n": 10613,
+            "positive": 865,
+            "negative": 9748,
+            "confusion": {
+              "tn": 4176,
+              "fp": 5572,
+              "fn": 380,
+              "tp": 485
+            },
+            "metrics": {
+              "prevalence": 0.08150381607462547,
+              "precision": 0.08007264322271751,
+              "recall": 0.5606936416184971,
+              "specificity": 0.428395568321707,
+              "f1": 0.1401329095637099,
+              "accuracy": 0.4391783661547159,
+              "roc_auc": 0.5017385513791476,
+              "average_precision": 0.08883214311214724,
+              "pr_auc_trapezoid": 0.08823408068622836,
+              "predicted_positive_fraction": 0.5707151606520305,
+              "false_positive_per_1000_negative_hours": 571.6044316782929
+            }
+          },
+          "simple_time_lactate": {
+            "n": 10613,
+            "positive": 865,
+            "negative": 9748,
+            "confusion": {
+              "tn": 1665,
+              "fp": 8083,
+              "fn": 130,
+              "tp": 735
+            },
+            "metrics": {
+              "prevalence": 0.08150381607462547,
+              "precision": 0.08335223406668178,
+              "recall": 0.8497109826589595,
+              "specificity": 0.1708042675420599,
+              "f1": 0.1518124548177218,
+              "accuracy": 0.22613775558277585,
+              "roc_auc": 0.531183393777529,
+              "average_precision": 0.08932749623508528,
+              "pr_auc_trapezoid": 0.1383386405300352,
+              "predicted_positive_fraction": 0.8308678036370489,
+              "false_positive_per_1000_negative_hours": 829.19573245794
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "all",
+        "hours": 149526,
+        "patients": 4609,
+        "positive_hours": 1163,
+        "prevalence": 0.0077779115337800785,
+        "models": {
+          "clock_xgboost": {
+            "n": 149526,
+            "positive": 1163,
+            "negative": 148363,
+            "confusion": {
+              "tn": 145705,
+              "fp": 2658,
+              "fn": 934,
+              "tp": 229
+            },
+            "metrics": {
+              "prevalence": 0.0077779115337800785,
+              "precision": 0.07932109456182888,
+              "recall": 0.19690455717970765,
+              "specificity": 0.9820844819800085,
+              "f1": 0.11308641975308642,
+              "accuracy": 0.9759774219868117,
+              "roc_auc": 0.7806735135336444,
+              "average_precision": 0.04718432151375651,
+              "pr_auc_trapezoid": 0.046757826538672616,
+              "predicted_positive_fraction": 0.01930767893209208,
+              "false_positive_per_1000_negative_hours": 17.915518019991506
+            }
+          },
+          "simple_time_lactate": {
+            "n": 149526,
+            "positive": 1163,
+            "negative": 148363,
+            "confusion": {
+              "tn": 141147,
+              "fp": 7216,
+              "fn": 753,
+              "tp": 410
+            },
+            "metrics": {
+              "prevalence": 0.0077779115337800785,
+              "precision": 0.053763440860215055,
+              "recall": 0.352536543422184,
+              "specificity": 0.9513625364814677,
+              "f1": 0.09329844123335988,
+              "accuracy": 0.9467049208833246,
+              "roc_auc": 0.7278979025028368,
+              "average_precision": 0.030574846433674058,
+              "pr_auc_trapezoid": 0.05491136919621615,
+              "predicted_positive_fraction": 0.05100116367722002,
+              "false_positive_per_1000_negative_hours": 48.63746351853225
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "1_24",
+        "hours": 94971,
+        "patients": 4609,
+        "positive_hours": 367,
+        "prevalence": 0.00386433753461583,
+        "models": {
+          "clock_xgboost": {
+            "n": 94971,
+            "positive": 367,
+            "negative": 94604,
+            "confusion": {
+              "tn": 94587,
+              "fp": 17,
+              "fn": 367,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.00386433753461583,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 0.999820303581244,
+              "f1": 0.0,
+              "accuracy": 0.9959566604542439,
+              "roc_auc": 0.6468440740850402,
+              "average_precision": 0.006732479922238998,
+              "pr_auc_trapezoid": 0.006650294840040879,
+              "predicted_positive_fraction": 0.0001790020111402428,
+              "false_positive_per_1000_negative_hours": 0.17969641875607797
+            }
+          },
+          "simple_time_lactate": {
+            "n": 94971,
+            "positive": 367,
+            "negative": 94604,
+            "confusion": {
+              "tn": 94604,
+              "fp": 0,
+              "fn": 367,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.00386433753461583,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9961356624653842,
+              "roc_auc": 0.5058635785342187,
+              "average_precision": 0.00389280023028019,
+              "pr_auc_trapezoid": 0.018855350206429106,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "25_48",
+        "hours": 43559,
+        "patients": 2967,
+        "positive_hours": 247,
+        "prevalence": 0.005670469937326385,
+        "models": {
+          "clock_xgboost": {
+            "n": 43559,
+            "positive": 247,
+            "negative": 43312,
+            "confusion": {
+              "tn": 43307,
+              "fp": 5,
+              "fn": 247,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.005670469937326385,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 0.9998845585519025,
+              "f1": 0.0,
+              "accuracy": 0.994214743221837,
+              "roc_auc": 0.6883656239110179,
+              "average_precision": 0.01074397010234145,
+              "pr_auc_trapezoid": 0.01060791224964194,
+              "predicted_positive_fraction": 0.00011478684083656649,
+              "false_positive_per_1000_negative_hours": 0.11544144809752493
+            }
+          },
+          "simple_time_lactate": {
+            "n": 43559,
+            "positive": 247,
+            "negative": 43312,
+            "confusion": {
+              "tn": 43312,
+              "fp": 0,
+              "fn": 247,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.005670469937326385,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9943295300626737,
+              "roc_auc": 0.6004371445151196,
+              "average_precision": 0.007593775064077581,
+              "pr_auc_trapezoid": 0.24918740913065404,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "49_plus",
+        "hours": 10996,
+        "patients": 458,
+        "positive_hours": 549,
+        "prevalence": 0.049927246271371406,
+        "models": {
+          "clock_xgboost": {
+            "n": 10996,
+            "positive": 549,
+            "negative": 10447,
+            "confusion": {
+              "tn": 7811,
+              "fp": 2636,
+              "fn": 320,
+              "tp": 229
+            },
+            "metrics": {
+              "prevalence": 0.049927246271371406,
+              "precision": 0.07993019197207679,
+              "recall": 0.41712204007285975,
+              "specificity": 0.7476787594524744,
+              "f1": 0.1341534856473345,
+              "accuracy": 0.7311749727173518,
+              "roc_auc": 0.6039654929217703,
+              "average_precision": 0.08138275589581814,
+              "pr_auc_trapezoid": 0.08046944363745007,
+              "predicted_positive_fraction": 0.26054929065114585,
+              "false_positive_per_1000_negative_hours": 252.3212405475256
+            }
+          },
+          "simple_time_lactate": {
+            "n": 10996,
+            "positive": 549,
+            "negative": 10447,
+            "confusion": {
+              "tn": 3231,
+              "fp": 7216,
+              "fn": 139,
+              "tp": 410
+            },
+            "metrics": {
+              "prevalence": 0.049927246271371406,
+              "precision": 0.053763440860215055,
+              "recall": 0.7468123861566485,
+              "specificity": 0.30927539006413324,
+              "f1": 0.10030581039755351,
+              "accuracy": 0.33112040742088034,
+              "roc_auc": 0.500354552243321,
+              "average_precision": 0.04853311705249778,
+              "pr_auc_trapezoid": 0.09738598517421668,
+              "predicted_positive_fraction": 0.6935249181520553,
+              "false_positive_per_1000_negative_hours": 690.7246099358667
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "thresholds": {
+      "clock_xgboost": 0.6738615036010742,
+      "simple_time_lactate": 0.03901422708618331
+    },
+    "fitting_rows": 250000,
+    "calibration_patients": 3720,
+    "held_patients": 9300,
+    "evaluation": [
+      {
+        "source": "all",
+        "clock_stratum": "all",
+        "hours": 307804,
+        "patients": 9300,
+        "positive_hours": 3218,
+        "prevalence": 0.010454704942106015,
+        "models": {
+          "clock_xgboost": {
+            "n": 307804,
+            "positive": 3218,
+            "negative": 304586,
+            "confusion": {
+              "tn": 287247,
+              "fp": 17339,
+              "fn": 2001,
+              "tp": 1217
+            },
+            "metrics": {
+              "prevalence": 0.010454704942106015,
+              "precision": 0.0655852554429834,
+              "recall": 0.3781852082038533,
+              "specificity": 0.9430735490140716,
+              "f1": 0.11178469734545789,
+              "accuracy": 0.9371678080856649,
+              "roc_auc": 0.7913813042673616,
+              "average_precision": 0.052859528450382644,
+              "pr_auc_trapezoid": 0.052772615093876846,
+              "predicted_positive_fraction": 0.06028511650270952,
+              "false_positive_per_1000_negative_hours": 56.92645098592844
+            }
+          },
+          "simple_time_lactate": {
+            "n": 307804,
+            "positive": 3218,
+            "negative": 304586,
+            "confusion": {
+              "tn": 281948,
+              "fp": 22638,
+              "fn": 1728,
+              "tp": 1490
+            },
+            "metrics": {
+              "prevalence": 0.010454704942106015,
+              "precision": 0.061753978779840846,
+              "recall": 0.4630205096333126,
+              "specificity": 0.9256761637107418,
+              "f1": 0.10897389014846778,
+              "accuracy": 0.9208392353575652,
+              "roc_auc": 0.7505150033257708,
+              "average_precision": 0.04232502102084468,
+              "pr_auc_trapezoid": 0.10263438654155721,
+              "predicted_positive_fraction": 0.07838754532104845,
+              "false_positive_per_1000_negative_hours": 74.32383628925821
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "1_24",
+        "hours": 193769,
+        "patients": 9300,
+        "positive_hours": 1129,
+        "prevalence": 0.005826525398799602,
+        "models": {
+          "clock_xgboost": {
+            "n": 193769,
+            "positive": 1129,
+            "negative": 192640,
+            "confusion": {
+              "tn": 191182,
+              "fp": 1458,
+              "fn": 1086,
+              "tp": 43
+            },
+            "metrics": {
+              "prevalence": 0.005826525398799602,
+              "precision": 0.028647568287808126,
+              "recall": 0.03808680248007086,
+              "specificity": 0.9924314784053156,
+              "f1": 0.03269961977186312,
+              "accuracy": 0.986870964911828,
+              "roc_auc": 0.699223504229333,
+              "average_precision": 0.014220100869437485,
+              "pr_auc_trapezoid": 0.014089320190699051,
+              "predicted_positive_fraction": 0.0077463371333907904,
+              "false_positive_per_1000_negative_hours": 7.568521594684386
+            }
+          },
+          "simple_time_lactate": {
+            "n": 193769,
+            "positive": 1129,
+            "negative": 192640,
+            "confusion": {
+              "tn": 192640,
+              "fp": 0,
+              "fn": 1129,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.005826525398799602,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9941734746012004,
+              "roc_auc": 0.6066345477247381,
+              "average_precision": 0.007647426970413924,
+              "pr_auc_trapezoid": 0.008149141118106574,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "25_48",
+        "hours": 89907,
+        "patients": 6138,
+        "positive_hours": 599,
+        "prevalence": 0.006662440076968423,
+        "models": {
+          "clock_xgboost": {
+            "n": 89907,
+            "positive": 599,
+            "negative": 89308,
+            "confusion": {
+              "tn": 88461,
+              "fp": 847,
+              "fn": 576,
+              "tp": 23
+            },
+            "metrics": {
+              "prevalence": 0.006662440076968423,
+              "precision": 0.026436781609195402,
+              "recall": 0.038397328881469114,
+              "specificity": 0.9905159672145832,
+              "f1": 0.031313818924438394,
+              "accuracy": 0.984172533840524,
+              "roc_auc": 0.6906441668019428,
+              "average_precision": 0.014602917322085778,
+              "pr_auc_trapezoid": 0.01449078097343123,
+              "predicted_positive_fraction": 0.009676665888084354,
+              "false_positive_per_1000_negative_hours": 9.48403278541676
+            }
+          },
+          "simple_time_lactate": {
+            "n": 89907,
+            "positive": 599,
+            "negative": 89308,
+            "confusion": {
+              "tn": 89308,
+              "fp": 0,
+              "fn": 599,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.006662440076968423,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9933375599230316,
+              "roc_auc": 0.6004561094605878,
+              "average_precision": 0.008723052263700076,
+              "pr_auc_trapezoid": 0.2879217670861536,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "49_plus",
+        "hours": 24128,
+        "patients": 1003,
+        "positive_hours": 1490,
+        "prevalence": 0.061753978779840846,
+        "models": {
+          "clock_xgboost": {
+            "n": 24128,
+            "positive": 1490,
+            "negative": 22638,
+            "confusion": {
+              "tn": 7604,
+              "fp": 15034,
+              "fn": 339,
+              "tp": 1151
+            },
+            "metrics": {
+              "prevalence": 0.061753978779840846,
+              "precision": 0.07111523015137473,
+              "recall": 0.77248322147651,
+              "specificity": 0.3358953971198869,
+              "f1": 0.13024045261669023,
+              "accuracy": 0.3628564323607427,
+              "roc_auc": 0.5936190470261146,
+              "average_precision": 0.08381909186696862,
+              "pr_auc_trapezoid": 0.08363337461760663,
+              "predicted_positive_fraction": 0.6707974137931034,
+              "false_positive_per_1000_negative_hours": 664.1046028801131
+            }
+          },
+          "simple_time_lactate": {
+            "n": 24128,
+            "positive": 1490,
+            "negative": 22638,
+            "confusion": {
+              "tn": 0,
+              "fp": 22638,
+              "fn": 0,
+              "tp": 1490
+            },
+            "metrics": {
+              "prevalence": 0.061753978779840846,
+              "precision": 0.061753978779840846,
+              "recall": 1.0,
+              "specificity": 0.0,
+              "f1": 0.11632445936450933,
+              "accuracy": 0.061753978779840846,
+              "roc_auc": 0.5397299249168855,
+              "average_precision": 0.06802005433763597,
+              "pr_auc_trapezoid": 0.1945450708601913,
+              "predicted_positive_fraction": 1.0,
+              "false_positive_per_1000_negative_hours": 1000.0
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "all",
+        "hours": 155518,
+        "patients": 4693,
+        "positive_hours": 2065,
+        "prevalence": 0.013278205738242519,
+        "models": {
+          "clock_xgboost": {
+            "n": 155518,
+            "positive": 2065,
+            "negative": 153453,
+            "confusion": {
+              "tn": 143615,
+              "fp": 9838,
+              "fn": 1223,
+              "tp": 842
+            },
+            "metrics": {
+              "prevalence": 0.013278205738242519,
+              "precision": 0.07883895131086142,
+              "recall": 0.40774818401937046,
+              "specificity": 0.9358891647605456,
+              "f1": 0.13213024715574737,
+              "accuracy": 0.928876400159467,
+              "roc_auc": 0.7927133559787825,
+              "average_precision": 0.06423036021440143,
+              "pr_auc_trapezoid": 0.06409105940834572,
+              "predicted_positive_fraction": 0.06867372265589836,
+              "false_positive_per_1000_negative_hours": 64.11083523945443
+            }
+          },
+          "simple_time_lactate": {
+            "n": 155518,
+            "positive": 2065,
+            "negative": 153453,
+            "confusion": {
+              "tn": 144138,
+              "fp": 9315,
+              "fn": 1145,
+              "tp": 920
+            },
+            "metrics": {
+              "prevalence": 0.013278205738242519,
+              "precision": 0.0898876404494382,
+              "recall": 0.44552058111380144,
+              "specificity": 0.9392973744403824,
+              "f1": 0.14959349593495935,
+              "accuracy": 0.9327409045898224,
+              "roc_auc": 0.7470581120901923,
+              "average_precision": 0.05546661026941658,
+              "pr_auc_trapezoid": 0.11019782481640049,
+              "predicted_positive_fraction": 0.06581231754523592,
+              "false_positive_per_1000_negative_hours": 60.7026255596176
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "1_24",
+        "hours": 98752,
+        "patients": 4693,
+        "positive_hours": 797,
+        "prevalence": 0.008070722618276086,
+        "models": {
+          "clock_xgboost": {
+            "n": 98752,
+            "positive": 797,
+            "negative": 97955,
+            "confusion": {
+              "tn": 96562,
+              "fp": 1393,
+              "fn": 754,
+              "tp": 43
+            },
+            "metrics": {
+              "prevalence": 0.008070722618276086,
+              "precision": 0.029944289693593314,
+              "recall": 0.053952321204516936,
+              "specificity": 0.9857791843193303,
+              "f1": 0.03851321092700403,
+              "accuracy": 0.9782586681788723,
+              "roc_auc": 0.6829229000308504,
+              "average_precision": 0.017436465323772854,
+              "pr_auc_trapezoid": 0.017245810952667,
+              "predicted_positive_fraction": 0.01454147764095917,
+              "false_positive_per_1000_negative_hours": 14.220815680669695
+            }
+          },
+          "simple_time_lactate": {
+            "n": 98752,
+            "positive": 797,
+            "negative": 97955,
+            "confusion": {
+              "tn": 97955,
+              "fp": 0,
+              "fn": 797,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.008070722618276086,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9919292773817239,
+              "roc_auc": 0.6116627184005766,
+              "average_precision": 0.010675145546825627,
+              "pr_auc_trapezoid": 0.011293802408991672,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "25_48",
+        "hours": 46531,
+        "patients": 3179,
+        "positive_hours": 348,
+        "prevalence": 0.007478885044379016,
+        "models": {
+          "clock_xgboost": {
+            "n": 46531,
+            "positive": 348,
+            "negative": 46183,
+            "confusion": {
+              "tn": 45413,
+              "fp": 770,
+              "fn": 325,
+              "tp": 23
+            },
+            "metrics": {
+              "prevalence": 0.007478885044379016,
+              "precision": 0.029003783102143757,
+              "recall": 0.06609195402298851,
+              "specificity": 0.983327198319728,
+              "f1": 0.040315512708150744,
+              "accuracy": 0.9764673013689799,
+              "roc_auc": 0.744959706773727,
+              "average_precision": 0.01917399349035583,
+              "pr_auc_trapezoid": 0.01897581136476087,
+              "predicted_positive_fraction": 0.017042401839633792,
+              "false_positive_per_1000_negative_hours": 16.672801680271963
+            }
+          },
+          "simple_time_lactate": {
+            "n": 46531,
+            "positive": 348,
+            "negative": 46183,
+            "confusion": {
+              "tn": 46183,
+              "fp": 0,
+              "fn": 348,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.007478885044379016,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.992521114955621,
+              "roc_auc": 0.595421798985097,
+              "average_precision": 0.009509509757406564,
+              "pr_auc_trapezoid": 0.31997552536388113,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "49_plus",
+        "hours": 10235,
+        "patients": 507,
+        "positive_hours": 920,
+        "prevalence": 0.0898876404494382,
+        "models": {
+          "clock_xgboost": {
+            "n": 10235,
+            "positive": 920,
+            "negative": 9315,
+            "confusion": {
+              "tn": 1640,
+              "fp": 7675,
+              "fn": 144,
+              "tp": 776
+            },
+            "metrics": {
+              "prevalence": 0.0898876404494382,
+              "precision": 0.09182345284581707,
+              "recall": 0.8434782608695652,
+              "specificity": 0.1760601180891036,
+              "f1": 0.16561733006082596,
+              "accuracy": 0.23605276013678553,
+              "roc_auc": 0.5387337510793717,
+              "average_precision": 0.1025982939076544,
+              "pr_auc_trapezoid": 0.10229683953578689,
+              "predicted_positive_fraction": 0.8256961406936981,
+              "false_positive_per_1000_negative_hours": 823.9398819108964
+            }
+          },
+          "simple_time_lactate": {
+            "n": 10235,
+            "positive": 920,
+            "negative": 9315,
+            "confusion": {
+              "tn": 0,
+              "fp": 9315,
+              "fn": 0,
+              "tp": 920
+            },
+            "metrics": {
+              "prevalence": 0.0898876404494382,
+              "precision": 0.0898876404494382,
+              "recall": 1.0,
+              "specificity": 0.0,
+              "f1": 0.16494845360824742,
+              "accuracy": 0.0898876404494382,
+              "roc_auc": 0.5205190319494037,
+              "average_precision": 0.09309727709005691,
+              "pr_auc_trapezoid": 0.2100189297409094,
+              "predicted_positive_fraction": 1.0,
+              "false_positive_per_1000_negative_hours": 1000.0
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "all",
+        "hours": 152286,
+        "patients": 4607,
+        "positive_hours": 1153,
+        "prevalence": 0.00757128035407063,
+        "models": {
+          "clock_xgboost": {
+            "n": 152286,
+            "positive": 1153,
+            "negative": 151133,
+            "confusion": {
+              "tn": 143632,
+              "fp": 7501,
+              "fn": 778,
+              "tp": 375
+            },
+            "metrics": {
+              "prevalence": 0.00757128035407063,
+              "precision": 0.04761300152361605,
+              "recall": 0.32523850823937556,
+              "specificity": 0.9503682187212588,
+              "f1": 0.08306567726215527,
+              "accuracy": 0.9456351864255415,
+              "roc_auc": 0.7721588784119424,
+              "average_precision": 0.03509136490452993,
+              "pr_auc_trapezoid": 0.03474626182698701,
+              "predicted_positive_fraction": 0.051718477076028,
+              "false_positive_per_1000_negative_hours": 49.631781278741244
+            }
+          },
+          "simple_time_lactate": {
+            "n": 152286,
+            "positive": 1153,
+            "negative": 151133,
+            "confusion": {
+              "tn": 137810,
+              "fp": 13323,
+              "fn": 583,
+              "tp": 570
+            },
+            "metrics": {
+              "prevalence": 0.00757128035407063,
+              "precision": 0.04102785575469661,
+              "recall": 0.4943625325238508,
+              "specificity": 0.9118458576220945,
+              "f1": 0.07576764588594975,
+              "accuracy": 0.908684974324626,
+              "roc_auc": 0.7489376011200601,
+              "average_precision": 0.03150256770199723,
+              "pr_auc_trapezoid": 0.10216519281201915,
+              "predicted_positive_fraction": 0.09122965998187621,
+              "false_positive_per_1000_negative_hours": 88.15414237790556
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "1_24",
+        "hours": 95017,
+        "patients": 4607,
+        "positive_hours": 332,
+        "prevalence": 0.0034941115800330466,
+        "models": {
+          "clock_xgboost": {
+            "n": 95017,
+            "positive": 332,
+            "negative": 94685,
+            "confusion": {
+              "tn": 94620,
+              "fp": 65,
+              "fn": 332,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.0034941115800330466,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 0.999313513228072,
+              "f1": 0.0,
+              "accuracy": 0.9958218003094184,
+              "roc_auc": 0.6620980250939863,
+              "average_precision": 0.0065852213560633815,
+              "pr_auc_trapezoid": 0.006523947341484924,
+              "predicted_positive_fraction": 0.0006840881105486386,
+              "false_positive_per_1000_negative_hours": 0.6864867719279717
+            }
+          },
+          "simple_time_lactate": {
+            "n": 95017,
+            "positive": 332,
+            "negative": 94685,
+            "confusion": {
+              "tn": 94685,
+              "fp": 0,
+              "fn": 332,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.0034941115800330466,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9965058884199669,
+              "roc_auc": 0.5580989056293825,
+              "average_precision": 0.00396216438386261,
+              "pr_auc_trapezoid": 0.003961159217293684,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "25_48",
+        "hours": 43376,
+        "patients": 2959,
+        "positive_hours": 251,
+        "prevalence": 0.005786610106971598,
+        "models": {
+          "clock_xgboost": {
+            "n": 43376,
+            "positive": 251,
+            "negative": 43125,
+            "confusion": {
+              "tn": 43048,
+              "fp": 77,
+              "fn": 251,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.005786610106971598,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 0.9982144927536232,
+              "f1": 0.0,
+              "accuracy": 0.9924382146809295,
+              "roc_auc": 0.6188474623246145,
+              "average_precision": 0.00817413254074795,
+              "pr_auc_trapezoid": 0.008102672253946541,
+              "predicted_positive_fraction": 0.0017751752120988564,
+              "false_positive_per_1000_negative_hours": 1.7855072463768116
+            }
+          },
+          "simple_time_lactate": {
+            "n": 43376,
+            "positive": 251,
+            "negative": 43125,
+            "confusion": {
+              "tn": 43125,
+              "fp": 0,
+              "fn": 251,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.005786610106971598,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9942133898930284,
+              "roc_auc": 0.5957764305098446,
+              "average_precision": 0.007628522159675851,
+              "pr_auc_trapezoid": 0.24340919732963717,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "49_plus",
+        "hours": 13893,
+        "patients": 496,
+        "positive_hours": 570,
+        "prevalence": 0.04102785575469661,
+        "models": {
+          "clock_xgboost": {
+            "n": 13893,
+            "positive": 570,
+            "negative": 13323,
+            "confusion": {
+              "tn": 5964,
+              "fp": 7359,
+              "fn": 195,
+              "tp": 375
+            },
+            "metrics": {
+              "prevalence": 0.04102785575469661,
+              "precision": 0.04848719937936385,
+              "recall": 0.6578947368421053,
+              "specificity": 0.4476469263679351,
+              "f1": 0.09031791907514451,
+              "accuracy": 0.4562729432088102,
+              "roc_auc": 0.5844852128820888,
+              "average_precision": 0.05484479613464274,
+              "pr_auc_trapezoid": 0.05414971663288204,
+              "predicted_positive_fraction": 0.5566832217663572,
+              "false_positive_per_1000_negative_hours": 552.3530736320648
+            }
+          },
+          "simple_time_lactate": {
+            "n": 13893,
+            "positive": 570,
+            "negative": 13323,
+            "confusion": {
+              "tn": 0,
+              "fp": 13323,
+              "fn": 0,
+              "tp": 570
+            },
+            "metrics": {
+              "prevalence": 0.04102785575469661,
+              "precision": 0.04102785575469661,
+              "recall": 1.0,
+              "specificity": 0.0,
+              "f1": 0.07882182119892138,
+              "accuracy": 0.04102785575469661,
+              "roc_auc": 0.5699070727181987,
+              "average_precision": 0.049014478005472914,
+              "pr_auc_trapezoid": 0.18990138288452502,
+              "predicted_positive_fraction": 1.0,
+              "false_positive_per_1000_negative_hours": 1000.0
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "fold": 2,
+    "thresholds": {
+      "clock_xgboost": 0.7333773374557495,
+      "simple_time_lactate": 0.05301666666666666
+    },
+    "fitting_rows": 250000,
+    "calibration_patients": 3720,
+    "held_patients": 9299,
+    "evaluation": [
+      {
+        "source": "all",
+        "clock_stratum": "all",
+        "hours": 300149,
+        "patients": 9299,
+        "positive_hours": 3204,
+        "prevalence": 0.01067469823321084,
+        "models": {
+          "clock_xgboost": {
+            "n": 300149,
+            "positive": 3204,
+            "negative": 296945,
+            "confusion": {
+              "tn": 286779,
+              "fp": 10166,
+              "fn": 2350,
+              "tp": 854
+            },
+            "metrics": {
+              "prevalence": 0.01067469823321084,
+              "precision": 0.07749546279491833,
+              "recall": 0.266541822721598,
+              "specificity": 0.9657647039013959,
+              "f1": 0.12007874015748031,
+              "accuracy": 0.9583007106470453,
+              "roc_auc": 0.780930099478062,
+              "average_precision": 0.04844388931289143,
+              "pr_auc_trapezoid": 0.04836858259026228,
+              "predicted_positive_fraction": 0.03671509816790994,
+              "false_positive_per_1000_negative_hours": 34.23529609860412
+            }
+          },
+          "simple_time_lactate": {
+            "n": 300149,
+            "positive": 3204,
+            "negative": 296945,
+            "confusion": {
+              "tn": 282037,
+              "fp": 14908,
+              "fn": 2040,
+              "tp": 1164
+            },
+            "metrics": {
+              "prevalence": 0.01067469823321084,
+              "precision": 0.07242409158785465,
+              "recall": 0.36329588014981273,
+              "specificity": 0.9497954166596507,
+              "f1": 0.12077194438680224,
+              "accuracy": 0.9435347110934902,
+              "roc_auc": 0.7511698283786228,
+              "average_precision": 0.042394305829206336,
+              "pr_auc_trapezoid": 0.0865624603214416,
+              "predicted_positive_fraction": 0.05354673845323489,
+              "false_positive_per_1000_negative_hours": 50.204583340349224
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "1_24",
+        "hours": 192958,
+        "patients": 9299,
+        "positive_hours": 1177,
+        "prevalence": 0.006099773007597508,
+        "models": {
+          "clock_xgboost": {
+            "n": 192958,
+            "positive": 1177,
+            "negative": 191781,
+            "confusion": {
+              "tn": 191232,
+              "fp": 549,
+              "fn": 1157,
+              "tp": 20
+            },
+            "metrics": {
+              "prevalence": 0.006099773007597508,
+              "precision": 0.0351493848857645,
+              "recall": 0.016992353440951572,
+              "specificity": 0.997137359801023,
+              "f1": 0.022909507445589918,
+              "accuracy": 0.9911586977476964,
+              "roc_auc": 0.7275246452631025,
+              "average_precision": 0.01574577481585443,
+              "pr_auc_trapezoid": 0.015654313207152725,
+              "predicted_positive_fraction": 0.002948828242415448,
+              "false_positive_per_1000_negative_hours": 2.862640198976958
+            }
+          },
+          "simple_time_lactate": {
+            "n": 192958,
+            "positive": 1177,
+            "negative": 191781,
+            "confusion": {
+              "tn": 191781,
+              "fp": 0,
+              "fn": 1177,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.006099773007597508,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9939002269924025,
+              "roc_auc": 0.6365656244028025,
+              "average_precision": 0.009386108274735416,
+              "pr_auc_trapezoid": 0.011640752381879577,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "25_48",
+        "hours": 87787,
+        "patients": 6060,
+        "positive_hours": 673,
+        "prevalence": 0.0076662831626550625,
+        "models": {
+          "clock_xgboost": {
+            "n": 87787,
+            "positive": 673,
+            "negative": 87114,
+            "confusion": {
+              "tn": 86798,
+              "fp": 316,
+              "fn": 671,
+              "tp": 2
+            },
+            "metrics": {
+              "prevalence": 0.0076662831626550625,
+              "precision": 0.006289308176100629,
+              "recall": 0.0029717682020802376,
+              "specificity": 0.9963725692770393,
+              "f1": 0.004036326942482341,
+              "accuracy": 0.9887568774419903,
+              "roc_auc": 0.6414488610012854,
+              "average_precision": 0.01201124626210485,
+              "pr_auc_trapezoid": 0.011936853436437155,
+              "predicted_positive_fraction": 0.003622404228416508,
+              "false_positive_per_1000_negative_hours": 3.6274307229607183
+            }
+          },
+          "simple_time_lactate": {
+            "n": 87787,
+            "positive": 673,
+            "negative": 87114,
+            "confusion": {
+              "tn": 87114,
+              "fp": 0,
+              "fn": 673,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.0076662831626550625,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.992333716837345,
+              "roc_auc": 0.588204331050079,
+              "average_precision": 0.009674912190328042,
+              "pr_auc_trapezoid": 0.27129272562399337,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "all",
+        "clock_stratum": "49_plus",
+        "hours": 19404,
+        "patients": 922,
+        "positive_hours": 1354,
+        "prevalence": 0.06977942692228406,
+        "models": {
+          "clock_xgboost": {
+            "n": 19404,
+            "positive": 1354,
+            "negative": 18050,
+            "confusion": {
+              "tn": 8749,
+              "fp": 9301,
+              "fn": 522,
+              "tp": 832
+            },
+            "metrics": {
+              "prevalence": 0.06977942692228406,
+              "precision": 0.08210796407776572,
+              "recall": 0.6144756277695717,
+              "specificity": 0.48470914127423825,
+              "f1": 0.14485940628536606,
+              "accuracy": 0.4937641723356009,
+              "roc_auc": 0.5617498578133119,
+              "average_precision": 0.08166968676469179,
+              "pr_auc_trapezoid": 0.08146454934862182,
+              "predicted_positive_fraction": 0.522211915069058,
+              "false_positive_per_1000_negative_hours": 515.2908587257617
+            }
+          },
+          "simple_time_lactate": {
+            "n": 19404,
+            "positive": 1354,
+            "negative": 18050,
+            "confusion": {
+              "tn": 3142,
+              "fp": 14908,
+              "fn": 190,
+              "tp": 1164
+            },
+            "metrics": {
+              "prevalence": 0.06977942692228406,
+              "precision": 0.07242409158785465,
+              "recall": 0.8596750369276218,
+              "specificity": 0.1740720221606648,
+              "f1": 0.13359348100539423,
+              "accuracy": 0.22191300762729335,
+              "roc_auc": 0.505448900763921,
+              "average_precision": 0.07002273949601914,
+              "pr_auc_trapezoid": 0.16928732093531385,
+              "predicted_positive_fraction": 0.8282828282828283,
+              "false_positive_per_1000_negative_hours": 825.9279778393352
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "all",
+        "hours": 153052,
+        "patients": 4692,
+        "positive_hours": 2032,
+        "prevalence": 0.013276533465750202,
+        "models": {
+          "clock_xgboost": {
+            "n": 153052,
+            "positive": 2032,
+            "negative": 151020,
+            "confusion": {
+              "tn": 143409,
+              "fp": 7611,
+              "fn": 1377,
+              "tp": 655
+            },
+            "metrics": {
+              "prevalence": 0.013276533465750202,
+              "precision": 0.07924026131139608,
+              "recall": 0.32234251968503935,
+              "specificity": 0.9496027016289234,
+              "f1": 0.12720916682851038,
+              "accuracy": 0.9412748608316128,
+              "roc_auc": 0.7832963147187055,
+              "average_precision": 0.05186719964759022,
+              "pr_auc_trapezoid": 0.05174434238994355,
+              "predicted_positive_fraction": 0.05400778820270235,
+              "false_positive_per_1000_negative_hours": 50.39729837107668
+            }
+          },
+          "simple_time_lactate": {
+            "n": 153052,
+            "positive": 2032,
+            "negative": 151020,
+            "confusion": {
+              "tn": 142968,
+              "fp": 8052,
+              "fn": 1263,
+              "tp": 769
+            },
+            "metrics": {
+              "prevalence": 0.013276533465750202,
+              "precision": 0.08717832445300987,
+              "recall": 0.3784448818897638,
+              "specificity": 0.9466825586015097,
+              "f1": 0.1417119690408182,
+              "accuracy": 0.9391383320701461,
+              "roc_auc": 0.7432464474512944,
+              "average_precision": 0.04847326359001044,
+              "pr_auc_trapezoid": 0.0946626359247651,
+              "predicted_positive_fraction": 0.05763400674280637,
+              "false_positive_per_1000_negative_hours": 53.31744139849027
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "1_24",
+        "hours": 98242,
+        "patients": 4692,
+        "positive_hours": 821,
+        "prevalence": 0.00835691455792838,
+        "models": {
+          "clock_xgboost": {
+            "n": 98242,
+            "positive": 821,
+            "negative": 97421,
+            "confusion": {
+              "tn": 96890,
+              "fp": 531,
+              "fn": 801,
+              "tp": 20
+            },
+            "metrics": {
+              "prevalence": 0.00835691455792838,
+              "precision": 0.036297640653357534,
+              "recall": 0.024360535931790498,
+              "specificity": 0.9945494297943975,
+              "f1": 0.029154518950437316,
+              "accuracy": 0.9864416441033367,
+              "roc_auc": 0.7208138200887866,
+              "average_precision": 0.01940283390571093,
+              "pr_auc_trapezoid": 0.01923675770236619,
+              "predicted_positive_fraction": 0.005608599173469595,
+              "false_positive_per_1000_negative_hours": 5.450570205602488
+            }
+          },
+          "simple_time_lactate": {
+            "n": 98242,
+            "positive": 821,
+            "negative": 97421,
+            "confusion": {
+              "tn": 97421,
+              "fp": 0,
+              "fn": 821,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.00835691455792838,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9916430854420716,
+              "roc_auc": 0.6384221358732077,
+              "average_precision": 0.012545361035795505,
+              "pr_auc_trapezoid": 0.014906938622967733,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "25_48",
+        "hours": 44664,
+        "patients": 3093,
+        "positive_hours": 365,
+        "prevalence": 0.008172129679383845,
+        "models": {
+          "clock_xgboost": {
+            "n": 44664,
+            "positive": 365,
+            "negative": 44299,
+            "confusion": {
+              "tn": 43993,
+              "fp": 306,
+              "fn": 363,
+              "tp": 2
+            },
+            "metrics": {
+              "prevalence": 0.008172129679383845,
+              "precision": 0.006493506493506494,
+              "recall": 0.005479452054794521,
+              "specificity": 0.9930923948621865,
+              "f1": 0.005943536404160475,
+              "accuracy": 0.9850214938205266,
+              "roc_auc": 0.6613180915367458,
+              "average_precision": 0.012715074052900923,
+              "pr_auc_trapezoid": 0.012592967962297003,
+              "predicted_positive_fraction": 0.006895934085617052,
+              "false_positive_per_1000_negative_hours": 6.907605137813495
+            }
+          },
+          "simple_time_lactate": {
+            "n": 44664,
+            "positive": 365,
+            "negative": 44299,
+            "confusion": {
+              "tn": 44299,
+              "fp": 0,
+              "fn": 365,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.008172129679383845,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9918278703206161,
+              "roc_auc": 0.5828987759703904,
+              "average_precision": 0.010029803234880634,
+              "pr_auc_trapezoid": 0.30456548328684896,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "A",
+        "clock_stratum": "49_plus",
+        "hours": 10146,
+        "patients": 467,
+        "positive_hours": 846,
+        "prevalence": 0.0833826138379657,
+        "models": {
+          "clock_xgboost": {
+            "n": 10146,
+            "positive": 846,
+            "negative": 9300,
+            "confusion": {
+              "tn": 2526,
+              "fp": 6774,
+              "fn": 213,
+              "tp": 633
+            },
+            "metrics": {
+              "prevalence": 0.0833826138379657,
+              "precision": 0.0854597002835156,
+              "recall": 0.74822695035461,
+              "specificity": 0.27161290322580645,
+              "f1": 0.15339876408578698,
+              "accuracy": 0.3113542282672975,
+              "roc_auc": 0.4928466661582653,
+              "average_precision": 0.08134382331803017,
+              "pr_auc_trapezoid": 0.08104885569832289,
+              "predicted_positive_fraction": 0.7300413956238911,
+              "false_positive_per_1000_negative_hours": 728.3870967741935
+            }
+          },
+          "simple_time_lactate": {
+            "n": 10146,
+            "positive": 846,
+            "negative": 9300,
+            "confusion": {
+              "tn": 1248,
+              "fp": 8052,
+              "fn": 77,
+              "tp": 769
+            },
+            "metrics": {
+              "prevalence": 0.0833826138379657,
+              "precision": 0.08717832445300987,
+              "recall": 0.9089834515366431,
+              "specificity": 0.13419354838709677,
+              "f1": 0.15909796213923658,
+              "accuracy": 0.19879755568697025,
+              "roc_auc": 0.4840051856935865,
+              "average_precision": 0.07988381264699473,
+              "pr_auc_trapezoid": 0.18443778064531646,
+              "predicted_positive_fraction": 0.8694066627242263,
+              "false_positive_per_1000_negative_hours": 865.8064516129032
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "all",
+        "hours": 147097,
+        "patients": 4607,
+        "positive_hours": 1172,
+        "prevalence": 0.007967531628789166,
+        "models": {
+          "clock_xgboost": {
+            "n": 147097,
+            "positive": 1172,
+            "negative": 145925,
+            "confusion": {
+              "tn": 143370,
+              "fp": 2555,
+              "fn": 973,
+              "tp": 199
+            },
+            "metrics": {
+              "prevalence": 0.007967531628789166,
+              "precision": 0.07225853304284677,
+              "recall": 0.1697952218430034,
+              "specificity": 0.9824910056535892,
+              "f1": 0.10137544574630668,
+              "accuracy": 0.9760158262914947,
+              "roc_auc": 0.7587119417672714,
+              "average_precision": 0.04504280654374882,
+              "pr_auc_trapezoid": 0.04456753280329608,
+              "predicted_positive_fraction": 0.018722339680618913,
+              "false_positive_per_1000_negative_hours": 17.508994346410827
+            }
+          },
+          "simple_time_lactate": {
+            "n": 147097,
+            "positive": 1172,
+            "negative": 145925,
+            "confusion": {
+              "tn": 139069,
+              "fp": 6856,
+              "fn": 777,
+              "tp": 395
+            },
+            "metrics": {
+              "prevalence": 0.007967531628789166,
+              "precision": 0.05447524479382154,
+              "recall": 0.3370307167235495,
+              "specificity": 0.9530169607675175,
+              "f1": 0.09379081087498516,
+              "accuracy": 0.9481090708851982,
+              "roc_auc": 0.7508470882173917,
+              "average_precision": 0.034018047118406565,
+              "pr_auc_trapezoid": 0.07428958234051677,
+              "predicted_positive_fraction": 0.049294003276749356,
+              "false_positive_per_1000_negative_hours": 46.98303923248244
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "1_24",
+        "hours": 94716,
+        "patients": 4607,
+        "positive_hours": 356,
+        "prevalence": 0.003758604670805355,
+        "models": {
+          "clock_xgboost": {
+            "n": 94716,
+            "positive": 356,
+            "negative": 94360,
+            "confusion": {
+              "tn": 94342,
+              "fp": 18,
+              "fn": 356,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.003758604670805355,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 0.9998092412038999,
+              "f1": 0.0,
+              "accuracy": 0.9960513535199966,
+              "roc_auc": 0.6884093342017898,
+              "average_precision": 0.007502629401290787,
+              "pr_auc_trapezoid": 0.0074675622584901725,
+              "predicted_positive_fraction": 0.00019004180919802356,
+              "false_positive_per_1000_negative_hours": 0.1907587961000424
+            }
+          },
+          "simple_time_lactate": {
+            "n": 94716,
+            "positive": 356,
+            "negative": 94360,
+            "confusion": {
+              "tn": 94360,
+              "fp": 0,
+              "fn": 356,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.003758604670805355,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9962413953291946,
+              "roc_auc": 0.6007463497435116,
+              "average_precision": 0.005423271974154599,
+              "pr_auc_trapezoid": 0.007276799145457179,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "25_48",
+        "hours": 43123,
+        "patients": 2967,
+        "positive_hours": 308,
+        "prevalence": 0.0071423602254017575,
+        "models": {
+          "clock_xgboost": {
+            "n": 43123,
+            "positive": 308,
+            "negative": 42815,
+            "confusion": {
+              "tn": 42805,
+              "fp": 10,
+              "fn": 308,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.0071423602254017575,
+              "precision": 0.0,
+              "recall": 0.0,
+              "specificity": 0.9997664369963798,
+              "f1": 0.0,
+              "accuracy": 0.9926257449620852,
+              "roc_auc": 0.613595186782154,
+              "average_precision": 0.011653324792916774,
+              "pr_auc_trapezoid": 0.011383131981458083,
+              "predicted_positive_fraction": 0.00023189481251304408,
+              "false_positive_per_1000_negative_hours": 0.23356300362022656
+            }
+          },
+          "simple_time_lactate": {
+            "n": 43123,
+            "positive": 308,
+            "negative": 42815,
+            "confusion": {
+              "tn": 42815,
+              "fp": 0,
+              "fn": 308,
+              "tp": 0
+            },
+            "metrics": {
+              "prevalence": 0.0071423602254017575,
+              "precision": null,
+              "recall": 0.0,
+              "specificity": 1.0,
+              "f1": 0.0,
+              "accuracy": 0.9928576397745983,
+              "roc_auc": 0.5886528571276907,
+              "average_precision": 0.009213411201568197,
+              "pr_auc_trapezoid": 0.23187943287351134,
+              "predicted_positive_fraction": 0.0,
+              "false_positive_per_1000_negative_hours": 0.0
+            }
+          }
+        }
+      },
+      {
+        "source": "B",
+        "clock_stratum": "49_plus",
+        "hours": 9258,
+        "patients": 455,
+        "positive_hours": 508,
+        "prevalence": 0.05487146251890257,
+        "models": {
+          "clock_xgboost": {
+            "n": 9258,
+            "positive": 508,
+            "negative": 8750,
+            "confusion": {
+              "tn": 6223,
+              "fp": 2527,
+              "fn": 309,
+              "tp": 199
+            },
+            "metrics": {
+              "prevalence": 0.05487146251890257,
+              "precision": 0.07300073367571533,
+              "recall": 0.39173228346456695,
+              "specificity": 0.7112,
+              "f1": 0.12306740878169449,
+              "accuracy": 0.6936703391661266,
+              "roc_auc": 0.5836037120359955,
+              "average_precision": 0.08503891536048626,
+              "pr_auc_trapezoid": 0.08387787344225572,
+              "predicted_positive_fraction": 0.29444804493411103,
+              "false_positive_per_1000_negative_hours": 288.8
+            }
+          },
+          "simple_time_lactate": {
+            "n": 9258,
+            "positive": 508,
+            "negative": 8750,
+            "confusion": {
+              "tn": 1894,
+              "fp": 6856,
+              "fn": 113,
+              "tp": 395
+            },
+            "metrics": {
+              "prevalence": 0.05487146251890257,
+              "precision": 0.05447524479382154,
+              "recall": 0.7775590551181102,
+              "specificity": 0.21645714285714285,
+              "f1": 0.10181724449026937,
+              "accuracy": 0.2472456254050551,
+              "roc_auc": 0.5020821147356581,
+              "average_precision": 0.055963010373624916,
+              "pr_auc_trapezoid": 0.14504187821872222,
+              "predicted_positive_fraction": 0.7832145171743357,
+              "false_positive_per_1000_negative_hours": 783.5428571428571
+            }
+          }
+        }
+      }
+    ]
+  }
+]

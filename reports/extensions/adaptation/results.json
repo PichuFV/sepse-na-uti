@@ -1,0 +1,70 @@
+{
+  "budget": 20,
+  "family": "combined",
+  "comparisons": [
+    {
+      "training": "A",
+      "target": "B",
+      "cutoff_source": "original",
+      "threshold": 0.7548423409461975,
+      "threshold_validation_fp_per_1000": 19.946661964691103,
+      "target_validation_records": 2764,
+      "target_validation_hours": 89751,
+      "average_precision": 0.019358441804579928,
+      "fp_per_1000_negative_hours": 5.5424861704567885,
+      "false_positive_hours": 1039,
+      "detected": 14,
+      "events": 297,
+      "precision": 0.03707136237256719,
+      "first_alert_in_window": 3
+    },
+    {
+      "training": "A",
+      "target": "B",
+      "cutoff_source": "target_validation",
+      "threshold": 0.6444493532180786,
+      "threshold_validation_fp_per_1000": 19.974176163476113,
+      "target_validation_records": 2764,
+      "target_validation_hours": 89751,
+      "average_precision": 0.019358441804579928,
+      "fp_per_1000_negative_hours": 13.73619046094921,
+      "false_positive_hours": 2575,
+      "detected": 36,
+      "events": 297,
+      "precision": 0.04239494235775381,
+      "first_alert_in_window": 8
+    },
+    {
+      "training": "B",
+      "target": "A",
+      "cutoff_source": "original",
+      "threshold": 0.7800865769386292,
+      "threshold_validation_fp_per_1000": 19.962948408465728,
+      "target_validation_records": 2815,
+      "target_validation_hours": 91980,
+      "average_precision": 0.024601520034382998,
+      "fp_per_1000_negative_hours": 0.5183901444885471,
+      "false_positive_hours": 102,
+      "detected": 4,
+      "events": 490,
+      "precision": 0.06422018348623854,
+      "first_alert_in_window": 2
+    },
+    {
+      "training": "B",
+      "target": "A",
+      "cutoff_source": "target_validation",
+      "threshold": 0.45920801162719727,
+      "threshold_validation_fp_per_1000": 19.7482973705671,
+      "target_validation_records": 2815,
+      "target_validation_hours": 91980,
+      "average_precision": 0.024601520034382998,
+      "fp_per_1000_negative_hours": 19.170270833439215,
+      "false_positive_hours": 3772,
+      "detected": 70,
+      "events": 490,
+      "precision": 0.041666666666666664,
+      "first_alert_in_window": 25
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "variant": "horizon48",
+  "signature": "eb6660fbe5a37048c4318c9c2a354c08560926ea8b1e653ba88395d501b4a1ee",
+  "parameters": {
+    "name": "horizon48",
+    "feature_coverage": 0.7,
+    "seed": 42,
+    "stability_replicates": 30,
+    "subsample_fraction": 0.8,
+    "k_values": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "n_init": 20,
+    "bootstrap_replicates": 1000,
+    "pca_variance_target": 0.8,
+    "silhouette_sample_maximum": 5000
+  },
+  "metadata": {
+    "outcome_definition": "first_positive_label_in_icu_hours_25_to_48",
+    "raw_source_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+    "patient_split_sha256": "6ad34975417b13417f80265b34e08b403bf12f048cd60056296b9756a82f6e68"
+  },
+  "patients": 7797,
+  "discovery_patients": 5466,
+  "confirmation_patients": 2331,
+  "outcomes": {
+    "patients": 7797,
+    "known_outcome_patients": 7797,
+    "unknown_outcome_patients": 0,
+    "positive_count": 142,
+    "positive_fraction_among_known": 0.018212132871617288,
+    "positive_ci_low": null,
+    "positive_ci_high": null
+  },
+  "selected_variables": [
+    "HR",
+    "O2Sat",
+    "Temp",
+    "SBP",
+    "MAP",
+    "Resp",
+    "BUN",
+    "Calcium",
+    "Creatinine",
+    "Glucose",
+    "Magnesium",
+    "Potassium",
+    "Hct",
+    "Hgb",
+    "WBC",
+    "Platelets"
+  ],
+  "pca_components_80": 10,
+  "pca_retained_variance": 0.8368827594153565,
+  "pca_first_two_variance": 0.27870999520075246,
+  "selected_k": 2,
+  "candidate_metrics": [
+    {
+      "k": 2,
+      "silhouette": 0.1194301836867241,
+      "smallest_cluster_n": 2497,
+      "smallest_cluster_fraction": 0.4568240029271862,
+      "inertia": 64604.646512154795,
+      "converged_initializations": 20,
+      "stability_median_ari": 0.9650793438594788,
+      "stability_p25": 0.951191053378445,
+      "stability_p75": 0.978157292559852,
+      "stability_minimum": 0.9140702249343252,
+      "silhouette_rank": 2.0,
+      "stability_median_ari_rank": 1.0,
+      "smallest_cluster_fraction_rank": 1.0,
+      "mean_selection_rank": 1.3333333333333333
+    },
+    {
+      "k": 3,
+      "silhouette": 0.12906690651460068,
+      "smallest_cluster_n": 625,
+      "smallest_cluster_fraction": 0.11434321258690085,
+      "inertia": 58284.72919681979,
+      "converged_initializations": 20,
+      "stability_median_ari": 0.9609249020076878,
+      "stability_p25": 0.9525168437114699,
+      "stability_p75": 0.967999507166956,
+      "stability_minimum": 0.9412237595037601,
+      "silhouette_rank": 1.0,
+      "stability_median_ari_rank": 2.0,
+      "smallest_cluster_fraction_rank": 2.0,
+      "mean_selection_rank": 1.6666666666666667
+    },
+    {
+      "k": 4,
+      "silhouette": 0.1132887657758397,
+      "smallest_cluster_n": 551,
+      "smallest_cluster_fraction": 0.10080497621661179,
+      "inertia": 54832.13081865962,
+      "converged_initializations": 20,
+      "stability_median_ari": 0.9337505261995294,
+      "stability_p25": 0.8892590972998694,
+      "stability_p75": 0.9489845855616676,
+      "stability_minimum": 0.3528398927690659,
+      "silhouette_rank": 3.0,
+      "stability_median_ari_rank": 3.0,
+      "smallest_cluster_fraction_rank": 3.0,
+      "mean_selection_rank": 3.0
+    },
+    {
+      "k": 5,
+      "silhouette": 0.10797831579591957,
+      "smallest_cluster_n": 509,
+      "smallest_cluster_fraction": 0.09312111233077204,
+      "inertia": 51884.145197014324,
+      "converged_initializations": 20,
+      "stability_median_ari": 0.6364347248326768,
+      "stability_p25": 0.6055648579570017,
+      "stability_p75": 0.8936749060492089,
+      "stability_minimum": 0.4537928773373667,
+      "silhouette_rank": 5.0,
+      "stability_median_ari_rank": 5.0,
+      "smallest_cluster_fraction_rank": 4.0,
+      "mean_selection_rank": 4.666666666666667
+    },
+    {
+      "k": 6,
+      "silhouette": 0.11031361678368716,
+      "smallest_cluster_n": 5,
+      "smallest_cluster_fraction": 0.0009147457006952067,
+      "inertia": 49040.731668152,
+      "converged_initializations": 20,
+      "stability_median_ari": 0.8413612255299564,
+      "stability_p25": 0.660205806408047,
+      "stability_p75": 0.9151871331473415,
+      "stability_minimum": 0.47961528273570014,
+      "silhouette_rank": 4.0,
+      "stability_median_ari_rank": 4.0,
+      "smallest_cluster_fraction_rank": 5.0,
+      "mean_selection_rank": 4.333333333333333
+    }
+  ],
+  "confirmation_silhouette": 0.11117017706629463,
+  "confirmation_silhouette_scope": "All confirmation patients; never used for selection",
+  "primary_comparison": [
+    {
+      "split": "discovery",
+      "source": "all",
+      "common_patients": 5466,
+      "ari_to_primary": 0.8454266028951762
+    },
+    {
+      "split": "discovery",
+      "source": "A",
+      "common_patients": 2411,
+      "ari_to_primary": 0.8420347184394612
+    },
+    {
+      "split": "discovery",
+      "source": "B",
+      "common_patients": 3055,
+      "ari_to_primary": 0.847796586843607
+    },
+    {
+      "split": "confirmation",
+      "source": "all",
+      "common_patients": 2331,
+      "ari_to_primary": 0.8497642156587498
+    },
+    {
+      "split": "confirmation",
+      "source": "A",
+      "common_patients": 1022,
+      "ari_to_primary": 0.8196708217491063
+    },
+    {
+      "split": "confirmation",
+      "source": "B",
+      "common_patients": 1309,
+      "ari_to_primary": 0.8728186204232212
+    }
+  ],
+  "source_ari": [
+    {
+      "split": "discovery",
+      "patients": 5466,
+      "ari_cluster_vs_source": 0.006258071570922746
+    },
+    {
+      "split": "confirmation",
+      "patients": 2331,
+      "ari_cluster_vs_source": 0.005218789721149034
+    }
+  ],
+  "cluster_descriptions": [
+    {
+      "split": "discovery",
+      "source": "all",
+      "cluster": 0,
+      "patients": 2497,
+      "known_outcome_patients": 2497,
+      "unknown_outcome_patients": 0,
+      "positive_count": 30,
+      "positive_fraction_among_known": 0.012014417300760914,
+      "positive_ci_low": 0.008009611533840609,
+      "positive_ci_high": 0.016419703644373247,
+      "source_A_fraction": 0.3912695234281137,
+      "missing_selected_fraction": 0.048858630356427714,
+      "any_standardized_value_above_abs5_fraction": 0.01922306768121746,
+      "age_median": 62.0,
+      "gender_median": 1.0,
+      "future_hours_median": 29.0
+    },
+    {
+      "split": "discovery",
+      "source": "all",
+      "cluster": 1,
+      "patients": 2969,
+      "known_outcome_patients": 2969,
+      "unknown_outcome_patients": 0,
+      "positive_count": 70,
+      "positive_fraction_among_known": 0.023576961940047155,
+      "positive_ci_low": 0.018187942068036377,
+      "positive_ci_high": 0.029302795554058604,
+      "source_A_fraction": 0.482990906028966,
+      "missing_selected_fraction": 0.04721707645671944,
+      "any_standardized_value_above_abs5_fraction": 0.028965981812057933,
+      "age_median": 66.0,
+      "gender_median": 1.0,
+      "future_hours_median": 30.0
+    },
+    {
+      "split": "confirmation",
+      "source": "all",
+      "cluster": 0,
+      "patients": 1011,
+      "known_outcome_patients": 1011,
+      "unknown_outcome_patients": 0,
+      "positive_count": 14,
+      "positive_fraction_among_known": 0.013847675568743818,
+      "positive_ci_low": 0.00791295746785361,
+      "positive_ci_high": 0.021760633036597428,
+      "source_A_fraction": 0.3847675568743818,
+      "missing_selected_fraction": 0.0459322453016815,
+      "any_standardized_value_above_abs5_fraction": 0.02373887240356083,
+      "age_median": 62.0,
+      "gender_median": 1.0,
+      "future_hours_median": 29.0
+    },
+    {
+      "split": "confirmation",
+      "source": "all",
+      "cluster": 1,
+      "patients": 1320,
+      "known_outcome_patients": 1320,
+      "unknown_outcome_patients": 0,
+      "positive_count": 28,
+      "positive_fraction_among_known": 0.021212121212121213,
+      "positive_ci_low": 0.013636363636363636,
+      "positive_ci_high": 0.02878787878787879,
+      "source_A_fraction": 0.47954545454545455,
+      "missing_selected_fraction": 0.05037878787878788,
+      "any_standardized_value_above_abs5_fraction": 0.03409090909090909,
+      "age_median": 65.0,
+      "gender_median": 1.0,
+      "future_hours_median": 30.0
+    }
+  ],
+  "preprocessing_differences": {
+    "coverage_threshold": 0.7,
+    "selected_variables": [
+      "HR",
+      "O2Sat",
+      "Temp",
+      "SBP",
+      "MAP",
+      "Resp",
+      "BUN",
+      "Calcium",
+      "Creatinine",
+      "Glucose",
+      "Magnesium",
+      "Potassium",
+      "Hct",
+      "Hgb",
+      "WBC",
+      "Platelets"
+    ]
+  },
+  "limits": [
+    "Exploratory secondary analysis on the same public A/B data; not unseen-hospital validation",
+    "Different representation or population can change distances and selected k",
+    "Unknown outcomes are excluded from positive fractions and their bootstrap denominators",
+    "Bootstrap intervals condition on frozen discovery selection and do not adjust multiplicity"
+  ],
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3"
+  }
+}

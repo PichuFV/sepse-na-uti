@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "Original inputs and execution code match their saved SHA-256 hashes",
+      "passed": true,
+      "files": 9
+    },
+    {
+      "check": "Eligibility rederived from the full audit and master split preserved",
+      "passed": true,
+      "patients": 29544,
+      "added": 6328,
+      "primary_excluded": 0
+    },
+    {
+      "check": "Twelve stratified raw-file checks rederive exactly 24 observed-row medians and counts without future data",
+      "passed": true,
+      "checked_record_count": 12
+    },
+    {
+      "check": "All-row preprocessing, PCA, frozen prediction and discovery-only rank choice reconstructed: coverage50",
+      "passed": true,
+      "patients": 23216,
+      "features": 18,
+      "selected_k": 2,
+      "subsample_models_verified": 50
+    },
+    {
+      "check": "All-row preprocessing, PCA, frozen prediction and discovery-only rank choice reconstructed: coverage80",
+      "passed": true,
+      "patients": 23216,
+      "features": 16,
+      "selected_k": 2,
+      "subsample_models_verified": 50
+    },
+    {
+      "check": "All-row preprocessing, PCA, frozen prediction and discovery-only rank choice reconstructed: primary_behavior",
+      "passed": true,
+      "patients": 23216,
+      "features": 34,
+      "selected_k": 2,
+      "subsample_models_verified": 50
+    },
+    {
+      "check": "All-row preprocessing, PCA, frozen prediction and discovery-only rank choice reconstructed: primary_combined",
+      "passed": true,
+      "patients": 23216,
+      "features": 50,
+      "selected_k": 2,
+      "subsample_models_verified": 50
+    },
+    {
+      "check": "All-row preprocessing, PCA, frozen prediction and discovery-only rank choice reconstructed: primary_values",
+      "passed": true,
+      "patients": 23216,
+      "features": 16,
+      "selected_k": 2,
+      "subsample_models_verified": 50
+    },
+    {
+      "check": "All-row preprocessing, PCA, frozen prediction and discovery-only rank choice reconstructed: recorded_values",
+      "passed": true,
+      "patients": 29544,
+      "features": 16,
+      "selected_k": 2,
+      "subsample_models_verified": 50
+    },
+    {
+      "check": "Every pooled/source-specific shared-patient assignment comparison independently recomputed",
+      "passed": true
+    },
+    {
+      "check": "Same-seed primary values selected model reproduces exact centers",
+      "passed": true,
+      "k": 2,
+      "n_init": 10
+    },
+    {
+      "check": "Numerical libraries use one thread",
+      "passed": true,
+      "libraries": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "version": "0.3.29",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "version": "0.3.29.dev",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ]
+    }
+  ],
+  "summary_sha256": "1d71f7d101e7aa761b2678adb9d4d5839e53cf78389a01758cb6bad6097ccdfe",
+  "verifier_sha256": "470c5157e182d8e00c219c41f690c64f6a8f7f9981b0f1604d9b70355cfecc82",
+  "_publication": {
+    "source_sha256": "a399d55d45ed0a5408a6a0fd9a3fd00f8916ffa0b38589d47f89d3853d85bb78",
+    "changes": [
+      "Removed 12 per-record raw-window audit examples; retained count and aggregate check outcome.",
+      "Removed machine-specific dynamic-library filesystem paths; retained library versions and numerical runtime metadata."
+    ]
+  }
+}

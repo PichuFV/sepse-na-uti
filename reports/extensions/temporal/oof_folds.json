@@ -1,0 +1,1694 @@
+[
+  {
+    "fold": 0,
+    "edge": {
+      "lower": 16.5,
+      "upper": 19.5,
+      "patient_count": 8621,
+      "source": "Observed first-day medians from Part1 primary-cohort patients restricted to fitting-fold patients"
+    },
+    "calibration_patients": 3720,
+    "held_patients": 9303,
+    "observability": [
+      {
+        "source": "all",
+        "outcome": 0,
+        "hours": 300036,
+        "full_12h_history": 201026,
+        "all_four_bins_measured": 180850,
+        "at_least_one_complete_triple": 187995,
+        "pattern_matches": 50174,
+        "full_history_but_no_complete_triple": 13031,
+        "match_fraction_all_hours": 0.1672265994747297
+      },
+      {
+        "source": "all",
+        "outcome": 1,
+        "hours": 3237,
+        "full_12h_history": 2587,
+        "all_four_bins_measured": 2316,
+        "at_least_one_complete_triple": 2400,
+        "pattern_matches": 955,
+        "full_history_but_no_complete_triple": 187,
+        "match_fraction_all_hours": 0.29502625888168055
+      },
+      {
+        "source": "A",
+        "outcome": 0,
+        "hours": 151673,
+        "full_12h_history": 101681,
+        "all_four_bins_measured": 96405,
+        "at_least_one_complete_triple": 98261,
+        "pattern_matches": 27597,
+        "full_history_but_no_complete_triple": 3420,
+        "match_fraction_all_hours": 0.1819506438192691
+      },
+      {
+        "source": "A",
+        "outcome": 1,
+        "hours": 2074,
+        "full_12h_history": 1618,
+        "all_four_bins_measured": 1507,
+        "at_least_one_complete_triple": 1547,
+        "pattern_matches": 683,
+        "full_history_but_no_complete_triple": 71,
+        "match_fraction_all_hours": 0.3293153326904532
+      },
+      {
+        "source": "B",
+        "outcome": 0,
+        "hours": 148363,
+        "full_12h_history": 99345,
+        "all_four_bins_measured": 84445,
+        "at_least_one_complete_triple": 89734,
+        "pattern_matches": 22577,
+        "full_history_but_no_complete_triple": 9611,
+        "match_fraction_all_hours": 0.15217405957010846
+      },
+      {
+        "source": "B",
+        "outcome": 1,
+        "hours": 1163,
+        "full_12h_history": 969,
+        "all_four_bins_measured": 809,
+        "at_least_one_complete_triple": 853,
+        "pattern_matches": 272,
+        "full_history_but_no_complete_triple": 116,
+        "match_fraction_all_hours": 0.23387790197764402
+      }
+    ],
+    "models": {
+      "baseline": {
+        "fitting": {
+          "seconds": 27.88874650001526,
+          "fitting_rows": 250000,
+          "fitting_patients": 14830,
+          "positive_fitting_rows": 2629,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 94.09319132750095
+          },
+          "raw_feature_count": 104
+        },
+        "thresholds": {
+          "f1": 0.7551320791244507,
+          "5": {
+            "threshold": 0.866586744785309,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 613,
+            "calibration_achieved_per_1000": 4.999429102712578
+          },
+          "10": {
+            "threshold": 0.8266535997390748,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 1226,
+            "calibration_achieved_per_1000": 9.998858205425156
+          },
+          "20": {
+            "threshold": 0.7743637561798097,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 2452,
+            "calibration_achieved_per_1000": 19.997716410850312
+          },
+          "50": {
+            "threshold": 0.6835170388221742,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 6130,
+            "calibration_achieved_per_1000": 49.994291027125776
+          }
+        },
+        "held": {
+          "n": 303273,
+          "positive": 3237,
+          "negative": 300036,
+          "confusion": {
+            "tn": 294004,
+            "fp": 6032,
+            "fn": 2779,
+            "tp": 458
+          },
+          "metrics": {
+            "prevalence": 0.010673551552561554,
+            "precision": 0.07057010785824346,
+            "recall": 0.1414890330552981,
+            "specificity": 0.9798957458438321,
+            "f1": 0.09417086460368047,
+            "accuracy": 0.97094696857287,
+            "roc_auc": 0.7487232553615552,
+            "average_precision": 0.04010987819512885,
+            "pr_auc_trapezoid": 0.0398867175231054,
+            "predicted_positive_fraction": 0.021399860851444078,
+            "false_positive_per_1000_negative_hours": 20.104254156167926
+          },
+          "threshold_f1": 0.7551320791244507,
+          "budgets": {
+            "5": {
+              "threshold": 0.866586744785309,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 613,
+              "calibration_achieved_per_1000": 4.999429102712578,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 802,
+              "true_positive_hours": 82,
+              "false_positive_hours_per_1000_negative_hours": 2.673012571824714,
+              "transitions": 574,
+              "transitions_detected": 26,
+              "transition_detection_fraction": 0.04529616724738676,
+              "transitions_with_first_flag_in_window": 4,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 38
+            },
+            "10": {
+              "threshold": 0.8266535997390748,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 1226,
+              "calibration_achieved_per_1000": 9.998858205425156,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 2064,
+              "true_positive_hours": 189,
+              "false_positive_hours_per_1000_negative_hours": 6.879174499060113,
+              "transitions": 574,
+              "transitions_detected": 55,
+              "transition_detection_fraction": 0.09581881533101046,
+              "transitions_with_first_flag_in_window": 7,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 123
+            },
+            "20": {
+              "threshold": 0.7743637561798097,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 2452,
+              "calibration_achieved_per_1000": 19.997716410850312,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 4755,
+              "true_positive_hours": 389,
+              "false_positive_hours_per_1000_negative_hours": 15.848098228212615,
+              "transitions": 574,
+              "transitions_detected": 96,
+              "transition_detection_fraction": 0.1672473867595819,
+              "transitions_with_first_flag_in_window": 11,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 332
+            },
+            "50": {
+              "threshold": 0.6835170388221742,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 6130,
+              "calibration_achieved_per_1000": 49.994291027125776,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 12301,
+              "true_positive_hours": 749,
+              "false_positive_hours_per_1000_negative_hours": 40.99841352371049,
+              "transitions": 574,
+              "transitions_detected": 176,
+              "transition_detection_fraction": 0.30662020905923343,
+              "transitions_with_first_flag_in_window": 27,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 955
+            }
+          }
+        }
+      },
+      "pattern": {
+        "fitting": {
+          "seconds": 31.97633409500122,
+          "fitting_rows": 250000,
+          "fitting_patients": 14830,
+          "positive_fitting_rows": 2629,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 94.09319132750095
+          },
+          "raw_feature_count": 105
+        },
+        "thresholds": {
+          "f1": 0.7299142479896545,
+          "5": {
+            "threshold": 0.8619574904441835,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 613,
+            "calibration_achieved_per_1000": 4.999429102712578
+          },
+          "10": {
+            "threshold": 0.8266364932060243,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 1226,
+            "calibration_achieved_per_1000": 9.998858205425156
+          },
+          "20": {
+            "threshold": 0.7763667702674867,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 2452,
+            "calibration_achieved_per_1000": 19.997716410850312
+          },
+          "50": {
+            "threshold": 0.6826205849647523,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 6130,
+            "calibration_achieved_per_1000": 49.994291027125776
+          }
+        },
+        "held": {
+          "n": 303273,
+          "positive": 3237,
+          "negative": 300036,
+          "confusion": {
+            "tn": 292159,
+            "fp": 7877,
+            "fn": 2706,
+            "tp": 531
+          },
+          "metrics": {
+            "prevalence": 0.010673551552561554,
+            "precision": 0.06315413891531875,
+            "recall": 0.16404077849860982,
+            "specificity": 0.9737464837552827,
+            "f1": 0.09119793902962645,
+            "accuracy": 0.9651040481678224,
+            "roc_auc": 0.7486731650898216,
+            "average_precision": 0.037495936565000845,
+            "pr_auc_trapezoid": 0.03741287277015518,
+            "predicted_positive_fraction": 0.02772419569167054,
+            "false_positive_per_1000_negative_hours": 26.2535162447173
+          },
+          "threshold_f1": 0.7299142479896545,
+          "budgets": {
+            "5": {
+              "threshold": 0.8619574904441835,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 613,
+              "calibration_achieved_per_1000": 4.999429102712578,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 907,
+              "true_positive_hours": 71,
+              "false_positive_hours_per_1000_negative_hours": 3.0229705768641097,
+              "transitions": 574,
+              "transitions_detected": 29,
+              "transition_detection_fraction": 0.050522648083623695,
+              "transitions_with_first_flag_in_window": 7,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 43
+            },
+            "10": {
+              "threshold": 0.8266364932060243,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 1226,
+              "calibration_achieved_per_1000": 9.998858205425156,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 2034,
+              "true_positive_hours": 162,
+              "false_positive_hours_per_1000_negative_hours": 6.779186497620286,
+              "transitions": 574,
+              "transitions_detected": 55,
+              "transition_detection_fraction": 0.09581881533101046,
+              "transitions_with_first_flag_in_window": 6,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 126
+            },
+            "20": {
+              "threshold": 0.7763667702674867,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 2452,
+              "calibration_achieved_per_1000": 19.997716410850312,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 4438,
+              "true_positive_hours": 356,
+              "false_positive_hours_per_1000_negative_hours": 14.791558346331774,
+              "transitions": 574,
+              "transitions_detected": 91,
+              "transition_detection_fraction": 0.15853658536585366,
+              "transitions_with_first_flag_in_window": 12,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 323
+            },
+            "50": {
+              "threshold": 0.6826205849647523,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 6130,
+              "calibration_achieved_per_1000": 49.994291027125776,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 12399,
+              "true_positive_hours": 715,
+              "false_positive_hours_per_1000_negative_hours": 41.32504099508059,
+              "transitions": 574,
+              "transitions_detected": 167,
+              "transition_detection_fraction": 0.29094076655052264,
+              "transitions_with_first_flag_in_window": 24,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 944
+            }
+          }
+        }
+      },
+      "pattern_trends": {
+        "fitting": {
+          "seconds": 29.21219253540039,
+          "fitting_rows": 250000,
+          "fitting_patients": 14830,
+          "positive_fitting_rows": 2629,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 94.09319132750095
+          },
+          "raw_feature_count": 120
+        },
+        "thresholds": {
+          "f1": 0.7206429243087769,
+          "5": {
+            "threshold": 0.8627691864967347,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 613,
+            "calibration_achieved_per_1000": 4.999429102712578
+          },
+          "10": {
+            "threshold": 0.8249757289886476,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 1226,
+            "calibration_achieved_per_1000": 9.998858205425156
+          },
+          "20": {
+            "threshold": 0.7753772735595704,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 2452,
+            "calibration_achieved_per_1000": 19.997716410850312
+          },
+          "50": {
+            "threshold": 0.6826419830322267,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 122614,
+            "calibration_fp": 6130,
+            "calibration_achieved_per_1000": 49.994291027125776
+          }
+        },
+        "held": {
+          "n": 303273,
+          "positive": 3237,
+          "negative": 300036,
+          "confusion": {
+            "tn": 291120,
+            "fp": 8916,
+            "fn": 2652,
+            "tp": 585
+          },
+          "metrics": {
+            "prevalence": 0.010673551552561554,
+            "precision": 0.06157246605620461,
+            "recall": 0.18072289156626506,
+            "specificity": 0.9702835659720833,
+            "f1": 0.09185115402731983,
+            "accuracy": 0.9618561494099376,
+            "roc_auc": 0.7544302993804475,
+            "average_precision": 0.040225411038165695,
+            "pr_auc_trapezoid": 0.040072173541463696,
+            "predicted_positive_fraction": 0.03132820923722191,
+            "false_positive_per_1000_negative_hours": 29.71643402791665
+          },
+          "threshold_f1": 0.7206429243087769,
+          "budgets": {
+            "5": {
+              "threshold": 0.8627691864967347,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 613,
+              "calibration_achieved_per_1000": 4.999429102712578,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 867,
+              "true_positive_hours": 91,
+              "false_positive_hours_per_1000_negative_hours": 2.889653241611007,
+              "transitions": 574,
+              "transitions_detected": 31,
+              "transition_detection_fraction": 0.05400696864111498,
+              "transitions_with_first_flag_in_window": 4,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 52
+            },
+            "10": {
+              "threshold": 0.8249757289886476,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 1226,
+              "calibration_achieved_per_1000": 9.998858205425156,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 2054,
+              "true_positive_hours": 222,
+              "false_positive_hours_per_1000_negative_hours": 6.845845165246837,
+              "transitions": 574,
+              "transitions_detected": 59,
+              "transition_detection_fraction": 0.10278745644599303,
+              "transitions_with_first_flag_in_window": 3,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 141
+            },
+            "20": {
+              "threshold": 0.7753772735595704,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 2452,
+              "calibration_achieved_per_1000": 19.997716410850312,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 4744,
+              "true_positive_hours": 400,
+              "false_positive_hours_per_1000_negative_hours": 15.811435961018011,
+              "transitions": 574,
+              "transitions_detected": 104,
+              "transition_detection_fraction": 0.18118466898954705,
+              "transitions_with_first_flag_in_window": 18,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 350
+            },
+            "50": {
+              "threshold": 0.6826419830322267,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 122614,
+              "calibration_fp": 6130,
+              "calibration_achieved_per_1000": 49.994291027125776,
+              "hours": 303273,
+              "negative_hours": 300036,
+              "positive_hours": 3237,
+              "false_positive_hours": 12683,
+              "true_positive_hours": 740,
+              "false_positive_hours_per_1000_negative_hours": 42.27159407537762,
+              "transitions": 574,
+              "transitions_detected": 173,
+              "transition_detection_fraction": 0.30139372822299654,
+              "transitions_with_first_flag_in_window": 30,
+              "negative_patients": 8729,
+              "negative_patients_ever_flagged": 1034
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "fold": 1,
+    "edge": {
+      "lower": 16.5,
+      "upper": 20.0,
+      "patient_count": 8659,
+      "source": "Observed first-day medians from Part1 primary-cohort patients restricted to fitting-fold patients"
+    },
+    "calibration_patients": 3720,
+    "held_patients": 9300,
+    "observability": [
+      {
+        "source": "all",
+        "outcome": 0,
+        "hours": 304586,
+        "full_12h_history": 205565,
+        "all_four_bins_measured": 184499,
+        "at_least_one_complete_triple": 191770,
+        "pattern_matches": 35415,
+        "full_history_but_no_complete_triple": 13795,
+        "match_fraction_all_hours": 0.11627257982967044
+      },
+      {
+        "source": "all",
+        "outcome": 1,
+        "hours": 3218,
+        "full_12h_history": 2573,
+        "all_four_bins_measured": 2313,
+        "at_least_one_complete_triple": 2384,
+        "pattern_matches": 784,
+        "full_history_but_no_complete_triple": 189,
+        "match_fraction_all_hours": 0.24362958359229334
+      },
+      {
+        "source": "A",
+        "outcome": 0,
+        "hours": 153453,
+        "full_12h_history": 103521,
+        "all_four_bins_measured": 97950,
+        "at_least_one_complete_triple": 99895,
+        "pattern_matches": 21217,
+        "full_history_but_no_complete_triple": 3626,
+        "match_fraction_all_hours": 0.13826383322580854
+      },
+      {
+        "source": "A",
+        "outcome": 1,
+        "hours": 2065,
+        "full_12h_history": 1602,
+        "all_four_bins_measured": 1520,
+        "at_least_one_complete_triple": 1545,
+        "pattern_matches": 532,
+        "full_history_but_no_complete_triple": 57,
+        "match_fraction_all_hours": 0.2576271186440678
+      },
+      {
+        "source": "B",
+        "outcome": 0,
+        "hours": 151133,
+        "full_12h_history": 102044,
+        "all_four_bins_measured": 86549,
+        "at_least_one_complete_triple": 91875,
+        "pattern_matches": 14198,
+        "full_history_but_no_complete_triple": 10169,
+        "match_fraction_all_hours": 0.09394374491342063
+      },
+      {
+        "source": "B",
+        "outcome": 1,
+        "hours": 1153,
+        "full_12h_history": 971,
+        "all_four_bins_measured": 793,
+        "at_least_one_complete_triple": 839,
+        "pattern_matches": 252,
+        "full_history_but_no_complete_triple": 132,
+        "match_fraction_all_hours": 0.21856027753686036
+      }
+    ],
+    "models": {
+      "baseline": {
+        "fitting": {
+          "seconds": 25.40220880508423,
+          "fitting_rows": 250000,
+          "fitting_patients": 14853,
+          "positive_fitting_rows": 2694,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 91.79881217520416
+          },
+          "raw_feature_count": 104
+        },
+        "thresholds": {
+          "f1": 0.7597845792770386,
+          "5": {
+            "threshold": 0.8743802905082704,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 592,
+            "calibration_achieved_per_1000": 4.993420830662303
+          },
+          "10": {
+            "threshold": 0.8344697952270509,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 1185,
+            "calibration_achieved_per_1000": 9.995276493808833
+          },
+          "20": {
+            "threshold": 0.7730389237403871,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 2371,
+            "calibration_achieved_per_1000": 19.998987820101892
+          },
+          "50": {
+            "threshold": 0.6618717908859254,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 5927,
+            "calibration_achieved_per_1000": 49.99325213401262
+          }
+        },
+        "held": {
+          "n": 307804,
+          "positive": 3218,
+          "negative": 304586,
+          "confusion": {
+            "tn": 296994,
+            "fp": 7592,
+            "fn": 2689,
+            "tp": 529
+          },
+          "metrics": {
+            "prevalence": 0.010454704942106015,
+            "precision": 0.0651397611131634,
+            "recall": 0.16438781852082038,
+            "specificity": 0.9750743632340292,
+            "f1": 0.09330628803245436,
+            "accuracy": 0.9665988746085171,
+            "roc_auc": 0.749792043678259,
+            "average_precision": 0.03775403243484888,
+            "pr_auc_trapezoid": 0.037671291114655545,
+            "predicted_positive_fraction": 0.026383672726800173,
+            "false_positive_per_1000_negative_hours": 24.925636765970857
+          },
+          "threshold_f1": 0.7597845792770386,
+          "budgets": {
+            "5": {
+              "threshold": 0.8743802905082704,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 592,
+              "calibration_achieved_per_1000": 4.993420830662303,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 1004,
+              "true_positive_hours": 85,
+              "false_positive_hours_per_1000_negative_hours": 3.2962775702100555,
+              "transitions": 573,
+              "transitions_detected": 30,
+              "transition_detection_fraction": 0.05235602094240838,
+              "transitions_with_first_flag_in_window": 11,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 57
+            },
+            "10": {
+              "threshold": 0.8344697952270509,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 1185,
+              "calibration_achieved_per_1000": 9.995276493808833,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 2542,
+              "true_positive_hours": 221,
+              "false_positive_hours_per_1000_negative_hours": 8.34575456521311,
+              "transitions": 573,
+              "transitions_detected": 69,
+              "transition_detection_fraction": 0.12041884816753927,
+              "transitions_with_first_flag_in_window": 14,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 138
+            },
+            "20": {
+              "threshold": 0.7730389237403871,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 2371,
+              "calibration_achieved_per_1000": 19.998987820101892,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 6536,
+              "true_positive_hours": 488,
+              "false_positive_hours_per_1000_negative_hours": 21.45863565626785,
+              "transitions": 573,
+              "transitions_detected": 121,
+              "transition_detection_fraction": 0.2111692844677138,
+              "transitions_with_first_flag_in_window": 17,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 402
+            },
+            "50": {
+              "threshold": 0.6618717908859254,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 5927,
+              "calibration_achieved_per_1000": 49.99325213401262,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 17800,
+              "true_positive_hours": 899,
+              "false_positive_hours_per_1000_negative_hours": 58.439980826433256,
+              "transitions": 573,
+              "transitions_detected": 204,
+              "transition_detection_fraction": 0.35602094240837695,
+              "transitions_with_first_flag_in_window": 22,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 1233
+            }
+          }
+        }
+      },
+      "pattern": {
+        "fitting": {
+          "seconds": 31.800874948501587,
+          "fitting_rows": 250000,
+          "fitting_patients": 14853,
+          "positive_fitting_rows": 2694,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 91.79881217520416
+          },
+          "raw_feature_count": 105
+        },
+        "thresholds": {
+          "f1": 0.7709692716598511,
+          "5": {
+            "threshold": 0.8711981177330018,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 592,
+            "calibration_achieved_per_1000": 4.993420830662303
+          },
+          "10": {
+            "threshold": 0.8346976041793824,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 1185,
+            "calibration_achieved_per_1000": 9.995276493808833
+          },
+          "20": {
+            "threshold": 0.7758988142013551,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 2371,
+            "calibration_achieved_per_1000": 19.998987820101892
+          },
+          "50": {
+            "threshold": 0.6638111472129823,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 5927,
+            "calibration_achieved_per_1000": 49.99325213401262
+          }
+        },
+        "held": {
+          "n": 307804,
+          "positive": 3218,
+          "negative": 304586,
+          "confusion": {
+            "tn": 297656,
+            "fp": 6930,
+            "fn": 2709,
+            "tp": 509
+          },
+          "metrics": {
+            "prevalence": 0.010454704942106015,
+            "precision": 0.06842317515795134,
+            "recall": 0.1581727781230578,
+            "specificity": 0.977247805217574,
+            "f1": 0.09552406868724782,
+            "accuracy": 0.9686846174838534,
+            "roc_auc": 0.7478932212654406,
+            "average_precision": 0.03810131568752107,
+            "pr_auc_trapezoid": 0.03798760543056783,
+            "predicted_positive_fraction": 0.024167977024340166,
+            "false_positive_per_1000_negative_hours": 22.75219478242598
+          },
+          "threshold_f1": 0.7709692716598511,
+          "budgets": {
+            "5": {
+              "threshold": 0.8711981177330018,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 592,
+              "calibration_achieved_per_1000": 4.993420830662303,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 1319,
+              "true_positive_hours": 108,
+              "false_positive_hours_per_1000_negative_hours": 4.330468242138509,
+              "transitions": 573,
+              "transitions_detected": 35,
+              "transition_detection_fraction": 0.06108202443280977,
+              "transitions_with_first_flag_in_window": 10,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 79
+            },
+            "10": {
+              "threshold": 0.8346976041793824,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 1185,
+              "calibration_achieved_per_1000": 9.995276493808833,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 2952,
+              "true_positive_hours": 237,
+              "false_positive_hours_per_1000_negative_hours": 9.691844011215224,
+              "transitions": 573,
+              "transitions_detected": 69,
+              "transition_detection_fraction": 0.12041884816753927,
+              "transitions_with_first_flag_in_window": 16,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 161
+            },
+            "20": {
+              "threshold": 0.7758988142013551,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 2371,
+              "calibration_achieved_per_1000": 19.998987820101892,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 6577,
+              "true_positive_hours": 481,
+              "false_positive_hours_per_1000_negative_hours": 21.593244600868065,
+              "transitions": 573,
+              "transitions_detected": 121,
+              "transition_detection_fraction": 0.2111692844677138,
+              "transitions_with_first_flag_in_window": 22,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 381
+            },
+            "50": {
+              "threshold": 0.6638111472129823,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 5927,
+              "calibration_achieved_per_1000": 49.99325213401262,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 17403,
+              "true_positive_hours": 916,
+              "false_positive_hours_per_1000_negative_hours": 57.13657226530438,
+              "transitions": 573,
+              "transitions_detected": 209,
+              "transition_detection_fraction": 0.3647469458987784,
+              "transitions_with_first_flag_in_window": 28,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 1197
+            }
+          }
+        }
+      },
+      "pattern_trends": {
+        "fitting": {
+          "seconds": 41.08098769187927,
+          "fitting_rows": 250000,
+          "fitting_patients": 14853,
+          "positive_fitting_rows": 2694,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 91.79881217520416
+          },
+          "raw_feature_count": 120
+        },
+        "thresholds": {
+          "f1": 0.7375990748405457,
+          "5": {
+            "threshold": 0.8710396289825441,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 592,
+            "calibration_achieved_per_1000": 4.993420830662303
+          },
+          "10": {
+            "threshold": 0.8289434909820558,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 1185,
+            "calibration_achieved_per_1000": 9.995276493808833
+          },
+          "20": {
+            "threshold": 0.7685322761535646,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 2371,
+            "calibration_achieved_per_1000": 19.998987820101892
+          },
+          "50": {
+            "threshold": 0.6582004427909852,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 118556,
+            "calibration_fp": 5927,
+            "calibration_achieved_per_1000": 49.99325213401262
+          }
+        },
+        "held": {
+          "n": 307804,
+          "positive": 3218,
+          "negative": 304586,
+          "confusion": {
+            "tn": 295088,
+            "fp": 9498,
+            "fn": 2640,
+            "tp": 578
+          },
+          "metrics": {
+            "prevalence": 0.010454704942106015,
+            "precision": 0.0573640333465661,
+            "recall": 0.17961466749533872,
+            "specificity": 0.9688166888826144,
+            "f1": 0.08695652173913043,
+            "accuracy": 0.9605658146092968,
+            "roc_auc": 0.7461839958847114,
+            "average_precision": 0.036939243623315604,
+            "pr_auc_trapezoid": 0.036830862458741453,
+            "predicted_positive_fraction": 0.03273511715247365,
+            "false_positive_per_1000_negative_hours": 31.183311117385568
+          },
+          "threshold_f1": 0.7375990748405457,
+          "budgets": {
+            "5": {
+              "threshold": 0.8710396289825441,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 592,
+              "calibration_achieved_per_1000": 4.993420830662303,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 1211,
+              "true_positive_hours": 115,
+              "false_positive_hours_per_1000_negative_hours": 3.975888583191611,
+              "transitions": 573,
+              "transitions_detected": 37,
+              "transition_detection_fraction": 0.06457242582897033,
+              "transitions_with_first_flag_in_window": 12,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 78
+            },
+            "10": {
+              "threshold": 0.8289434909820558,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 1185,
+              "calibration_achieved_per_1000": 9.995276493808833,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 2969,
+              "true_positive_hours": 229,
+              "false_positive_hours_per_1000_negative_hours": 9.747657476049458,
+              "transitions": 573,
+              "transitions_detected": 67,
+              "transition_detection_fraction": 0.1169284467713787,
+              "transitions_with_first_flag_in_window": 11,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 181
+            },
+            "20": {
+              "threshold": 0.7685322761535646,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 2371,
+              "calibration_achieved_per_1000": 19.998987820101892,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 6891,
+              "true_positive_hours": 454,
+              "false_positive_hours_per_1000_negative_hours": 22.62415212780627,
+              "transitions": 573,
+              "transitions_detected": 120,
+              "transition_detection_fraction": 0.2094240837696335,
+              "transitions_with_first_flag_in_window": 20,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 491
+            },
+            "50": {
+              "threshold": 0.6582004427909852,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 118556,
+              "calibration_fp": 5927,
+              "calibration_achieved_per_1000": 49.99325213401262,
+              "hours": 307804,
+              "negative_hours": 304586,
+              "positive_hours": 3218,
+              "false_positive_hours": 18176,
+              "true_positive_hours": 879,
+              "false_positive_hours_per_1000_negative_hours": 59.67444334276691,
+              "transitions": 573,
+              "transitions_detected": 216,
+              "transition_detection_fraction": 0.3769633507853403,
+              "transitions_with_first_flag_in_window": 30,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 1370
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "fold": 2,
+    "edge": {
+      "lower": 16.5,
+      "upper": 19.75,
+      "patient_count": 8646,
+      "source": "Observed first-day medians from Part1 primary-cohort patients restricted to fitting-fold patients"
+    },
+    "calibration_patients": 3720,
+    "held_patients": 9299,
+    "observability": [
+      {
+        "source": "all",
+        "outcome": 0,
+        "hours": 296945,
+        "full_12h_history": 198077,
+        "all_four_bins_measured": 178244,
+        "at_least_one_complete_triple": 185167,
+        "pattern_matches": 49517,
+        "full_history_but_no_complete_triple": 12910,
+        "match_fraction_all_hours": 0.16675478623987608
+      },
+      {
+        "source": "all",
+        "outcome": 1,
+        "hours": 3204,
+        "full_12h_history": 2483,
+        "all_four_bins_measured": 2189,
+        "at_least_one_complete_triple": 2285,
+        "pattern_matches": 928,
+        "full_history_but_no_complete_triple": 198,
+        "match_fraction_all_hours": 0.28963795255930086
+      },
+      {
+        "source": "A",
+        "outcome": 0,
+        "hours": 151020,
+        "full_12h_history": 101274,
+        "all_four_bins_measured": 96143,
+        "at_least_one_complete_triple": 97919,
+        "pattern_matches": 26698,
+        "full_history_but_no_complete_triple": 3355,
+        "match_fraction_all_hours": 0.17678453185008608
+      },
+      {
+        "source": "A",
+        "outcome": 1,
+        "hours": 2032,
+        "full_12h_history": 1509,
+        "all_four_bins_measured": 1412,
+        "at_least_one_complete_triple": 1453,
+        "pattern_matches": 626,
+        "full_history_but_no_complete_triple": 56,
+        "match_fraction_all_hours": 0.3080708661417323
+      },
+      {
+        "source": "B",
+        "outcome": 0,
+        "hours": 145925,
+        "full_12h_history": 96803,
+        "all_four_bins_measured": 82101,
+        "at_least_one_complete_triple": 87248,
+        "pattern_matches": 22819,
+        "full_history_but_no_complete_triple": 9555,
+        "match_fraction_all_hours": 0.1563748500942265
+      },
+      {
+        "source": "B",
+        "outcome": 1,
+        "hours": 1172,
+        "full_12h_history": 974,
+        "all_four_bins_measured": 777,
+        "at_least_one_complete_triple": 832,
+        "pattern_matches": 302,
+        "full_history_but_no_complete_triple": 142,
+        "match_fraction_all_hours": 0.257679180887372
+      }
+    ],
+    "models": {
+      "baseline": {
+        "fitting": {
+          "seconds": 35.43257713317871,
+          "fitting_rows": 250000,
+          "fitting_patients": 14837,
+          "positive_fitting_rows": 2670,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 92.63295880149813
+          },
+          "raw_feature_count": 104
+        },
+        "thresholds": {
+          "f1": 0.7726629972457886,
+          "5": {
+            "threshold": 0.8489158749580384,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 601,
+            "calibration_achieved_per_1000": 4.992482202340901
+          },
+          "10": {
+            "threshold": 0.8098365664482118,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 1203,
+            "calibration_achieved_per_1000": 9.993271363421139
+          },
+          "20": {
+            "threshold": 0.757654368877411,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 2407,
+            "calibration_achieved_per_1000": 19.994849685581613
+          },
+          "50": {
+            "threshold": 0.6604228615760804,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 6019,
+            "calibration_achieved_per_1000": 49.999584652063035
+          }
+        },
+        "held": {
+          "n": 300149,
+          "positive": 3204,
+          "negative": 296945,
+          "confusion": {
+            "tn": 291515,
+            "fp": 5430,
+            "fn": 2837,
+            "tp": 367
+          },
+          "metrics": {
+            "prevalence": 0.01067469823321084,
+            "precision": 0.06330860790063826,
+            "recall": 0.11454431960049938,
+            "specificity": 0.9817137853811312,
+            "f1": 0.08154649483390734,
+            "accuracy": 0.9724570130168683,
+            "roc_auc": 0.7491294226985501,
+            "average_precision": 0.03544709024820713,
+            "pr_auc_trapezoid": 0.035388292654197524,
+            "predicted_positive_fraction": 0.019313740842048448,
+            "false_positive_per_1000_negative_hours": 18.286214618868815
+          },
+          "threshold_f1": 0.7726629972457886,
+          "budgets": {
+            "5": {
+              "threshold": 0.8489158749580384,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 601,
+              "calibration_achieved_per_1000": 4.992482202340901,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 1785,
+              "true_positive_hours": 142,
+              "false_positive_hours_per_1000_negative_hours": 6.0112141979154385,
+              "transitions": 572,
+              "transitions_detected": 43,
+              "transition_detection_fraction": 0.07517482517482517,
+              "transitions_with_first_flag_in_window": 2,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 79
+            },
+            "10": {
+              "threshold": 0.8098365664482118,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 1203,
+              "calibration_achieved_per_1000": 9.993271363421139,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 3417,
+              "true_positive_hours": 250,
+              "false_positive_hours_per_1000_negative_hours": 11.507181464580983,
+              "transitions": 572,
+              "transitions_detected": 66,
+              "transition_detection_fraction": 0.11538461538461539,
+              "transitions_with_first_flag_in_window": 8,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 185
+            },
+            "20": {
+              "threshold": 0.757654368877411,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 2407,
+              "calibration_achieved_per_1000": 19.994849685581613,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 6361,
+              "true_positive_hours": 417,
+              "false_positive_hours_per_1000_negative_hours": 21.421475357389415,
+              "transitions": 572,
+              "transitions_detected": 101,
+              "transition_detection_fraction": 0.17657342657342656,
+              "transitions_with_first_flag_in_window": 11,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 389
+            },
+            "50": {
+              "threshold": 0.6604228615760804,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 6019,
+              "calibration_achieved_per_1000": 49.999584652063035,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 14899,
+              "true_positive_hours": 765,
+              "false_positive_hours_per_1000_negative_hours": 50.174274697334525,
+              "transitions": 572,
+              "transitions_detected": 183,
+              "transition_detection_fraction": 0.31993006993006995,
+              "transitions_with_first_flag_in_window": 24,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 1023
+            }
+          }
+        }
+      },
+      "pattern": {
+        "fitting": {
+          "seconds": 36.38126611709595,
+          "fitting_rows": 250000,
+          "fitting_patients": 14837,
+          "positive_fitting_rows": 2670,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 92.63295880149813
+          },
+          "raw_feature_count": 105
+        },
+        "thresholds": {
+          "f1": 0.7571644186973572,
+          "5": {
+            "threshold": 0.8437986969947816,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 601,
+            "calibration_achieved_per_1000": 4.992482202340901
+          },
+          "10": {
+            "threshold": 0.8046887516975404,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 1203,
+            "calibration_achieved_per_1000": 9.993271363421139
+          },
+          "20": {
+            "threshold": 0.7536438107490541,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 2407,
+            "calibration_achieved_per_1000": 19.994849685581613
+          },
+          "50": {
+            "threshold": 0.657958745956421,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 6019,
+            "calibration_achieved_per_1000": 49.999584652063035
+          }
+        },
+        "held": {
+          "n": 300149,
+          "positive": 3204,
+          "negative": 296945,
+          "confusion": {
+            "tn": 290390,
+            "fp": 6555,
+            "fn": 2796,
+            "tp": 408
+          },
+          "metrics": {
+            "prevalence": 0.01067469823321084,
+            "precision": 0.058595433003015944,
+            "recall": 0.12734082397003746,
+            "specificity": 0.9779252050042937,
+            "f1": 0.08025966361758631,
+            "accuracy": 0.9688454734148706,
+            "roc_auc": 0.7497205957445681,
+            "average_precision": 0.034722332189468054,
+            "pr_auc_trapezoid": 0.034656025971039575,
+            "predicted_positive_fraction": 0.02319847808921569,
+            "false_positive_per_1000_negative_hours": 22.074794995706277
+          },
+          "threshold_f1": 0.7571644186973572,
+          "budgets": {
+            "5": {
+              "threshold": 0.8437986969947816,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 601,
+              "calibration_achieved_per_1000": 4.992482202340901,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 2096,
+              "true_positive_hours": 165,
+              "false_positive_hours_per_1000_negative_hours": 7.058546195423395,
+              "transitions": 572,
+              "transitions_detected": 51,
+              "transition_detection_fraction": 0.08916083916083917,
+              "transitions_with_first_flag_in_window": 7,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 94
+            },
+            "10": {
+              "threshold": 0.8046887516975404,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 1203,
+              "calibration_achieved_per_1000": 9.993271363421139,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 3852,
+              "true_positive_hours": 280,
+              "false_positive_hours_per_1000_negative_hours": 12.972099210291468,
+              "transitions": 572,
+              "transitions_detected": 72,
+              "transition_detection_fraction": 0.1258741258741259,
+              "transitions_with_first_flag_in_window": 8,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 208
+            },
+            "20": {
+              "threshold": 0.7536438107490541,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 2407,
+              "calibration_achieved_per_1000": 19.994849685581613,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 6798,
+              "true_positive_hours": 417,
+              "false_positive_hours_per_1000_negative_hours": 22.893128357103166,
+              "transitions": 572,
+              "transitions_detected": 103,
+              "transition_detection_fraction": 0.18006993006993008,
+              "transitions_with_first_flag_in_window": 8,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 423
+            },
+            "50": {
+              "threshold": 0.657958745956421,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 6019,
+              "calibration_achieved_per_1000": 49.999584652063035,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 15394,
+              "true_positive_hours": 748,
+              "false_positive_hours_per_1000_negative_hours": 51.84125006314301,
+              "transitions": 572,
+              "transitions_detected": 176,
+              "transition_detection_fraction": 0.3076923076923077,
+              "transitions_with_first_flag_in_window": 22,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 1042
+            }
+          }
+        }
+      },
+      "pattern_trends": {
+        "fitting": {
+          "seconds": 46.973483085632324,
+          "fitting_rows": 250000,
+          "fitting_patients": 14837,
+          "positive_fitting_rows": 2670,
+          "parameters": {
+            "n_estimators": 300,
+            "max_depth": 4,
+            "learning_rate": 0.05,
+            "min_child_weight": 20,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "reg_lambda": 5.0,
+            "reg_alpha": 0.0,
+            "tree_method": "hist",
+            "max_bin": 256,
+            "objective": "binary:logistic",
+            "eval_metric": "logloss",
+            "importance_type": "total_gain",
+            "n_jobs": 2,
+            "random_state": 42,
+            "scale_pos_weight": 92.63295880149813
+          },
+          "raw_feature_count": 120
+        },
+        "thresholds": {
+          "f1": 0.7698860764503479,
+          "5": {
+            "threshold": 0.8433238267898561,
+            "budget_per_1000_negative_hours": 5,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 601,
+            "calibration_achieved_per_1000": 4.992482202340901
+          },
+          "10": {
+            "threshold": 0.806155025959015,
+            "budget_per_1000_negative_hours": 10,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 1203,
+            "calibration_achieved_per_1000": 9.993271363421139
+          },
+          "20": {
+            "threshold": 0.7545166015625001,
+            "budget_per_1000_negative_hours": 20,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 2407,
+            "calibration_achieved_per_1000": 19.994849685581613
+          },
+          "50": {
+            "threshold": 0.6587695479393006,
+            "budget_per_1000_negative_hours": 50,
+            "calibration_negative_hours": 120381,
+            "calibration_fp": 6019,
+            "calibration_achieved_per_1000": 49.999584652063035
+          }
+        },
+        "held": {
+          "n": 300149,
+          "positive": 3204,
+          "negative": 296945,
+          "confusion": {
+            "tn": 291487,
+            "fp": 5458,
+            "fn": 2819,
+            "tp": 385
+          },
+          "metrics": {
+            "prevalence": 0.01067469823321084,
+            "precision": 0.06589080951565976,
+            "recall": 0.12016229712858927,
+            "specificity": 0.9816194918250855,
+            "f1": 0.08511108654802697,
+            "accuracy": 0.972423696230872,
+            "roc_auc": 0.751452032157937,
+            "average_precision": 0.036005759550980634,
+            "pr_auc_trapezoid": 0.0359366964552439,
+            "predicted_positive_fraction": 0.019466998057631378,
+            "false_positive_per_1000_negative_hours": 18.380508174914546
+          },
+          "threshold_f1": 0.7698860764503479,
+          "budgets": {
+            "5": {
+              "threshold": 0.8433238267898561,
+              "budget_per_1000_negative_hours": 5,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 601,
+              "calibration_achieved_per_1000": 4.992482202340901,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 1771,
+              "true_positive_hours": 153,
+              "false_positive_hours_per_1000_negative_hours": 5.964067419892572,
+              "transitions": 572,
+              "transitions_detected": 46,
+              "transition_detection_fraction": 0.08041958041958042,
+              "transitions_with_first_flag_in_window": 7,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 87
+            },
+            "10": {
+              "threshold": 0.806155025959015,
+              "budget_per_1000_negative_hours": 10,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 1203,
+              "calibration_achieved_per_1000": 9.993271363421139,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 3443,
+              "true_positive_hours": 253,
+              "false_positive_hours_per_1000_negative_hours": 11.594739766623448,
+              "transitions": 572,
+              "transitions_detected": 71,
+              "transition_detection_fraction": 0.12412587412587413,
+              "transitions_with_first_flag_in_window": 13,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 208
+            },
+            "20": {
+              "threshold": 0.7545166015625001,
+              "budget_per_1000_negative_hours": 20,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 2407,
+              "calibration_achieved_per_1000": 19.994849685581613,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 6451,
+              "true_positive_hours": 427,
+              "false_positive_hours_per_1000_negative_hours": 21.724561787536413,
+              "transitions": 572,
+              "transitions_detected": 107,
+              "transition_detection_fraction": 0.18706293706293706,
+              "transitions_with_first_flag_in_window": 16,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 430
+            },
+            "50": {
+              "threshold": 0.6587695479393006,
+              "budget_per_1000_negative_hours": 50,
+              "calibration_negative_hours": 120381,
+              "calibration_fp": 6019,
+              "calibration_achieved_per_1000": 49.999584652063035,
+              "hours": 300149,
+              "negative_hours": 296945,
+              "positive_hours": 3204,
+              "false_positive_hours": 14981,
+              "true_positive_hours": 763,
+              "false_positive_hours_per_1000_negative_hours": 50.45042011146845,
+              "transitions": 572,
+              "transitions_detected": 182,
+              "transition_detection_fraction": 0.3181818181818182,
+              "transitions_with_first_flag_in_window": 17,
+              "negative_patients": 8727,
+              "negative_patients_ever_flagged": 1064
+            }
+          }
+        }
+      }
+    }
+  }
+]

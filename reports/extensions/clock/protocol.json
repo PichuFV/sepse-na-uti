@@ -1,0 +1,48 @@
+{
+  "status": "exploratory_followup",
+  "motivation": "Earlier confirmation benchmark showed signal from recorded time and lactate observation history",
+  "clock": "One-based number of rows observed so far in this supplied record, not time since ICU admission",
+  "clock_upper_bounds": [
+    1,
+    6,
+    12,
+    24,
+    48,
+    72,
+    120
+  ],
+  "encoding": "Eight one-hot columns appended to original208 transformed predictors; always observed and no new missingness flags",
+  "fit": "Exact original250000 uniformly sampled fitting rows; same208-column training-only preprocessing; same XGBoost parameters except two threads",
+  "simple": "16 clock-band × lactate-ever-recorded cells; (positive_count +100*training_prevalence)/(count+100)",
+  "lactate_flag": "Finite Lactate__recency24h means at least one current/prior recorded lactate; capped recency remains finite after24h",
+  "threshold": "Each model threshold maximizes calibration/validation F1, highest score wins ties; frozen before held evaluation",
+  "oof": "Three discovery patient folds reuse extension_temporal.outer_folds and inner_roles; fit-only preprocessing and100-hour shrinkage rate table per fold",
+  "uncertainty": {
+    "replicates": 200,
+    "seed": 20261203,
+    "unit": "Paired patient-record bootstrap, retaining all eligible hours in a scope",
+    "conditional": "Frozen fits/splits/thresholds; no feature reselection, model refit or multiplicity correction"
+  },
+  "scope": "Only score when a current row exists in the provided record; no invented extrapolation beyond its end",
+  "forbidden_predictors": [
+    "final_record_length",
+    "future_followup",
+    "source",
+    "current_or_future_label"
+  ],
+  "threads": 2,
+  "input_sha256": {
+    "derived/classification/metadata.json": "52c5cb5c04babdec49d07673758e8ceab64d0f153ed1681e7187839f4c578fd5",
+    "derived/classification/models_splits.npz": "5cb6341df20512c174b943f8050752323368c3f4104366df2166b103b634a8b2",
+    "derived/classification/models_preprocessing.npz": "858fabfe78b35ee8a33e35648cbf6a276bcb3726131dbcd2d44aaf0085917b88",
+    "derived/classification/validation_scores.npz": "b27afc8d967c48e316bf596aaefc2dda1ecfd8a88a2788d06e99a4b616745f55",
+    "derived/classification/confirmation_scores.npz": "2c1ef196966cbf9aae6276f2bd3df6d1f4acb980db42bf98340a3cf324ed10bb",
+    "reports/classification/metrics.json": "42d16bfbf523ba21259ceda712e20745a26be195a0360347d967052a54a8e2ce",
+    "reports/extensions/simple_baselines/results.json": "061168e95799bf9be5d292c09d4876f9568e9fb5fa63940faeda7a9c51a7426e",
+    "reports/audit/patient_summary.csv": "8b921ea2b28c50482a10fd0a35040fb3236e606cc07635090a92ae7e5ed0f8dc",
+    "scripts/classification_models.py": "0a76c3b669e2d47e6cf83ace636cc265afe2aace012506023aae18b3948dcd1f",
+    "scripts/classification_data.py": "cdd99bfee85a4c265fd99e95d491c06d8f4afd5f9f480591cc74ffdd3e87d147",
+    "scripts/extension_temporal.py": "47f4029825236636b29056825d57140c6a5845116ad117f9137b3c5c90c4fc6e"
+  },
+  "script_sha256": "e43cdf25984953c531975b430fbceca50acbd54208b390802891ffe0cfdc8043"
+}

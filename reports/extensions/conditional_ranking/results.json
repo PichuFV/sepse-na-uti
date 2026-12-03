@@ -1,0 +1,196 @@
+{
+  "confirmation": [
+    {
+      "model": "decision_tree",
+      "scope": "pooled",
+      "eligible_positive_hours": 4420,
+      "all_positive_hours": 4420,
+      "eligible_strata": 486,
+      "conditional_concordance": 0.5540927429145824
+    },
+    {
+      "model": "decision_tree",
+      "scope": "A",
+      "eligible_positive_hours": 2723,
+      "all_positive_hours": 2723,
+      "eligible_strata": 261,
+      "conditional_concordance": 0.5522748386744006
+    },
+    {
+      "model": "decision_tree",
+      "scope": "B",
+      "eligible_positive_hours": 1697,
+      "all_positive_hours": 1697,
+      "eligible_strata": 225,
+      "conditional_concordance": 0.5570097454166538
+    },
+    {
+      "model": "decision_tree",
+      "scope": "first_48_hours",
+      "eligible_positive_hours": 2663,
+      "all_positive_hours": 2663,
+      "eligible_strata": 96,
+      "conditional_concordance": 0.5876389694684233
+    },
+    {
+      "model": "random_forest",
+      "scope": "pooled",
+      "eligible_positive_hours": 4420,
+      "all_positive_hours": 4420,
+      "eligible_strata": 486,
+      "conditional_concordance": 0.6199745047999626
+    },
+    {
+      "model": "random_forest",
+      "scope": "A",
+      "eligible_positive_hours": 2723,
+      "all_positive_hours": 2723,
+      "eligible_strata": 261,
+      "conditional_concordance": 0.6136630328252923
+    },
+    {
+      "model": "random_forest",
+      "scope": "B",
+      "eligible_positive_hours": 1697,
+      "all_positive_hours": 1697,
+      "eligible_strata": 225,
+      "conditional_concordance": 0.6301018696715167
+    },
+    {
+      "model": "random_forest",
+      "scope": "first_48_hours",
+      "eligible_positive_hours": 2663,
+      "all_positive_hours": 2663,
+      "eligible_strata": 96,
+      "conditional_concordance": 0.6698376021367253
+    },
+    {
+      "model": "xgboost",
+      "scope": "pooled",
+      "eligible_positive_hours": 4420,
+      "all_positive_hours": 4420,
+      "eligible_strata": 486,
+      "conditional_concordance": 0.6135583012280841
+    },
+    {
+      "model": "xgboost",
+      "scope": "A",
+      "eligible_positive_hours": 2723,
+      "all_positive_hours": 2723,
+      "eligible_strata": 261,
+      "conditional_concordance": 0.6169497331622679
+    },
+    {
+      "model": "xgboost",
+      "scope": "B",
+      "eligible_positive_hours": 1697,
+      "all_positive_hours": 1697,
+      "eligible_strata": 225,
+      "conditional_concordance": 0.6081164219371104
+    },
+    {
+      "model": "xgboost",
+      "scope": "first_48_hours",
+      "eligible_positive_hours": 2663,
+      "all_positive_hours": 2663,
+      "eligible_strata": 96,
+      "conditional_concordance": 0.6591895394422277
+    },
+    {
+      "model": "clock_xgboost",
+      "scope": "pooled",
+      "eligible_positive_hours": 4420,
+      "all_positive_hours": 4420,
+      "eligible_strata": 486,
+      "conditional_concordance": 0.6151192831120689
+    },
+    {
+      "model": "clock_xgboost",
+      "scope": "A",
+      "eligible_positive_hours": 2723,
+      "all_positive_hours": 2723,
+      "eligible_strata": 261,
+      "conditional_concordance": 0.6203879414513981
+    },
+    {
+      "model": "clock_xgboost",
+      "scope": "B",
+      "eligible_positive_hours": 1697,
+      "all_positive_hours": 1697,
+      "eligible_strata": 225,
+      "conditional_concordance": 0.6066652131898569
+    },
+    {
+      "model": "clock_xgboost",
+      "scope": "first_48_hours",
+      "eligible_positive_hours": 2663,
+      "all_positive_hours": 2663,
+      "eligible_strata": 96,
+      "conditional_concordance": 0.6598706803761366
+    },
+    {
+      "model": "recorded_time",
+      "scope": "pooled",
+      "eligible_positive_hours": 4420,
+      "all_positive_hours": 4420,
+      "eligible_strata": 486,
+      "conditional_concordance": 0.5
+    },
+    {
+      "model": "recorded_time",
+      "scope": "A",
+      "eligible_positive_hours": 2723,
+      "all_positive_hours": 2723,
+      "eligible_strata": 261,
+      "conditional_concordance": 0.5
+    },
+    {
+      "model": "recorded_time",
+      "scope": "B",
+      "eligible_positive_hours": 1697,
+      "all_positive_hours": 1697,
+      "eligible_strata": 225,
+      "conditional_concordance": 0.5
+    },
+    {
+      "model": "recorded_time",
+      "scope": "first_48_hours",
+      "eligible_positive_hours": 2663,
+      "all_positive_hours": 2663,
+      "eligible_strata": 96,
+      "conditional_concordance": 0.5
+    },
+    {
+      "model": "recorded_time_and_lactate_measured",
+      "scope": "pooled",
+      "eligible_positive_hours": 4420,
+      "all_positive_hours": 4420,
+      "eligible_strata": 486,
+      "conditional_concordance": 0.5606980570506452
+    },
+    {
+      "model": "recorded_time_and_lactate_measured",
+      "scope": "A",
+      "eligible_positive_hours": 2723,
+      "all_positive_hours": 2723,
+      "eligible_strata": 261,
+      "conditional_concordance": 0.5548450472226787
+    },
+    {
+      "model": "recorded_time_and_lactate_measured",
+      "scope": "B",
+      "eligible_positive_hours": 1697,
+      "all_positive_hours": 1697,
+      "eligible_strata": 225,
+      "conditional_concordance": 0.5700897752365929
+    },
+    {
+      "model": "recorded_time_and_lactate_measured",
+      "scope": "first_48_hours",
+      "eligible_positive_hours": 2663,
+      "all_positive_hours": 2663,
+      "eligible_strata": 96,
+      "conditional_concordance": 0.5739314411837965
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "eligible_hours": 1299870,
+  "eligible_positive_hours": 14079,
+  "confirmation_hours": 388644,
+  "confirmation_positive_hours": 4420,
+  "confirmation_positive_prevalence": 0.011372875948168503,
+  "incomplete_horizon_positives": 41,
+  "incomplete_horizon_positives_confirmation": 23,
+  "bootstrap": {
+    "replicates": 400,
+    "seed": 20261201,
+    "unit": "confirmation patient record",
+    "method": "paired percentile intervals, conditional on fitted models"
+  },
+  "models": {
+    "decision_tree": {
+      "tp": 500,
+      "fp": 9227,
+      "tn": 374997,
+      "fn": 3920,
+      "precision": 0.05140331037318804,
+      "sensitivity": 0.11312217194570136,
+      "specificity": 0.9759853627050887,
+      "f1": 0.07068636460026861,
+      "transitions_detected": 99,
+      "transitions": 787,
+      "event_sensitivity": 0.12579415501905972,
+      "transitions_with_first_ever_flag_in_window": 14,
+      "false_flags_per_100_scored_hours": 2.3741521804016013,
+      "negative_records_ever_flagged": 418,
+      "negative_records": 11221,
+      "median_earliest_true_flag_hours_before_label": 6.0,
+      "scored_hours": 388644,
+      "average_precision": 0.026772168327666154,
+      "roc_auc": 0.6753427122734211,
+      "pr_auc_trapezoidal": 0.05946523234382764,
+      "average_precision_ci95": [
+        0.02396650587951669,
+        0.029526497209864493
+      ]
+    },
+    "random_forest": {
+      "tp": 458,
+      "fp": 6436,
+      "tn": 377788,
+      "fn": 3962,
+      "precision": 0.06643458079489412,
+      "sensitivity": 0.10361990950226245,
+      "specificity": 0.9832493545431832,
+      "f1": 0.08096164044546579,
+      "transitions_detected": 119,
+      "transitions": 787,
+      "event_sensitivity": 0.15120711562897077,
+      "transitions_with_first_ever_flag_in_window": 18,
+      "false_flags_per_100_scored_hours": 1.6560142443984727,
+      "negative_records_ever_flagged": 415,
+      "negative_records": 11221,
+      "median_earliest_true_flag_hours_before_label": 6.0,
+      "scored_hours": 388644,
+      "average_precision": 0.037473435558214474,
+      "roc_auc": 0.7412793867863469,
+      "pr_auc_trapezoidal": 0.0373240937302406,
+      "average_precision_ci95": [
+        0.03378198560940521,
+        0.04253192400845908
+      ]
+    },
+    "xgboost": {
+      "tp": 811,
+      "fp": 12487,
+      "tn": 371737,
+      "fn": 3609,
+      "precision": 0.06098661452850053,
+      "sensitivity": 0.1834841628959276,
+      "specificity": 0.9675007287415675,
+      "f1": 0.09154532114234112,
+      "transitions_detected": 201,
+      "transitions": 787,
+      "event_sensitivity": 0.2554002541296061,
+      "transitions_with_first_ever_flag_in_window": 39,
+      "false_flags_per_100_scored_hours": 3.212966107800455,
+      "negative_records_ever_flagged": 863,
+      "negative_records": 11221,
+      "median_earliest_true_flag_hours_before_label": 6.0,
+      "scored_hours": 388644,
+      "average_precision": 0.04161030360741612,
+      "roc_auc": 0.7410839917759134,
+      "pr_auc_trapezoidal": 0.041448738685965485,
+      "average_precision_ci95": [
+        0.0365838844568811,
+        0.047694190322110176
+      ]
+    }
+  },
+  "paired_ap_differences": {
+    "random_forest_minus_decision_tree": {
+      "estimate": 0.01070126723054832,
+      "ci95": [
+        0.007728336854570995,
+        0.014802523519976414
+      ]
+    },
+    "xgboost_minus_decision_tree": {
+      "estimate": 0.014838135279749965,
+      "ci95": [
+        0.010845748976685823,
+        0.019889922767532493
+      ]
+    },
+    "xgboost_minus_random_forest": {
+      "estimate": 0.004136868049201645,
+      "ci95": [
+        0.0005121113012242778,
+        0.00829424346137123
+      ]
+    }
+  },
+  "patient_roles_disjoint": true,
+  "fit_rows_subset_of_training": true,
+  "all_three_validation_f1_thresholds_reproduced": true,
+  "verified": true,
+  "source_metrics_sha256": "42d16bfbf523ba21259ceda712e20745a26be195a0360347d967052a54a8e2ce"
+}

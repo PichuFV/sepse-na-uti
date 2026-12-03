@@ -1,0 +1,86 @@
+{
+  "rule": "Maximize hourly validation F1 over unique predicted probabilities; exact ties choose the highest threshold. Predict positive when probability >= threshold.",
+  "thresholds": {
+    "decision_tree": 0.8206986243283977,
+    "random_forest": 0.5779545191836333,
+    "xgboost": 0.7305549383163452
+  },
+  "validation": {
+    "decision_tree": {
+      "n": 181731,
+      "positive": 1924,
+      "negative": 179807,
+      "confusion": {
+        "tn": 174013,
+        "fp": 5794,
+        "fn": 1651,
+        "tp": 273
+      },
+      "metrics": {
+        "prevalence": 0.010587076503183277,
+        "precision": 0.04499752760837317,
+        "recall": 0.14189189189189189,
+        "specificity": 0.9677765604231203,
+        "f1": 0.06832686772619197,
+        "accuracy": 0.959032856254574,
+        "roc_auc": 0.6662935308656832,
+        "average_precision": 0.024947467549508492,
+        "pr_auc_trapezoid": 0.0699479120188509,
+        "predicted_positive_fraction": 0.033384507871524395,
+        "false_positive_per_1000_negative_hours": 32.223439576879656
+      },
+      "threshold": 0.8206986243283977
+    },
+    "random_forest": {
+      "n": 181731,
+      "positive": 1924,
+      "negative": 179807,
+      "confusion": {
+        "tn": 176349,
+        "fp": 3458,
+        "fn": 1665,
+        "tp": 259
+      },
+      "metrics": {
+        "prevalence": 0.010587076503183277,
+        "precision": 0.0696798493408663,
+        "recall": 0.1346153846153846,
+        "specificity": 0.9807682681986797,
+        "f1": 0.09182769012586421,
+        "accuracy": 0.9718099828867942,
+        "roc_auc": 0.7488398611206677,
+        "average_precision": 0.0357940835609183,
+        "pr_auc_trapezoid": 0.035635783503051924,
+        "predicted_positive_fraction": 0.020453307360879542,
+        "false_positive_per_1000_negative_hours": 19.231731801320304
+      },
+      "threshold": 0.5779545191836333
+    },
+    "xgboost": {
+      "n": 181731,
+      "positive": 1924,
+      "negative": 179807,
+      "confusion": {
+        "tn": 172968,
+        "fp": 6839,
+        "fn": 1527,
+        "tp": 397
+      },
+      "metrics": {
+        "prevalence": 0.010587076503183277,
+        "precision": 0.05486456605859591,
+        "recall": 0.20634095634095634,
+        "specificity": 0.9619647733403037,
+        "f1": 0.08668122270742358,
+        "accuracy": 0.9539649261821043,
+        "roc_auc": 0.7603315255429743,
+        "average_precision": 0.038288792106024594,
+        "pr_auc_trapezoid": 0.038096732453344925,
+        "predicted_positive_fraction": 0.039817092295755814,
+        "false_positive_per_1000_negative_hours": 38.03522665969623
+      },
+      "threshold": 0.7305549383163452
+    }
+  },
+  "frozen_before_confirmation": true
+}

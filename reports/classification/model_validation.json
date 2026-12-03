@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "focused_unit_tests": 6,
+  "saved_model_checks": [
+    {
+      "model": "decision_tree",
+      "saved_model_predictions_agree_on_distributed_50_rows": true,
+      "maximum_absolute_difference": 0.0,
+      "classification_agreement": true,
+      "all_scores_finite_probabilities": true
+    },
+    {
+      "model": "random_forest",
+      "saved_model_predictions_agree_on_distributed_50_rows": true,
+      "maximum_absolute_difference": 1.1102230246251565e-16,
+      "classification_agreement": true,
+      "all_scores_finite_probabilities": true
+    },
+    {
+      "model": "xgboost",
+      "saved_model_predictions_agree_on_distributed_50_rows": true,
+      "maximum_absolute_difference": 0.0,
+      "classification_agreement": true,
+      "all_scores_finite_probabilities": true
+    }
+  ],
+  "comparison_tolerance": 1e-12,
+  "note": "Parallel random-forest probability summation can differ at floating-point roundoff; frozen published scores are preserved for exact metric reconstruction.",
+  "script_hash_matches_frozen_protocol": true,
+  "confirmation_rows_match_saved_split": true,
+  "confirmation_rows": 388644,
+  "source_files": {
+    "scripts\\classification_models.py": "0a76c3b669e2d47e6cf83ace636cc265afe2aace012506023aae18b3948dcd1f",
+    "tests\\test_classification_models.py": "cfdefe2916f01046fc077e90b191f26e9508f1a211973dceda66bb7ba3463750",
+    "requirements-classification.txt": "4d877cc43878d25a57a0fc69dfa85bf32caf34df25eb42901a9d06aa4c99ee3d"
+  }
+}

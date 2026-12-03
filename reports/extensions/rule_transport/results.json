@@ -1,0 +1,277 @@
+{
+  "coverage_threshold": 0.7,
+  "max_rules_per_family": 10,
+  "bootstrap_draws": 1000,
+  "source_selection": {
+    "A": {
+      "n": 6838,
+      "minimum_joint_count": 35,
+      "source_fitted_edges": {
+        "HR": [
+          76.5,
+          90.0
+        ],
+        "O2Sat": [
+          97.0,
+          99.0
+        ],
+        "Temp": [
+          36.665,
+          37.150000000000006
+        ],
+        "SBP": [
+          110.5,
+          126.5
+        ],
+        "MAP": [
+          72.33500000000001,
+          82.0
+        ],
+        "Resp": [
+          16.0,
+          20.0
+        ],
+        "HCO3": [
+          23.0,
+          26.0
+        ],
+        "BUN": [
+          14.0,
+          24.0
+        ],
+        "Calcium": [
+          8.05,
+          8.6
+        ],
+        "Chloride": [
+          103.0,
+          107.0
+        ],
+        "Creatinine": [
+          0.75,
+          1.1
+        ],
+        "Glucose": [
+          114.0,
+          141.5
+        ],
+        "Magnesium": [
+          1.85,
+          2.1
+        ],
+        "Phosphate": [
+          3.1,
+          3.9
+        ],
+        "Potassium": [
+          3.9,
+          4.3
+        ],
+        "Hct": [
+          29.483333333333327,
+          33.65
+        ],
+        "Hgb": [
+          10.0,
+          11.45
+        ],
+        "PTT": [
+          28.1,
+          35.3
+        ],
+        "WBC": [
+          8.9,
+          12.9
+        ],
+        "Platelets": [
+          171.0,
+          244.0
+        ]
+      },
+      "physiology": {
+        "items_tested": 60,
+        "qualifying_singletons": 60,
+        "pairs_tested_after_apriori_pruning": 1710,
+        "qualifying_pairs": 1285,
+        "qualifying_candidates": 1345
+      },
+      "observation_process": {
+        "items_tested": 68,
+        "qualifying_singletons": 46,
+        "pairs_tested_after_apriori_pruning": 1023,
+        "qualifying_pairs": 964,
+        "qualifying_candidates": 1010
+      }
+    },
+    "B": {
+      "n": 9413,
+      "minimum_joint_count": 48,
+      "source_fitted_edges": {
+        "HR": [
+          75.0,
+          89.5
+        ],
+        "O2Sat": [
+          97.0,
+          99.0
+        ],
+        "Temp": [
+          36.5,
+          37.0
+        ],
+        "SBP": [
+          115.0,
+          133.0
+        ],
+        "MAP": [
+          78.0,
+          90.0
+        ],
+        "DBP": [
+          60.0,
+          70.0
+        ],
+        "Resp": [
+          17.0,
+          19.5
+        ],
+        "BUN": [
+          13.0,
+          21.0
+        ],
+        "Calcium": [
+          7.9,
+          8.6
+        ],
+        "Creatinine": [
+          0.81,
+          1.185
+        ],
+        "Glucose": [
+          111.0,
+          135.5
+        ],
+        "Magnesium": [
+          1.9,
+          2.1
+        ],
+        "Potassium": [
+          3.8,
+          4.2
+        ],
+        "Hct": [
+          29.2,
+          35.45
+        ],
+        "Hgb": [
+          9.5,
+          11.6
+        ],
+        "WBC": [
+          7.8,
+          11.2
+        ],
+        "Platelets": [
+          159.0,
+          228.0
+        ]
+      },
+      "physiology": {
+        "items_tested": 51,
+        "qualifying_singletons": 51,
+        "pairs_tested_after_apriori_pruning": 1224,
+        "qualifying_pairs": 321,
+        "qualifying_candidates": 372
+      },
+      "observation_process": {
+        "items_tested": 68,
+        "qualifying_singletons": 48,
+        "pairs_tested_after_apriori_pruning": 1114,
+        "qualifying_pairs": 1036,
+        "qualifying_candidates": 1084
+      }
+    }
+  },
+  "confirmation": [
+    {
+      "training_source": "A",
+      "confirmation_source": "A",
+      "family": "physiology",
+      "selected": 10,
+      "with_antecedent": 10,
+      "point_lift_above_one": 10,
+      "interval_above_one": 4,
+      "zero_positive_nonempty_antecedents": 0
+    },
+    {
+      "training_source": "A",
+      "confirmation_source": "B",
+      "family": "physiology",
+      "selected": 10,
+      "with_antecedent": 10,
+      "point_lift_above_one": 9,
+      "interval_above_one": 4,
+      "zero_positive_nonempty_antecedents": 1
+    },
+    {
+      "training_source": "A",
+      "confirmation_source": "A",
+      "family": "observation_process",
+      "selected": 10,
+      "with_antecedent": 10,
+      "point_lift_above_one": 10,
+      "interval_above_one": 10,
+      "zero_positive_nonempty_antecedents": 0
+    },
+    {
+      "training_source": "A",
+      "confirmation_source": "B",
+      "family": "observation_process",
+      "selected": 10,
+      "with_antecedent": 10,
+      "point_lift_above_one": 10,
+      "interval_above_one": 10,
+      "zero_positive_nonempty_antecedents": 0
+    },
+    {
+      "training_source": "B",
+      "confirmation_source": "A",
+      "family": "physiology",
+      "selected": 10,
+      "with_antecedent": 10,
+      "point_lift_above_one": 9,
+      "interval_above_one": 6,
+      "zero_positive_nonempty_antecedents": 0
+    },
+    {
+      "training_source": "B",
+      "confirmation_source": "B",
+      "family": "physiology",
+      "selected": 10,
+      "with_antecedent": 10,
+      "point_lift_above_one": 10,
+      "interval_above_one": 9,
+      "zero_positive_nonempty_antecedents": 0
+    },
+    {
+      "training_source": "B",
+      "confirmation_source": "A",
+      "family": "observation_process",
+      "selected": 10,
+      "with_antecedent": 4,
+      "point_lift_above_one": 4,
+      "interval_above_one": 4,
+      "zero_positive_nonempty_antecedents": 0
+    },
+    {
+      "training_source": "B",
+      "confirmation_source": "B",
+      "family": "observation_process",
+      "selected": 10,
+      "with_antecedent": 10,
+      "point_lift_above_one": 10,
+      "interval_above_one": 10,
+      "zero_positive_nonempty_antecedents": 0
+    }
+  ]
+}

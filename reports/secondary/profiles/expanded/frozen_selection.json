@@ -1,0 +1,12 @@
+{
+  "signature": "41bdfe09c4eafff7dbdaf08125d9b3fae189cd3de7501a6e49c33123a05f5931",
+  "selected_k": 3,
+  "n_components_80": 10,
+  "contrast_variables": [
+    "BUN",
+    "Creatinine",
+    "Hgb"
+  ],
+  "reference_cluster": 2,
+  "selection": "Minimum equal mean rank of descending discovery silhouette, median subsample ARI and smallest-cluster fraction; lower k breaks ties; no outcome used"
+}

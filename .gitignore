@@ -1,0 +1,7 @@
+# Entradas e saídas locais da reprodução.
+/data/
+/derived/
+/reports/
+/.venv/
+__pycache__/
+*.pyc

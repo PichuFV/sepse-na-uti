@@ -1,0 +1,14 @@
+{
+  "selected_k": 2,
+  "signature": "3c2336f752796b49dfbd91478bbd22e5b84a1a65dad1d0f1fc5989f48b6cae26",
+  "n_components_80": 10,
+  "selection": "Minimum mean rank of descending silhouette, median subsample ARI, and smallest-cluster fraction; lower k breaks ties. No outcome used.",
+  "contrast_variables": [
+    "Hgb",
+    "Hct",
+    "MAP"
+  ],
+  "reference_cluster": 1,
+  "bootstrap_replicates": 1000,
+  "bootstrap_seed": 42
+}

@@ -1,0 +1,7 @@
+split,source,matched_cases,matched_controls,patients_in_both_roles,unique_matched_patients,controls_with_later_positive_label
+discovery,all,1119,1119,209,2029,420
+discovery,A,672,672,131,1213,285
+discovery,B,447,447,78,816,135
+confirmation,all,517,517,85,949,176
+confirmation,A,300,300,50,550,119
+confirmation,B,217,217,35,399,57

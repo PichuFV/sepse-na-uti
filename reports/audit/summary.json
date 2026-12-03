@@ -1,0 +1,626 @@
+{
+  "description": "All local PSV files, raw recorded values without imputation or clinical filtering",
+  "patient_status_definition": "ever_positive means at least one SepsisLabel=1 anywhere in the observed record",
+  "hour_definition": "one PSV data row; valid ICULOS is a contiguous sequence of positive integers, which may begin after hour 1",
+  "missing_definition": "NaN is missing; infinity is an anomaly and excluded from finite-value summaries",
+  "first_positive_definition": "first SepsisLabel=1, NOT the clinical sepsis onset; challenge labels start six hours early",
+  "cohort_note": "ICU-reference candidate cohorts require recorded ICU hours1..window (and through48 if bounded). Delayed starts are excluded for incomplete baseline, NOT corrupt data. The explicitly named recorded-row alternative permits delayed starts and uses row indices. Value anomalies are reported without silent filtering.",
+  "quantiles_method": "NumPy percentile with default linear interpolation; patient lengths and first positive times are exact",
+  "numpy_version": "2.2.6",
+  "python_version": "3.13.7",
+  "source_file_counts": {
+    "A": 20336,
+    "B": 20000
+  },
+  "files_discovered": 40336,
+  "files_parsed": 40336,
+  "total_source_bytes": 255057484,
+  "source_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+  "columns": [
+    "HR",
+    "O2Sat",
+    "Temp",
+    "SBP",
+    "MAP",
+    "DBP",
+    "Resp",
+    "EtCO2",
+    "BaseExcess",
+    "HCO3",
+    "FiO2",
+    "pH",
+    "PaCO2",
+    "SaO2",
+    "AST",
+    "BUN",
+    "Alkalinephos",
+    "Calcium",
+    "Chloride",
+    "Creatinine",
+    "Bilirubin_direct",
+    "Glucose",
+    "Lactate",
+    "Magnesium",
+    "Phosphate",
+    "Potassium",
+    "Bilirubin_total",
+    "TroponinI",
+    "Hct",
+    "Hgb",
+    "PTT",
+    "WBC",
+    "Fibrinogen",
+    "Platelets",
+    "Age",
+    "Gender",
+    "Unit1",
+    "Unit2",
+    "HospAdmTime",
+    "ICULOS",
+    "SepsisLabel"
+  ],
+  "overall": {
+    "patients": 40336,
+    "hours": 1552210,
+    "ever_positive_patients": 2932,
+    "never_positive_patients": 37404,
+    "ever_positive_patient_fraction": 0.07268940896469656,
+    "positive_hours": 27916,
+    "positive_hour_fraction": 0.01798467990800214,
+    "recorded_hours_per_patient": {
+      "minimum": 8.0,
+      "p25": 24.0,
+      "median": 38.0,
+      "p75": 47.0,
+      "maximum": 336.0
+    },
+    "recorded_hours_ever_positive": {
+      "minimum": 8.0,
+      "p25": 15.0,
+      "median": 37.5,
+      "p75": 81.0,
+      "maximum": 336.0
+    },
+    "recorded_hours_never_positive": {
+      "minimum": 8.0,
+      "p25": 24.0,
+      "median": 39.0,
+      "p75": 46.0,
+      "maximum": 336.0
+    },
+    "first_positive_iculos": {
+      "minimum": 1.0,
+      "p25": 7.0,
+      "median": 29.0,
+      "p75": 73.0,
+      "maximum": 331.0
+    },
+    "positive_on_first_observed_row": 426,
+    "records_starting_after_icu_hour_one": 8793,
+    "first_recorded_iculos": {
+      "minimum": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "maximum": 304.0
+    },
+    "first_recorded_iculos_ever_positive": {
+      "minimum": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "maximum": 269.0
+    },
+    "first_recorded_iculos_never_positive": {
+      "minimum": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "maximum": 304.0
+    },
+    "positive_hours_per_positive_patient": {
+      "minimum": 1.0,
+      "p25": 9.0,
+      "median": 10.0,
+      "p75": 10.0,
+      "maximum": 10.0
+    },
+    "positive_hour_count_distribution": {
+      "1": 5,
+      "2": 3,
+      "4": 2,
+      "6": 5,
+      "7": 4,
+      "8": 248,
+      "9": 795,
+      "10": 1870
+    },
+    "recorded_hours_from_first_positive_to_end_inclusive": {
+      "minimum": 1.0,
+      "p25": 9.0,
+      "median": 10.0,
+      "p75": 10.0,
+      "maximum": 10.0
+    },
+    "positive_patients_with_at_most_12_positive_hours": 2932,
+    "positive_patients_with_at_most_12_positive_hours_fraction": 1.0,
+    "first_positive_hour_counts": {
+      "after_hour_48": 1072,
+      "hour_1": 370,
+      "hours_13_to_24": 379,
+      "hours_25_to_48": 509,
+      "hours_2_to_6": 336,
+      "hours_7_to_12": 266
+    },
+    "candidate_cohorts": {
+      "first_12_hours": {
+        "baseline_window_hours": 12,
+        "required_followup_hour": null,
+        "requires_at_least_one_later_observed_hour": false,
+        "time_reference": "ICU hour",
+        "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+        "patients_screened": 40336,
+        "excluded_invalid_time_or_label": 0,
+        "excluded_record_starts_after_icu_hour_one": 8793,
+        "excluded_insufficient_recorded_hours": 815,
+        "excluded_positive_label_by_window_end": 376,
+        "eligible_patients": 30352,
+        "eligible_ever_positive": 1452,
+        "eligible_never_positive": 28900
+      },
+      "first_24_hours": {
+        "baseline_window_hours": 24,
+        "required_followup_hour": null,
+        "requires_at_least_one_later_observed_hour": false,
+        "time_reference": "ICU hour",
+        "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+        "patients_screened": 40336,
+        "excluded_invalid_time_or_label": 0,
+        "excluded_record_starts_after_icu_hour_one": 8793,
+        "excluded_insufficient_recorded_hours": 7448,
+        "excluded_positive_label_by_window_end": 214,
+        "eligible_patients": 23881,
+        "eligible_ever_positive": 1154,
+        "eligible_never_positive": 22727
+      },
+      "first_24_hours_with_followup": {
+        "baseline_window_hours": 24,
+        "required_followup_hour": null,
+        "requires_at_least_one_later_observed_hour": true,
+        "time_reference": "ICU hour",
+        "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+        "patients_screened": 40336,
+        "excluded_invalid_time_or_label": 0,
+        "excluded_record_starts_after_icu_hour_one": 8793,
+        "excluded_insufficient_recorded_hours": 7448,
+        "excluded_positive_label_by_window_end": 214,
+        "eligible_patients": 23216,
+        "eligible_ever_positive": 1154,
+        "eligible_never_positive": 22062,
+        "excluded_no_later_observation": 665
+      },
+      "first_24_recorded_hours": {
+        "baseline_window_hours": 24,
+        "required_followup_hour": null,
+        "requires_at_least_one_later_observed_hour": false,
+        "time_reference": "recorded row (first observation is row1)",
+        "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+        "patients_screened": 40336,
+        "excluded_invalid_time_or_label": 0,
+        "excluded_record_starts_after_icu_hour_one": 0,
+        "excluded_insufficient_recorded_hours": 9675,
+        "excluded_positive_label_by_window_end": 281,
+        "eligible_patients": 30380,
+        "eligible_ever_positive": 1563,
+        "eligible_never_positive": 28817
+      },
+      "baseline_24_followup_48": {
+        "baseline_window_hours": 24,
+        "required_followup_hour": 48,
+        "requires_at_least_one_later_observed_hour": false,
+        "time_reference": "ICU hour",
+        "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+        "patients_screened": 40336,
+        "excluded_invalid_time_or_label": 0,
+        "excluded_record_starts_after_icu_hour_one": 8793,
+        "excluded_insufficient_recorded_hours": 23746,
+        "excluded_positive_label_by_window_end": 0,
+        "eligible_patients": 7797,
+        "eligible_ever_positive": 923,
+        "eligible_never_positive": 6874,
+        "positive_in_followup_window": 142,
+        "negative_in_followup_window": 7655,
+        "negative_in_followup_but_positive_later": 781
+      }
+    },
+    "temporal_case_12h": {
+      "window_hours": 12,
+      "definition": "12 recorded hours immediately before the first positive label, excluding the first positive row; delayed starts allowed if preceding history is complete",
+      "positive_patients_screened": 2932,
+      "eligible_positive_patients": 1939,
+      "excluded_invalid_time_or_label": 0,
+      "excluded_insufficient_prelabel_history": 993
+    }
+  },
+  "by_source": {
+    "A": {
+      "patients": 20336,
+      "hours": 790215,
+      "ever_positive_patients": 1790,
+      "never_positive_patients": 18546,
+      "ever_positive_patient_fraction": 0.08802124311565697,
+      "positive_hours": 17136,
+      "positive_hour_fraction": 0.02168523756192935,
+      "recorded_hours_per_patient": {
+        "minimum": 8.0,
+        "p25": 25.0,
+        "median": 39.0,
+        "p75": 47.0,
+        "maximum": 336.0
+      },
+      "recorded_hours_ever_positive": {
+        "minimum": 8.0,
+        "p25": 17.0,
+        "median": 38.0,
+        "p75": 80.0,
+        "maximum": 336.0
+      },
+      "recorded_hours_never_positive": {
+        "minimum": 8.0,
+        "p25": 25.0,
+        "median": 39.0,
+        "p75": 47.0,
+        "maximum": 336.0
+      },
+      "first_positive_iculos": {
+        "minimum": 1.0,
+        "p25": 8.0,
+        "median": 29.5,
+        "p75": 73.0,
+        "maximum": 331.0
+      },
+      "positive_on_first_observed_row": 203,
+      "records_starting_after_icu_hour_one": 7497,
+      "first_recorded_iculos": {
+        "minimum": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "maximum": 304.0
+      },
+      "first_recorded_iculos_ever_positive": {
+        "minimum": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "maximum": 269.0
+      },
+      "first_recorded_iculos_never_positive": {
+        "minimum": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "maximum": 304.0
+      },
+      "positive_hours_per_positive_patient": {
+        "minimum": 6.0,
+        "p25": 9.0,
+        "median": 10.0,
+        "p75": 10.0,
+        "maximum": 10.0
+      },
+      "positive_hour_count_distribution": {
+        "6": 2,
+        "7": 2,
+        "8": 93,
+        "9": 564,
+        "10": 1129
+      },
+      "recorded_hours_from_first_positive_to_end_inclusive": {
+        "minimum": 6.0,
+        "p25": 9.0,
+        "median": 10.0,
+        "p75": 10.0,
+        "maximum": 10.0
+      },
+      "positive_patients_with_at_most_12_positive_hours": 1790,
+      "positive_patients_with_at_most_12_positive_hours_fraction": 1.0,
+      "first_positive_hour_counts": {
+        "after_hour_48": 673,
+        "hour_1": 153,
+        "hours_13_to_24": 250,
+        "hours_25_to_48": 293,
+        "hours_2_to_6": 227,
+        "hours_7_to_12": 194
+      },
+      "candidate_cohorts": {
+        "first_12_hours": {
+          "baseline_window_hours": 12,
+          "required_followup_hour": null,
+          "requires_at_least_one_later_observed_hour": false,
+          "time_reference": "ICU hour",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20336,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 7497,
+          "excluded_insufficient_recorded_hours": 305,
+          "excluded_positive_label_by_window_end": 239,
+          "eligible_patients": 12295,
+          "eligible_ever_positive": 776,
+          "eligible_never_positive": 11519
+        },
+        "first_24_hours": {
+          "baseline_window_hours": 24,
+          "required_followup_hour": null,
+          "requires_at_least_one_later_observed_hour": false,
+          "time_reference": "ICU hour",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20336,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 7497,
+          "excluded_insufficient_recorded_hours": 2665,
+          "excluded_positive_label_by_window_end": 136,
+          "eligible_patients": 10038,
+          "eligible_ever_positive": 594,
+          "eligible_never_positive": 9444
+        },
+        "first_24_hours_with_followup": {
+          "baseline_window_hours": 24,
+          "required_followup_hour": null,
+          "requires_at_least_one_later_observed_hour": true,
+          "time_reference": "ICU hour",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20336,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 7497,
+          "excluded_insufficient_recorded_hours": 2665,
+          "excluded_positive_label_by_window_end": 136,
+          "eligible_patients": 9769,
+          "eligible_ever_positive": 594,
+          "eligible_never_positive": 9175,
+          "excluded_no_later_observation": 269
+        },
+        "first_24_recorded_hours": {
+          "baseline_window_hours": 24,
+          "required_followup_hour": null,
+          "requires_at_least_one_later_observed_hour": false,
+          "time_reference": "recorded row (first observation is row1)",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20336,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 0,
+          "excluded_insufficient_recorded_hours": 4499,
+          "excluded_positive_label_by_window_end": 192,
+          "eligible_patients": 15645,
+          "eligible_ever_positive": 949,
+          "eligible_never_positive": 14696
+        },
+        "baseline_24_followup_48": {
+          "baseline_window_hours": 24,
+          "required_followup_hour": 48,
+          "requires_at_least_one_later_observed_hour": false,
+          "time_reference": "ICU hour",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20336,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 7497,
+          "excluded_insufficient_recorded_hours": 9406,
+          "excluded_positive_label_by_window_end": 0,
+          "eligible_patients": 3433,
+          "eligible_ever_positive": 481,
+          "eligible_never_positive": 2952,
+          "positive_in_followup_window": 67,
+          "negative_in_followup_window": 3366,
+          "negative_in_followup_but_positive_later": 414
+        }
+      },
+      "temporal_case_12h": {
+        "window_hours": 12,
+        "definition": "12 recorded hours immediately before the first positive label, excluding the first positive row; delayed starts allowed if preceding history is complete",
+        "positive_patients_screened": 1790,
+        "eligible_positive_patients": 1196,
+        "excluded_invalid_time_or_label": 0,
+        "excluded_insufficient_prelabel_history": 594
+      }
+    },
+    "B": {
+      "patients": 20000,
+      "hours": 761995,
+      "ever_positive_patients": 1142,
+      "never_positive_patients": 18858,
+      "ever_positive_patient_fraction": 0.0571,
+      "positive_hours": 10780,
+      "positive_hour_fraction": 0.014147074455869133,
+      "recorded_hours_per_patient": {
+        "minimum": 8.0,
+        "p25": 23.0,
+        "median": 38.0,
+        "p75": 47.0,
+        "maximum": 336.0
+      },
+      "recorded_hours_ever_positive": {
+        "minimum": 8.0,
+        "p25": 13.0,
+        "median": 37.0,
+        "p75": 82.0,
+        "maximum": 336.0
+      },
+      "recorded_hours_never_positive": {
+        "minimum": 8.0,
+        "p25": 23.0,
+        "median": 38.0,
+        "p75": 46.0,
+        "maximum": 336.0
+      },
+      "first_positive_iculos": {
+        "minimum": 1.0,
+        "p25": 4.25,
+        "median": 28.5,
+        "p75": 74.0,
+        "maximum": 331.0
+      },
+      "positive_on_first_observed_row": 223,
+      "records_starting_after_icu_hour_one": 1296,
+      "first_recorded_iculos": {
+        "minimum": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 1.0,
+        "maximum": 26.0
+      },
+      "first_recorded_iculos_ever_positive": {
+        "minimum": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 1.0,
+        "maximum": 15.0
+      },
+      "first_recorded_iculos_never_positive": {
+        "minimum": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 1.0,
+        "maximum": 26.0
+      },
+      "positive_hours_per_positive_patient": {
+        "minimum": 1.0,
+        "p25": 9.0,
+        "median": 10.0,
+        "p75": 10.0,
+        "maximum": 10.0
+      },
+      "positive_hour_count_distribution": {
+        "1": 5,
+        "2": 3,
+        "4": 2,
+        "6": 3,
+        "7": 2,
+        "8": 155,
+        "9": 231,
+        "10": 741
+      },
+      "recorded_hours_from_first_positive_to_end_inclusive": {
+        "minimum": 1.0,
+        "p25": 9.0,
+        "median": 10.0,
+        "p75": 10.0,
+        "maximum": 10.0
+      },
+      "positive_patients_with_at_most_12_positive_hours": 1142,
+      "positive_patients_with_at_most_12_positive_hours_fraction": 1.0,
+      "first_positive_hour_counts": {
+        "after_hour_48": 399,
+        "hour_1": 217,
+        "hours_13_to_24": 129,
+        "hours_25_to_48": 216,
+        "hours_2_to_6": 109,
+        "hours_7_to_12": 72
+      },
+      "candidate_cohorts": {
+        "first_12_hours": {
+          "baseline_window_hours": 12,
+          "required_followup_hour": null,
+          "requires_at_least_one_later_observed_hour": false,
+          "time_reference": "ICU hour",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20000,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 1296,
+          "excluded_insufficient_recorded_hours": 510,
+          "excluded_positive_label_by_window_end": 137,
+          "eligible_patients": 18057,
+          "eligible_ever_positive": 676,
+          "eligible_never_positive": 17381
+        },
+        "first_24_hours": {
+          "baseline_window_hours": 24,
+          "required_followup_hour": null,
+          "requires_at_least_one_later_observed_hour": false,
+          "time_reference": "ICU hour",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20000,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 1296,
+          "excluded_insufficient_recorded_hours": 4783,
+          "excluded_positive_label_by_window_end": 78,
+          "eligible_patients": 13843,
+          "eligible_ever_positive": 560,
+          "eligible_never_positive": 13283
+        },
+        "first_24_hours_with_followup": {
+          "baseline_window_hours": 24,
+          "required_followup_hour": null,
+          "requires_at_least_one_later_observed_hour": true,
+          "time_reference": "ICU hour",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20000,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 1296,
+          "excluded_insufficient_recorded_hours": 4783,
+          "excluded_positive_label_by_window_end": 78,
+          "eligible_patients": 13447,
+          "eligible_ever_positive": 560,
+          "eligible_never_positive": 12887,
+          "excluded_no_later_observation": 396
+        },
+        "first_24_recorded_hours": {
+          "baseline_window_hours": 24,
+          "required_followup_hour": null,
+          "requires_at_least_one_later_observed_hour": false,
+          "time_reference": "recorded row (first observation is row1)",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20000,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 0,
+          "excluded_insufficient_recorded_hours": 5176,
+          "excluded_positive_label_by_window_end": 89,
+          "eligible_patients": 14735,
+          "eligible_ever_positive": 614,
+          "eligible_never_positive": 14121
+        },
+        "baseline_24_followup_48": {
+          "baseline_window_hours": 24,
+          "required_followup_hour": 48,
+          "requires_at_least_one_later_observed_hour": false,
+          "time_reference": "ICU hour",
+          "exclusion_order": "invalid time or label, starts after ICU hour one (ICU-reference only), insufficient hours, positive label by baseline end, no later observation (when required)",
+          "patients_screened": 20000,
+          "excluded_invalid_time_or_label": 0,
+          "excluded_record_starts_after_icu_hour_one": 1296,
+          "excluded_insufficient_recorded_hours": 14340,
+          "excluded_positive_label_by_window_end": 0,
+          "eligible_patients": 4364,
+          "eligible_ever_positive": 442,
+          "eligible_never_positive": 3922,
+          "positive_in_followup_window": 75,
+          "negative_in_followup_window": 4289,
+          "negative_in_followup_but_positive_later": 367
+        }
+      },
+      "temporal_case_12h": {
+        "window_hours": 12,
+        "definition": "12 recorded hours immediately before the first positive label, excluding the first positive row; delayed starts allowed if preceding history is complete",
+        "positive_patients_screened": 1142,
+        "eligible_positive_patients": 743,
+        "excluded_invalid_time_or_label": 0,
+        "excluded_insufficient_prelabel_history": 399
+      }
+    }
+  },
+  "anomaly_counts": {},
+  "anomaly_examples": {},
+  "checks_performed": [
+    "41 exact ordered header names",
+    "numeric table parsing",
+    "nonempty 41-column rows",
+    "no infinite values",
+    "ICULOS contiguous positive integer hours; delayed first recorded hour described separately",
+    "nonmissing binary labels",
+    "no positive-to-negative label reversal",
+    "Age Gender HospAdmTime constant within patient",
+    "Gender Unit1 Unit2 codes in 0/1/NaN",
+    "Unit1 and Unit2 not simultaneously one",
+    "unique patient filename stems",
+    "unique file SHA256 hashes"
+  ]
+}

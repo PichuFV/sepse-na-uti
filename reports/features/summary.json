@@ -1,0 +1,33 @@
+{
+  "primary_patients": 23216,
+  "selected_features": [
+    "HR",
+    "O2Sat",
+    "Temp",
+    "SBP",
+    "MAP",
+    "Resp",
+    "BUN",
+    "Calcium",
+    "Creatinine",
+    "Glucose",
+    "Magnesium",
+    "Potassium",
+    "Hct",
+    "Hgb",
+    "WBC",
+    "Platelets"
+  ],
+  "discovery_patients": 16251,
+  "confirmation_patients": 6965,
+  "seed": 42,
+  "confirmation_rounding": "floor(0.30 * stratum_n + 0.5), nearest integer with half-up ties",
+  "split_order": "primary first then nonprimary, within each sourceA/B and outcome0/1; sorted patient IDs; one NumPy default_rng42 stream",
+  "raw_source_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+  "patient_split_sha256": "6ad34975417b13417f80265b34e08b403bf12f048cd60056296b9756a82f6e68",
+  "code_sha256": "22c45beab679ad290a9b5dc8a110028d570ae42e5baf5ee9c2c65d5f777acd67",
+  "artifacts": {
+    "derived\\primary_features.npz": "7f0e8968c76f30f2963a8a25bcf6c5fba51f3c856db77f696ce865c65deec6d4",
+    "derived\\prepared.npz": "9af29a71875a2de357d13b0216a986a2c133130c86d112f458d885e6896ab203"
+  }
+}

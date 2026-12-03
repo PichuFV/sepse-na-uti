@@ -1,0 +1,940 @@
+family,rule_id,antecedent,selection_status,selection_rank,selection_reason
+physiology,6ebc9c5f05e969a6,BUN=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,c5ba2d2ff8322eba,BUN=upper,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,7bd9ece7b0560aba,Calcium=lower,selected,2,"Selected by discovery lift, joint count, then antecedent name"
+physiology,5fd17423d5fa31be,Calcium=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,d315dfe441717d7d,Creatinine=lower,selected,9,"Selected by discovery lift, joint count, then antecedent name"
+physiology,67982bab52516ff1,Creatinine=upper,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,c72db9a48250b625,Glucose=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,983559f3e45c40d2,Glucose=middle,selected,4,"Selected by discovery lift, joint count, then antecedent name"
+physiology,8e96b832c5573040,HR=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,017781afa55faa03,HR=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,6784bf10b1ec1d5a,HR=upper,selected,7,"Selected by discovery lift, joint count, then antecedent name"
+physiology,e647e51d04d16f4e,Hct=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,fb30f901d2b3641f,Hct=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,810a22dbbb54928c,Hgb=lower,selected,8,"Selected by discovery lift, joint count, then antecedent name"
+physiology,5f49c4da9fadcb4c,Hgb=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,d912411f1f78ad3e,Hgb=upper,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,d9d06d08f85b403a,MAP=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,adabaec46f274b34,MAP=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,07edf9b926c4e968,Magnesium=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,e38ce0a8cb999109,Magnesium=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,a80f092d5d5a217f,O2Sat=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,02e7217e94b34f4d,O2Sat=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,510a22a053c7a02c,O2Sat=upper,selected,6,"Selected by discovery lift, joint count, then antecedent name"
+physiology,347a889a9eb09044,Platelets=lower,selected,5,"Selected by discovery lift, joint count, then antecedent name"
+physiology,3e6a7d9ca206300b,Platelets=upper,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,c93b6d4a5143c4e5,Potassium=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,88c90665da3bb968,Potassium=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,a26abf37567e799b,Potassium=upper,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,7f7b738c7646b96f,Resp=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,f468fd22d9000354,Resp=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,6d741e7f05c76ac7,Resp=upper,selected,1,"Selected by discovery lift, joint count, then antecedent name"
+physiology,6667f3aee7b1b233,SBP=lower,selected,10,"Selected by discovery lift, joint count, then antecedent name"
+physiology,0e13c15761be87ee,SBP=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,9dbf41c77317319f,Temp=middle,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,dc0f92a623732252,Temp=upper,selected,3,"Selected by discovery lift, joint count, then antecedent name"
+physiology,a3fa6d1f936b2135,WBC=lower,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,b48145522ebd4612,WBC=upper,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+physiology,41bc37d82589f9a0,BUN=lower AND Creatinine=lower,redundant_pair,,Confidence did not exceed subset(s): BUN=lower; Creatinine=lower
+physiology,90ddbb22374ea8db,Hct=lower AND Hgb=lower,redundant_pair,,Confidence did not exceed subset(s): Hct=lower; Hgb=lower
+observation_process,90778abe50df7aaf,AST=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,083a5525c4095765,AST=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,594039c1c80d513c,Alkalinephos=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,150c1715ed60b181,Alkalinephos=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4dbeb1dbf873debe,BUN=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,37de092d25c01959,BaseExcess=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4feaf2660ba22848,BaseExcess=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,163a3344a14d40eb,Bilirubin_direct=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,cb1f60dc2755cc81,Bilirubin_total=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ba4fe60004ff8050,Bilirubin_total=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7c99ac3aa0cd2b5c,Calcium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a13fb7b87f5cb560,Chloride=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4bc3d189de5cded0,Chloride=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1730a7722f9fee65,Creatinine=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ec053451a378f44a,DBP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f2cee7b1c38f830a,EtCO2=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ecf97af82d910d68,FiO2=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,de57f65d60490fe3,FiO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,84195e8323278004,Fibrinogen=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,0abf82aeff1b779b,Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,118a70c05811c1e0,HCO3=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,948306a7b4f835b3,HCO3=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,58ce86e3686f236f,HR=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5f6ab01020d1f68c,Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e9d11763eb7ccd17,Hgb=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,178b29b0f7077711,Lactate=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,890aa92a5f50179c,Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,00a373c638ce5e92,MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1e957acc2fef4149,Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d30aa338ff5a7f3b,O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6a563c3de7d1a069,PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e9cf38ce7e9554b1,PTT=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8dd22ad60b5e781e,PaCO2=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,485bdfb703f89458,PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4753cf07caee6b97,Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7116161ed2c52eea,Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,dcbeb980541b8889,Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,58e827e45c010c12,Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,49cf8baca14d1eea,SBP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2f9b3ae92acdfd27,SaO2=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2d3e1d1bc74e723a,SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e1d859b83f281af4,Temp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7ff4e72c9a628b22,TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,25ef57bf5f16374b,WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,903676db931cb074,pH=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6c7beacf5934369d,pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,44337d025ea0f708,AST=missing AND Alkalinephos=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e02545acfc8e2248,AST=missing AND BUN=observed,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,913c7facb2bf01a3,AST=missing AND BaseExcess=missing,redundant_pair,,Confidence did not exceed subset(s): AST=missing; BaseExcess=missing
+observation_process,6c370b988092a80d,AST=missing AND Bilirubin_direct=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing
+observation_process,db133be5cd79fd5f,AST=missing AND Bilirubin_total=missing,redundant_pair,,Confidence did not exceed subset(s): AST=missing; Bilirubin_total=missing
+observation_process,2c6a9934c58bed28,AST=missing AND Calcium=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,6f0b64f991f19f41,AST=missing AND Chloride=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,90c92f82df4703e4,AST=missing AND Creatinine=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,71e831ddfba17e40,AST=missing AND DBP=observed,redundant_pair,,Confidence did not exceed subset(s): AST=missing; DBP=observed
+observation_process,fc2a424704d70e72,AST=missing AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): AST=missing; EtCO2=missing
+observation_process,35b9c3b4dac898c0,AST=missing AND FiO2=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,ab01369b3f181f53,AST=missing AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): AST=missing; Fibrinogen=missing
+observation_process,806ec3dc1eea9c7a,AST=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,b7e6925e51025f1b,AST=missing AND HCO3=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,a1b0f318f4626320,AST=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,8bcabe855bb91a2a,AST=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,06e1064b17f24d70,AST=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,5ef029e32c4ce54f,AST=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): AST=missing; Lactate=missing
+observation_process,b495aadd37c48000,AST=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,10aa4756ac3ebcf5,AST=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,f55e303dedb66415,AST=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,40363dbce8239b91,AST=missing AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): AST=missing; PTT=missing
+observation_process,fcecdd610baac2de,AST=missing AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,add58b7f01415092,AST=missing AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,9964e6ccea2fe3ed,AST=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,bedf6c8dc075364d,AST=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,83193322f490fc5c,AST=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,a150cf7b129630d7,AST=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,2e20ec3b98299674,AST=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): AST=missing; SaO2=missing
+observation_process,a00fae88552b793f,AST=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,12f8f648c64d2973,AST=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,b64a9aeaceb6d99f,AST=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,e8ea9860bb24f03a,AST=missing AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,537f3c9ce3a74638,AST=observed AND Alkalinephos=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,65b80a096a1a5ddc,AST=observed AND BUN=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,11c88cf69d7d0a3c,AST=observed AND BaseExcess=missing,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,8ac07cd300263895,AST=observed AND Bilirubin_direct=missing,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,72489c7e21c54f59,AST=observed AND Bilirubin_total=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,c9ce01873eec404b,AST=observed AND Calcium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9a825a1b74a6e6c7,AST=observed AND Creatinine=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,de498c16ee663fcc,AST=observed AND DBP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,078d2a7ae2717378,AST=observed AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,6874dec45d345f71,AST=observed AND Fibrinogen=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,18960d330b81dc30,AST=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,987da39a93f7ca8d,AST=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,ba2fd16d85819c02,AST=observed AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,083954cee71cdb5f,AST=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,bac356402b9d4b17,AST=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,bee857b9f4ba63b1,AST=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ec5c4dcf79a9e4dd,AST=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3a203ad2ad7f6f2d,AST=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7a000e183cdd9b8a,AST=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,72bd2b0cae410736,AST=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ec0555f7c5b6e24a,AST=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,25981b06ab415e6b,AST=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,441aa88b6686afe6,AST=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,acadfa8f9b054542,AST=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f31f1980dc032400,AST=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): AST=observed
+observation_process,87298a57277e0b03,Alkalinephos=missing AND BUN=observed,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,283483b1e6a72ee5,Alkalinephos=missing AND BaseExcess=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=missing; BaseExcess=missing
+observation_process,df572d65517eaecc,Alkalinephos=missing AND Bilirubin_direct=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing
+observation_process,e027e85d2f1da344,Alkalinephos=missing AND Bilirubin_total=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=missing; Bilirubin_total=missing
+observation_process,286b68ad81f31189,Alkalinephos=missing AND Calcium=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,f86af4d72c31896f,Alkalinephos=missing AND Chloride=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,4cdd090cbb7240d2,Alkalinephos=missing AND Creatinine=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,9e84b8d16ec8ef3c,Alkalinephos=missing AND DBP=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=missing; DBP=observed
+observation_process,00fbada27e445cb2,Alkalinephos=missing AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=missing; EtCO2=missing
+observation_process,a268688d5a40db31,Alkalinephos=missing AND FiO2=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,e08f7cb7dc0e0ba8,Alkalinephos=missing AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=missing; Fibrinogen=missing
+observation_process,faaf60b9db75a553,Alkalinephos=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,8e6bb3d105b20aba,Alkalinephos=missing AND HCO3=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,55b09cd077a3da85,Alkalinephos=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,9f84af2cb596db62,Alkalinephos=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,316548e75adedab4,Alkalinephos=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,fdace5ebfde3c7b6,Alkalinephos=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=missing; Lactate=missing
+observation_process,f131e519141e8202,Alkalinephos=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,33508572f2f77b7a,Alkalinephos=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,b08f84a058b7821d,Alkalinephos=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,6a66d9334469818c,Alkalinephos=missing AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=missing; PTT=missing
+observation_process,53e0646e3f0b4cf4,Alkalinephos=missing AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,b06b12f4b89386ee,Alkalinephos=missing AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,5817dbaebdc7e18f,Alkalinephos=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,a0e913d3231f000b,Alkalinephos=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,4bd7aa96862d2bc1,Alkalinephos=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,b4860fe400b781fd,Alkalinephos=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,72dc683200ae1ded,Alkalinephos=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=missing; SaO2=missing
+observation_process,416137df94a302e9,Alkalinephos=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,a65d7670a4480dc5,Alkalinephos=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,3cfeaf670656705b,Alkalinephos=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,8121174510f3d6ca,Alkalinephos=missing AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,0d84d75a0ebdd796,Alkalinephos=observed AND BUN=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f50625020bfed796,Alkalinephos=observed AND BaseExcess=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,211aa4b7e3df3522,Alkalinephos=observed AND Bilirubin_direct=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,d9b6b5245df978f3,Alkalinephos=observed AND Bilirubin_total=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed; Bilirubin_total=observed
+observation_process,697f4480c865d344,Alkalinephos=observed AND Calcium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,0d4b95a1e155ffc8,Alkalinephos=observed AND Creatinine=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1d84c28c810bef5f,Alkalinephos=observed AND DBP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,0f9dd4d6e93176ac,Alkalinephos=observed AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,b894acbd6fda1db4,Alkalinephos=observed AND Fibrinogen=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,597dca91094e5d21,Alkalinephos=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e7247076f5cb6a72,Alkalinephos=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,075fb7dd9070f631,Alkalinephos=observed AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,0b735ff4909a4565,Alkalinephos=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,17a5116907e3856c,Alkalinephos=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d2e20e86c4230940,Alkalinephos=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a71ab1a8a9f589e0,Alkalinephos=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,471a3002235a4fef,Alkalinephos=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,cbbd69ec320eaf3d,Alkalinephos=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,d44a4247f9a37789,Alkalinephos=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,342708d9c4867709,Alkalinephos=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6ac00450e3e7e157,Alkalinephos=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,63157e0dd3a0750c,Alkalinephos=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,eaf1019f07cfc025,Alkalinephos=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e8ba6cf4c09a3744,Alkalinephos=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): Alkalinephos=observed
+observation_process,2f557b1bb13d187f,BUN=observed AND BaseExcess=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,0dbf427022e2e5ac,BUN=observed AND BaseExcess=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ed63ebef5b15deb1,BUN=observed AND Bilirubin_direct=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,16a4b99adf2de8e4,BUN=observed AND Bilirubin_total=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,37eab98828381ccc,BUN=observed AND Bilirubin_total=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1d0a701bae9824f6,BUN=observed AND Calcium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,345c0258f9e8205e,BUN=observed AND Chloride=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,59d708774432f7dd,BUN=observed AND Chloride=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9614da78a82cc6a6,BUN=observed AND Creatinine=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a2afcc6d85834dad,BUN=observed AND DBP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,afccd8f65b899fcd,BUN=observed AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,547640432d142855,BUN=observed AND FiO2=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,ad0f817cbead6d28,BUN=observed AND FiO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c0c20c1c5504c649,BUN=observed AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,ca032eba5c8374a0,BUN=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1afe9ab3128116b3,BUN=observed AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,9652fad5ef1480d5,BUN=observed AND HCO3=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c32b30b6874cf7a7,BUN=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,3aa3594feb352c99,BUN=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ae133c01d561d819,BUN=observed AND Hgb=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,283977782a6156a2,BUN=observed AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,11f6d038eacae239,BUN=observed AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4407c9e23c6e4d5b,BUN=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ab8692b6f89e3c9f,BUN=observed AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,e2bab6b1c806e84f,BUN=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,93c642e3157f64f0,BUN=observed AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ad91b50ebb97e0e1,BUN=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,daf97f2ec9db4a4d,BUN=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,9f458e3a4b3aa1b1,BUN=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6eb9951cf359c741,BUN=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,28349cda10e85577,BUN=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,bca0dc3640b84cbb,BUN=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,17c3244532ebc10b,BUN=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c477e51dfa680df6,BUN=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,339c878e93311fe6,BUN=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,4d03dce1cc67dd1f,BUN=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,b850a0d29743e91d,BUN=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,16ad24033b1bc6f5,BUN=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,78551202d9206730,BUN=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9146021a88d34070,BUN=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): BUN=observed
+observation_process,181a2a3671739da4,BUN=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f5ce66ca43e6526f,BaseExcess=missing AND Bilirubin_direct=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing; Bilirubin_direct=missing
+observation_process,be8c9b64106b3fb5,BaseExcess=missing AND Bilirubin_total=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing; Bilirubin_total=missing
+observation_process,58275399fe592458,BaseExcess=missing AND Bilirubin_total=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,6e4b08a9aff1808e,BaseExcess=missing AND Calcium=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,49caf8b6d41d0604,BaseExcess=missing AND Chloride=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing
+observation_process,b8bdef8929a803f3,BaseExcess=missing AND Creatinine=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,ae2eb3d72efb879f,BaseExcess=missing AND DBP=observed,redundant_pair,,Confidence did not exceed subset(s): DBP=observed
+observation_process,5f4d6056652e4841,BaseExcess=missing AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing; EtCO2=missing
+observation_process,2207e7d644ce3653,BaseExcess=missing AND FiO2=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing; FiO2=missing
+observation_process,c376b7484818427a,BaseExcess=missing AND FiO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8719c9c1f1d2229c,BaseExcess=missing AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing; Fibrinogen=missing
+observation_process,622cfb9b26aea5bc,BaseExcess=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,f6e36ccd17ae7d1f,BaseExcess=missing AND HCO3=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,29f70c514166eec7,BaseExcess=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,583551604ddc9ace,BaseExcess=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,3412204d598be383,BaseExcess=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,3aff890a4b1c5dc1,BaseExcess=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing; Lactate=missing
+observation_process,fd510953b39dcf73,BaseExcess=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,47b43ea1b9fe1d5d,BaseExcess=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,d819762fa04a7826,BaseExcess=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,49058dec3e84233f,BaseExcess=missing AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c046cf9065d8b6ef,BaseExcess=missing AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing
+observation_process,e5094efc7fd00d42,BaseExcess=missing AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,8dae89742b6d243f,BaseExcess=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,c3f5c74075f6f1de,BaseExcess=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,b4cf2776067055c3,BaseExcess=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,4b75472b0944ea07,BaseExcess=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,7e212503d3c40d17,BaseExcess=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing; SaO2=missing
+observation_process,00e108d817ccddaf,BaseExcess=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,096373895d9d0352,BaseExcess=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,a5be3754c531d084,BaseExcess=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,9c8fc5f9404c2709,BaseExcess=missing AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=missing; pH=missing
+observation_process,acd97a11ac7be2ad,BaseExcess=observed AND Bilirubin_direct=missing,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=observed
+observation_process,25313dc534ec7f3c,BaseExcess=observed AND Calcium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f54f3e8a5c82c832,BaseExcess=observed AND Chloride=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a63b036a01edc803,BaseExcess=observed AND Creatinine=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4377cde4e2299597,BaseExcess=observed AND DBP=observed,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=observed
+observation_process,a39581692b9316c5,BaseExcess=observed AND EtCO2=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,671e6b5f05a9876d,BaseExcess=observed AND FiO2=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,8670bd673a177e33,BaseExcess=observed AND Fibrinogen=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,adde3034b4332542,BaseExcess=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1f46f72742b93fd4,BaseExcess=observed AND HCO3=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,616e0615b7482784,BaseExcess=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=observed
+observation_process,4edcf1675c977847,BaseExcess=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7d02cb3e040a8170,BaseExcess=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=observed
+observation_process,10e4cead94fab1cf,BaseExcess=observed AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=observed
+observation_process,54c7b3e6c2fcff37,BaseExcess=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,570479e8306833e8,BaseExcess=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e11d8d40768be4f2,BaseExcess=observed AND PTT=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,00988f01a8c156fd,BaseExcess=observed AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,1e427c8212abf851,BaseExcess=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,dfc85f73b01b4663,BaseExcess=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2c0cccaddbb29321,BaseExcess=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,47a749361dff8d5b,BaseExcess=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d13234114f48c0bf,BaseExcess=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=observed
+observation_process,20f872ffd8aa41c1,BaseExcess=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=observed
+observation_process,ae7b1c0580448244,BaseExcess=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,76e3388dc06c5213,BaseExcess=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6210d3bea2296775,BaseExcess=observed AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): BaseExcess=observed; pH=observed
+observation_process,e1f8a0b9b5d1457c,Bilirubin_direct=missing AND Bilirubin_total=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing
+observation_process,69b117bd670f9e52,Bilirubin_direct=missing AND Bilirubin_total=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,e0dcd60d7d623498,Bilirubin_direct=missing AND Calcium=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,3e8257e13e1d9ebe,Bilirubin_direct=missing AND Chloride=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; Chloride=missing
+observation_process,598ab9cf581fa43f,Bilirubin_direct=missing AND Chloride=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,df4a17ae534fc152,Bilirubin_direct=missing AND Creatinine=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,72992f1c528321b0,Bilirubin_direct=missing AND DBP=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; DBP=observed
+observation_process,1389614b4751f810,Bilirubin_direct=missing AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; EtCO2=missing
+observation_process,2fb3ada0761e120c,Bilirubin_direct=missing AND FiO2=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; FiO2=missing
+observation_process,ffdcfacc3cf83050,Bilirubin_direct=missing AND FiO2=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,518043937dfcd1cf,Bilirubin_direct=missing AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing
+observation_process,a2a132e03b5a2fb0,Bilirubin_direct=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,b9675f2be8e55149,Bilirubin_direct=missing AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; HCO3=missing
+observation_process,559054ee46733d13,Bilirubin_direct=missing AND HCO3=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,5e729f49eda80c0d,Bilirubin_direct=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,ed24251d7a4bc142,Bilirubin_direct=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,86865e07e4c16581,Bilirubin_direct=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,1aadf351b7ad1d3c,Bilirubin_direct=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; Lactate=missing
+observation_process,cb7e31ccab6f015d,Bilirubin_direct=missing AND Lactate=observed,redundant_pair,,Confidence did not exceed subset(s): Lactate=observed
+observation_process,f51fffe6db94641f,Bilirubin_direct=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,e843b66107658b10,Bilirubin_direct=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,b3437e7f5a4fa57f,Bilirubin_direct=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,30c3d6edf33f97d9,Bilirubin_direct=missing AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): PTT=missing
+observation_process,236a5265780e501c,Bilirubin_direct=missing AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; PTT=observed
+observation_process,e46ea3fe9a04a1a7,Bilirubin_direct=missing AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; PaCO2=missing
+observation_process,1f67f25d4e375bcb,Bilirubin_direct=missing AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,5b263fa1cbc7c448,Bilirubin_direct=missing AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,c8b45f28b7cf5c7f,Bilirubin_direct=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,8b5bf87112920008,Bilirubin_direct=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,ba8925e0a4be85c1,Bilirubin_direct=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,514f104d3d94eb2a,Bilirubin_direct=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; SBP=observed
+observation_process,df93c8b16f773479,Bilirubin_direct=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; SaO2=missing
+observation_process,55f733e3c75bf232,Bilirubin_direct=missing AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,aab8b340417f604d,Bilirubin_direct=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; Temp=observed
+observation_process,922a50d497c04f05,Bilirubin_direct=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,784b56f53c6c7816,Bilirubin_direct=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,adbff7221946a20e,Bilirubin_direct=missing AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_direct=missing; pH=missing
+observation_process,cadc4af7884f3b8e,Bilirubin_direct=missing AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,5015ca16bdf23014,Bilirubin_total=missing AND Calcium=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,61a3888db23f9c3f,Bilirubin_total=missing AND Chloride=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,4876c26d6a213d17,Bilirubin_total=missing AND Creatinine=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,fc91d78fffdb7a10,Bilirubin_total=missing AND DBP=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=missing; DBP=observed
+observation_process,4f0a802171c07d69,Bilirubin_total=missing AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=missing; EtCO2=missing
+observation_process,c44f3d507dafcdce,Bilirubin_total=missing AND FiO2=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,1db53ebb0c70c274,Bilirubin_total=missing AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=missing; Fibrinogen=missing
+observation_process,3e46358dae45b6cd,Bilirubin_total=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,60347a6b8f423a2b,Bilirubin_total=missing AND HCO3=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,ce89687ac35ffd55,Bilirubin_total=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,90687c825c757aec,Bilirubin_total=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,730b721e19901675,Bilirubin_total=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,0d1c149d39729b6f,Bilirubin_total=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=missing; Lactate=missing
+observation_process,bf6a7cfbd461fec7,Bilirubin_total=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,b8ef351acef1c53a,Bilirubin_total=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,45dbd26f4efe1794,Bilirubin_total=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,e2e6e861592de119,Bilirubin_total=missing AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=missing; PTT=missing
+observation_process,cfa33f2b139a1516,Bilirubin_total=missing AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,273643ca8d02cda3,Bilirubin_total=missing AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,4c81abcfe20f31c6,Bilirubin_total=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,450f208e38af3081,Bilirubin_total=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,872c6bfd0996e867,Bilirubin_total=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,c34f28060cb1186a,Bilirubin_total=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,b80de2ff34d93e14,Bilirubin_total=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=missing; SaO2=missing
+observation_process,76b2d8e17b136327,Bilirubin_total=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=missing; Temp=observed
+observation_process,eb33bfc6c73b9521,Bilirubin_total=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,43153c03ae4441fa,Bilirubin_total=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,fafcaa77d8a97f86,Bilirubin_total=missing AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,84c2e8cca0c83015,Bilirubin_total=observed AND Calcium=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,b7d577c7adac270b,Bilirubin_total=observed AND Creatinine=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,be6300bddb2963b7,Bilirubin_total=observed AND DBP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d36e49f4aaae1b6d,Bilirubin_total=observed AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,9aeca403e5cf639d,Bilirubin_total=observed AND Fibrinogen=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,601025b8e61a6434,Bilirubin_total=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5870d66d5979f55a,Bilirubin_total=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,8e573691b75c49be,Bilirubin_total=observed AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,56463f8e00eccfd8,Bilirubin_total=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,202ff9cb3dd89a57,Bilirubin_total=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7e429e52e4567409,Bilirubin_total=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7c1f3dd4e38eb1bc,Bilirubin_total=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2b691313a67c1bba,Bilirubin_total=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a7dab6f1bc1979f2,Bilirubin_total=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,f8b11f88db609566,Bilirubin_total=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d0bfd73f05687bd4,Bilirubin_total=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,36dfb99b36bc492b,Bilirubin_total=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,5e94c93036e82bcf,Bilirubin_total=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,b3fd467c6839f80b,Bilirubin_total=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,47e10afca08d6336,Bilirubin_total=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): Bilirubin_total=observed
+observation_process,d7736b8f48c36c6d,Calcium=observed AND Chloride=missing,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,09aacd003e85f848,Calcium=observed AND Chloride=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,44fd3cadbce670ba,Calcium=observed AND Creatinine=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e6b1b94a7d2b550d,Calcium=observed AND DBP=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,3a48a20e4ee11b21,Calcium=observed AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,73b33738e8278ae5,Calcium=observed AND FiO2=missing,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,aefa7ea3d9d9d109,Calcium=observed AND FiO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9c5b71314cfd2601,Calcium=observed AND Fibrinogen=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c2bb7b3bc6de92a6,Calcium=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,80db82a8d645a2a4,Calcium=observed AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,8574aed7e0863707,Calcium=observed AND HCO3=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e8689f88868d05f1,Calcium=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,77228891431a25cc,Calcium=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,cb1f57ea6e171e8a,Calcium=observed AND Hgb=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5ce4aac3c455b2f2,Calcium=observed AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,2eb889a2fe38eb76,Calcium=observed AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8fa46ecda935950c,Calcium=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,738cf7149398b465,Calcium=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3c0d753232bc4994,Calcium=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,188e87618ce63fa5,Calcium=observed AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,195f87f867110d67,Calcium=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,ae197c51ec349458,Calcium=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,d1d9f5e3c35cb497,Calcium=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fe7d3da30989c8c7,Calcium=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8aa1e7aba5369d69,Calcium=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,64da3cbc1d63a939,Calcium=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8eeac2b0bace7bc9,Calcium=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,579d0de0b4890c88,Calcium=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,bd007effea0bf4ae,Calcium=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,d7e05ae448d73c0b,Calcium=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7f46b0dafd950ebd,Calcium=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,ccb24f95f5d263f7,Calcium=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c4d66e43a254311e,Calcium=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2af1d1907900d373,Calcium=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Calcium=observed
+observation_process,029dcfd2949ea6d5,Calcium=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ea25fbec28fcee6d,Chloride=missing AND Creatinine=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,6080e83d3697067e,Chloride=missing AND DBP=observed,redundant_pair,,Confidence did not exceed subset(s): DBP=observed
+observation_process,440926d5d76ae686,Chloride=missing AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Chloride=missing; EtCO2=missing
+observation_process,7d74d184ba3c0c78,Chloride=missing AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): Chloride=missing; Fibrinogen=missing
+observation_process,55bbe8953fd20950,Chloride=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,b1170245c8ea70d8,Chloride=missing AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): HCO3=missing
+observation_process,ea35749eb6221df3,Chloride=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,ccb080662eca963a,Chloride=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,33d2f4bcc877b7b0,Chloride=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,6dbdc089e73e9025,Chloride=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Chloride=missing; Lactate=missing
+observation_process,5fb7044af96d6b1b,Chloride=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,a9f9bc074c01ad75,Chloride=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,f453d0e7db150a17,Chloride=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,f768cbe9a2634bd3,Chloride=missing AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): PTT=missing
+observation_process,04d19794675277fa,Chloride=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,6c5d9f5bad4774e0,Chloride=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,274e6791d7af26d9,Chloride=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,af64a69e51800045,Chloride=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,0d4bbbc33d6297c7,Chloride=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,f6848a5d63fe5853,Chloride=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,6e42c6548fad4850,Chloride=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,5a929b86a8651328,Chloride=observed AND Creatinine=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e761ad6addd26010,Chloride=observed AND DBP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a1bf36fd0a227d91,Chloride=observed AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,30fe196f3fa012fc,Chloride=observed AND FiO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f3ddd6f334f1f1f4,Chloride=observed AND Fibrinogen=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,27ff794811733b17,Chloride=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,0a97a6438ef42d37,Chloride=observed AND HCO3=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,5a30fa82ebaceea0,Chloride=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,c0974cfcf297f2d1,Chloride=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a5d9be5e58414ca4,Chloride=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,13d4197821d87766,Chloride=observed AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fa50b376f1663fcb,Chloride=observed AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,49e410c9b209c951,Chloride=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,934c71cb96502134,Chloride=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c03658b2e177c7ea,Chloride=observed AND PTT=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fb6b7fed4f97a95d,Chloride=observed AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,237da5638153c895,Chloride=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ed36854830a36d17,Chloride=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,0592d41cf4303cd6,Chloride=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7cc28e2a6dca5745,Chloride=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4cf787f87d6236b2,Chloride=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,36c87d4801d3d49e,Chloride=observed AND SaO2=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a805bd23bf044de4,Chloride=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,1af3340ba3797225,Chloride=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5e59f385ba13cc45,Chloride=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): Chloride=observed
+observation_process,99d3237a2e36abb1,Chloride=observed AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,4842e87caa13ae2d,Creatinine=observed AND DBP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,14c67638834b958d,Creatinine=observed AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,cacf7b5b1e6b20b9,Creatinine=observed AND FiO2=missing,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,95335c37143a90e6,Creatinine=observed AND FiO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9548f00914aa2e56,Creatinine=observed AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,b44098d4d62c3d2b,Creatinine=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8a977927e9420d8c,Creatinine=observed AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,c58817038e05dd92,Creatinine=observed AND HCO3=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5ea13475f0c521fa,Creatinine=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,cc2ccb4be2846327,Creatinine=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,0a3e2f03ebf15b3b,Creatinine=observed AND Hgb=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9d2ff8b6f4b6dbfa,Creatinine=observed AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,81c1b702aef57fd7,Creatinine=observed AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fe32e20433cf093b,Creatinine=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f5551d41a01abcda,Creatinine=observed AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,0039960a895d183a,Creatinine=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8a6157c2472a2c35,Creatinine=observed AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,68960538f02231b5,Creatinine=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,1a9800e261995192,Creatinine=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,483043a74b26f662,Creatinine=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d56bcf2e4193f50d,Creatinine=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a13b0837d31150de,Creatinine=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d3fa56b1eed439ca,Creatinine=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fca9793ef5cbc435,Creatinine=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ef8886791ffb1210,Creatinine=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,802c801284398949,Creatinine=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,136753dc5476c21a,Creatinine=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,dca7064ad9f23684,Creatinine=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,6677dc8e478d03f9,Creatinine=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ce050daaa74f706f,Creatinine=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ac196633568d9fa1,Creatinine=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Creatinine=observed
+observation_process,ee9d6bed5c2d5e5c,Creatinine=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e5c13c5f8eb67d14,DBP=observed AND EtCO2=missing,redundant_pair,,Confidence did not exceed subset(s): DBP=observed; EtCO2=missing
+observation_process,77616294d89f817e,DBP=observed AND FiO2=missing,redundant_pair,,Confidence did not exceed subset(s): DBP=observed
+observation_process,dfc198bf399fab5e,DBP=observed AND FiO2=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,ac2ebd7e9164505a,DBP=observed AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): DBP=observed; Fibrinogen=missing
+observation_process,6ce14cc00e290cb7,DBP=observed AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,903b04339ad5d070,DBP=observed AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): DBP=observed
+observation_process,382e46642e022df8,DBP=observed AND HCO3=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fa14a3b55fe83cf8,DBP=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): DBP=observed; HR=observed
+observation_process,a212ed27c8939e22,DBP=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c08280bc3e3d3c8b,DBP=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,3e4c559990103b02,DBP=observed AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): DBP=observed; Lactate=missing
+observation_process,9f72a1bda5b47938,DBP=observed AND Lactate=observed,redundant_pair,,Confidence did not exceed subset(s): Lactate=observed
+observation_process,496b266049213c66,DBP=observed AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,cae1f6fdc079e1f1,DBP=observed AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,65e1d8d618991a15,DBP=observed AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,49e9df13391acac3,DBP=observed AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,62a5759eae1fcc5e,DBP=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): DBP=observed; PTT=observed
+observation_process,bfb9653d5a2a601b,DBP=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): DBP=observed; PaCO2=missing
+observation_process,13aa4c4648c415f5,DBP=observed AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,fc7c5767ef50510b,DBP=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fa9c7266d25da6f5,DBP=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,fa616a91fec3807e,DBP=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,23490708df74a28e,DBP=observed AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,f152bd16321f7bbd,DBP=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): DBP=observed
+observation_process,c1faf43029c74318,DBP=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): DBP=observed
+observation_process,7d989552664e49ec,DBP=observed AND SaO2=observed,redundant_pair,,Confidence did not exceed subset(s): SaO2=observed
+observation_process,40797247f01f6059,DBP=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): DBP=observed; Temp=observed
+observation_process,2ff339bbc6828381,DBP=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c26dc1fc5ead33fb,DBP=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,da710bc250d3d8c1,DBP=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): DBP=observed; pH=missing
+observation_process,cc7c0b4c585c9a17,DBP=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e72edad78ca91351,EtCO2=missing AND FiO2=missing,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; FiO2=missing
+observation_process,8fa2a857a1db8e8d,EtCO2=missing AND FiO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,535603d3754975c9,EtCO2=missing AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; Fibrinogen=missing
+observation_process,cdbd24d4c3bcf15e,EtCO2=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,0ba0705426e40220,EtCO2=missing AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; HCO3=missing
+observation_process,546d243c583559dd,EtCO2=missing AND HCO3=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,b0454b8088c0a104,EtCO2=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,29bf1a793b31e959,EtCO2=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,ad46bd3b01f7bf32,EtCO2=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,77354155912de4b0,EtCO2=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; Lactate=missing
+observation_process,93a3f3c8915f37d4,EtCO2=missing AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,44ed87c54ce35b7d,EtCO2=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,6f5006e21b489f35,EtCO2=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,af99f57135b1c2e3,EtCO2=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,1ca46adf14d136b2,EtCO2=missing AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; PTT=missing
+observation_process,fe2632ee3cebcc6a,EtCO2=missing AND PTT=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,07cb1305acb3de4c,EtCO2=missing AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; PaCO2=missing
+observation_process,a9f3ca497b88959d,EtCO2=missing AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,71436477077fa991,EtCO2=missing AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,dd8a96b6c885f667,EtCO2=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,1cc0624045e73a77,EtCO2=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,26a4a7a23bf7bee4,EtCO2=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,c6a203afb2937b04,EtCO2=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; SBP=observed
+observation_process,8ba899c29528cb56,EtCO2=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; SaO2=missing
+observation_process,853320c0002f145f,EtCO2=missing AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,417e38319376f114,EtCO2=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; Temp=observed
+observation_process,4666b4ff81ad12d1,EtCO2=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,efd3607ecbaae78d,EtCO2=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,87d78d34470c31a7,EtCO2=missing AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): EtCO2=missing; pH=missing
+observation_process,e19734159945f551,EtCO2=missing AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,b6ec754cdf73fb7d,FiO2=missing AND Fibrinogen=missing,redundant_pair,,Confidence did not exceed subset(s): FiO2=missing; Fibrinogen=missing
+observation_process,1d00caed83927a4b,FiO2=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,716b3288fe8ffd7c,FiO2=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,aa3227eb7256c555,FiO2=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,b60a6e440475a950,FiO2=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,e949762a994ba815,FiO2=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): FiO2=missing; Lactate=missing
+observation_process,b7b60a993cbd6859,FiO2=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,89702c5442d97038,FiO2=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,671776a9fed31aa6,FiO2=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,4e050ecb86fe3298,FiO2=missing AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): FiO2=missing; PaCO2=missing
+observation_process,7b4bbd5d534bb1a1,FiO2=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,be8c0537954963cc,FiO2=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,e26169347a30b874,FiO2=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,bedc640342ca6e0c,FiO2=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,3d7458c01be37b69,FiO2=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): FiO2=missing; SaO2=missing
+observation_process,2195c726ab1bc3b7,FiO2=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,0b1ab509dd85b871,FiO2=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,856c4a5d5ecc53dc,FiO2=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,f3196754c37c7ccd,FiO2=missing AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): FiO2=missing; pH=missing
+observation_process,8b474c7fbd79ca4c,FiO2=observed AND Fibrinogen=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,944e21799ee6ef01,FiO2=observed AND Glucose=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6d574c6ee695f3b3,FiO2=observed AND HCO3=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,dfed7d514ad28a03,FiO2=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,680c4d0b9b8755d9,FiO2=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5c4e5fb32d0d0d89,FiO2=observed AND Hgb=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,db728cfabac4ce88,FiO2=observed AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5e80e4483e9d54f4,FiO2=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f80aa335847f65e7,FiO2=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1269f8fccc6da09f,FiO2=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,51b12952a3777224,FiO2=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,54d35eeec6067780,FiO2=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9bf7e93aae94bc1c,FiO2=observed AND Phosphate=observed,selected,6,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,02a161cec3106022,FiO2=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ed6dfffe14aab524,FiO2=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1bfa06e2580982a2,FiO2=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,dc0bc4c42e7a6cc0,FiO2=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,8cfe9de57475f4e7,FiO2=observed AND SaO2=missing,selected,8,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,b90a0dd942c425f6,FiO2=observed AND SaO2=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,97731662deb1cb24,FiO2=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): FiO2=observed
+observation_process,95f4c8ca1c7f50ec,FiO2=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2da0ca3970e35959,FiO2=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,0354dc13e30d5eee,FiO2=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e37b6567774359f1,Fibrinogen=missing AND Glucose=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,fde475f28f044e11,Fibrinogen=missing AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing
+observation_process,b03d49e4be3a1767,Fibrinogen=missing AND HCO3=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,e2a989310160f3a9,Fibrinogen=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,4ad45f11d578b3ec,Fibrinogen=missing AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2cfe22841ed23044,Fibrinogen=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,87fda95b1c2f7bf2,Fibrinogen=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing; Lactate=missing
+observation_process,168e02c2dcf13cc6,Fibrinogen=missing AND Lactate=observed,selected,2,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,9fafb431aea47217,Fibrinogen=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,7973e42d202fd20f,Fibrinogen=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,4530eae618577aed,Fibrinogen=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,173178aff45124e1,Fibrinogen=missing AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing; PTT=missing
+observation_process,2a97fb13162583cd,Fibrinogen=missing AND PTT=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a15bf4925a961de5,Fibrinogen=missing AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing; PaCO2=missing
+observation_process,7b840e9a78e2ea0d,Fibrinogen=missing AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d068cd82e9192826,Fibrinogen=missing AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5a551b0999bf37fa,Fibrinogen=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,4ee498e0ac9f2f56,Fibrinogen=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,a78c5093e8ab5c8f,Fibrinogen=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,9793b0fa3047e7e1,Fibrinogen=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing; SBP=observed
+observation_process,fd37fa4b9090d2c7,Fibrinogen=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing; SaO2=missing
+observation_process,fa97caa4aba28181,Fibrinogen=missing AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,71a1ae26b888d144,Fibrinogen=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing; Temp=observed
+observation_process,b633723af81b32cc,Fibrinogen=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,8df1a9f9e255568d,Fibrinogen=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,071d42f1fd059f90,Fibrinogen=missing AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Fibrinogen=missing; pH=missing
+observation_process,a847ed99d93ab4a0,Fibrinogen=missing AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d4e550a3e82ccc5b,Glucose=observed AND HCO3=missing,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,a876995c5db7fb4d,Glucose=observed AND HCO3=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1c434e9ca72f18bf,Glucose=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,b7118c57428e4c42,Glucose=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,da3a6c5308c24215,Glucose=observed AND Hgb=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ded4462eb9097fbc,Glucose=observed AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,9390d98fd1f658cb,Glucose=observed AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9c900acad9938d49,Glucose=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f41ac441a3cacdf1,Glucose=observed AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,f77f93a43bac9197,Glucose=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ec778c67ef7dc862,Glucose=observed AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,0ab96b8b5b6760b9,Glucose=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,a6b0c02fb78e82e5,Glucose=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,2c7819e177bdb402,Glucose=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1ec771f19d56754a,Glucose=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,168646d5ce456c69,Glucose=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,84168cde801217fc,Glucose=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,362714b62ec45572,Glucose=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,212a109693128fb0,Glucose=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,dc1aa2d379037b72,Glucose=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,c9084ca48e309455,Glucose=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7144b966192f78a6,Glucose=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,a6ad633079efe572,Glucose=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2cde452ea69b931d,Glucose=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,963d60ce2038acba,Glucose=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Glucose=observed
+observation_process,fd50f0923aad5afd,Glucose=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,37f86166cf64a91f,HCO3=missing AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,d0ff5b8b11ceb14c,HCO3=missing AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,b131f297b9370c18,HCO3=missing AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,3db8fb530b00aa3a,HCO3=missing AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): HCO3=missing; Lactate=missing
+observation_process,a49b8b5be07b0ff5,HCO3=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,338bbd30cdea8fff,HCO3=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,b44dbfc05ac394ee,HCO3=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,2877e4f368e82e27,HCO3=missing AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8562f8859f5c5720,HCO3=missing AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,d96bf6fd20dd6ddd,HCO3=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,3c41a61112ae49ae,HCO3=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,9aa083f1e1e39ec4,HCO3=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,aea5844763aa92a4,HCO3=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,63fc5f28c2fcc089,HCO3=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): HCO3=missing; SaO2=missing
+observation_process,60fa6c6c083a3984,HCO3=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,6d0a737d4b5a1552,HCO3=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,2b4398b6c52df7de,HCO3=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,03afb6c3c073cc31,HCO3=observed AND HR=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,a0701217a087f541,HCO3=observed AND Hct=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,04d390c5b2195d59,HCO3=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,7bf87dec9e559234,HCO3=observed AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,79879af6b10cfd7b,HCO3=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,9d382564ad55d133,HCO3=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3eac59eba75f9792,HCO3=observed AND PTT=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,11a151f30d609ba3,HCO3=observed AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,1f663e5d9ff77306,HCO3=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6c9b6baa12c46370,HCO3=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,36ca1f4c8c60d5ae,HCO3=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,027897dad7aa7707,HCO3=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,efe6793997300494,HCO3=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,69d7c3de9ab8487b,HCO3=observed AND SaO2=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a55e17fc2fc651b7,HCO3=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,9a5c5ab5b7d167fb,HCO3=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1c9a95f3f0a23703,HCO3=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): HCO3=observed
+observation_process,07bd69c29aa2009c,HCO3=observed AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,add719ee7900ee64,HR=observed AND Hct=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,4bad1a15b96721bb,HR=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,f3bd1aa6ea391fff,HR=observed AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,a4c68a5ce3e304c7,HR=observed AND Lactate=observed,redundant_pair,,Confidence did not exceed subset(s): Lactate=observed
+observation_process,2801f770a068adcf,HR=observed AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,3b4af062a0e65597,HR=observed AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,82141c9fa7f75c72,HR=observed AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,35c984b3cc66315b,HR=observed AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,e48f4f2078b09256,HR=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): PTT=observed
+observation_process,7af724aea9080219,HR=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,86a509f949d2bbd0,HR=observed AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,cd456dc0c722f65a,HR=observed AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,053761f3935c7aa1,HR=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,4d92863f5d997639,HR=observed AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,87c3548dcb2b75dc,HR=observed AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,0e747e4c90899423,HR=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed; SBP=observed
+observation_process,ab2d04157fbcd128,HR=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,b27a4fbe9848013f,HR=observed AND SaO2=observed,redundant_pair,,Confidence did not exceed subset(s): SaO2=observed
+observation_process,b234e1dc7c00eb3a,HR=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): HR=observed; Temp=observed
+observation_process,d7fb74693965f816,HR=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f0801d1cdbae1c69,HR=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,5c74f997cf72bf7e,HR=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): HR=observed
+observation_process,fbf04cfb78da6f58,HR=observed AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,9d28ae88ab9977ee,Hct=observed AND Hgb=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,d4d08cf86c48b01e,Hct=observed AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,dc573c7b107848c4,Hct=observed AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,61fa248e2474b638,Hct=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,14879ff83df54ad6,Hct=observed AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,754565226c74d0b8,Hct=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a11207681a698def,Hct=observed AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d33308c7173ac0d8,Hct=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,1460e075cd5af901,Hct=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,c50ea62839a40257,Hct=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,770d861fd012d2f1,Hct=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,aff9720e745ccd16,Hct=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3c67772a11be3507,Hct=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c7a6ef5b950af762,Hct=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,851b22e36fcc85ac,Hct=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,404a39d41b6bd817,Hct=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,791fc03d89b3034e,Hct=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3cf6bc816df021e5,Hct=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,0f870a64f72d43ea,Hct=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ac8405b5688a72a9,Hct=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): Hct=observed; WBC=observed
+observation_process,85a94665e41f888d,Hct=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Hct=observed
+observation_process,cbb6cd20f3b4d3e9,Hct=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,074b3844576e97ae,Hgb=observed AND Lactate=missing,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,eec3aebd616db267,Hgb=observed AND Lactate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,31330ae15aba71c1,Hgb=observed AND MAP=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7b9161ce53a2e0fe,Hgb=observed AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,be510054a1788ac9,Hgb=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a7f83abed16c1fb5,Hgb=observed AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fb1825bb6ef05f50,Hgb=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,64a2923b897bca11,Hgb=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,27d027f1d5610c47,Hgb=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,23e648b778c0cfcb,Hgb=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d9a1d47b6a12367f,Hgb=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7143a1e4305d79c1,Hgb=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ed25d498656a329c,Hgb=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7cfc2a79d0cca4b8,Hgb=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,c54e29045e7b5a6d,Hgb=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,b770e337dae8fd1d,Hgb=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4b781e325cb5feb7,Hgb=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,5b3c590b0427bfc5,Hgb=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,99b7f57157ed6911,Hgb=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6ed6cb813caa5ede,Hgb=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Hgb=observed
+observation_process,a437907dbc845897,Hgb=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,49933abcb1d888c6,Lactate=missing AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,d86495c2163df355,Lactate=missing AND Magnesium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,59e722f834e828e7,Lactate=missing AND O2Sat=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,abfa57792b86ee9e,Lactate=missing AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): Lactate=missing; PTT=missing
+observation_process,8973399ccd665960,Lactate=missing AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Lactate=missing; PaCO2=missing
+observation_process,b3b1edf1bcf5b61d,Lactate=missing AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,9a085be9e5bfd51a,Lactate=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,77329857a3a8a8eb,Lactate=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,518f82a949c558a9,Lactate=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,a45805e9a47fdeb2,Lactate=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Lactate=missing; SBP=observed
+observation_process,01ffe83407128ff8,Lactate=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Lactate=missing; SaO2=missing
+observation_process,2d806164e68711fe,Lactate=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,09c9242f7b0643c8,Lactate=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,c9659221492fe514,Lactate=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,993fdfd2ae99f43e,Lactate=missing AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Lactate=missing; pH=missing
+observation_process,eff99274026edf75,Lactate=observed AND MAP=observed,redundant_pair,,Confidence did not exceed subset(s): Lactate=observed
+observation_process,340663cbab52df77,Lactate=observed AND Magnesium=observed,selected,10,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,9beaf1b04878775c,Lactate=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ad73f0453fd27d0c,Lactate=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,89507574c0aae7ce,Lactate=observed AND Phosphate=observed,selected,4,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,8ce0a07173e8f3ec,Lactate=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fb5ad71ac20fbd12,Lactate=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2369761a3cc9a4fe,Lactate=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e90cb4ebd8ac20f2,Lactate=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Lactate=observed
+observation_process,9330fe495b348e3d,Lactate=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Lactate=observed
+observation_process,0f83760c198e35bf,Lactate=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d0655e4e7a0a4abc,Lactate=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fa479077fa22f3be,Lactate=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,89c5fd27fa2f27d5,MAP=observed AND Magnesium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ea5c6e416fd38b18,MAP=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c4f1738178b92e40,MAP=observed AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,06643b9719a60d0b,MAP=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): PTT=observed
+observation_process,7843064502d52374,MAP=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,3d06b49a56286f45,MAP=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2385680075e72763,MAP=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,b0e565214fa15bf8,MAP=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3c3a93084f0944c2,MAP=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7791c1d2573d0274,MAP=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d787d9faa91af24e,MAP=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,c45355d89e941baf,MAP=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,a21fe3240673c67b,MAP=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1d26b132be53318b,MAP=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,894aa498bf965436,MAP=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1c74215233147c1f,MAP=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,70d3775b7cd8e235,MAP=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): MAP=observed
+observation_process,cf933b26a78bda4b,MAP=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7774b794913de834,Magnesium=observed AND O2Sat=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,0e53f451511381a2,Magnesium=observed AND PTT=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,65c2794454094a72,Magnesium=observed AND PTT=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,2609f407afea588b,Magnesium=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,264c12c0c969e6da,Magnesium=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ce3fd2cb0433ee11,Magnesium=observed AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,66b9fddc3fd4eb6b,Magnesium=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,45ca698322f2da01,Magnesium=observed AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,e5faaa913c40f904,Magnesium=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7a6e9493bf8e08f1,Magnesium=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,083078d9410ddcd5,Magnesium=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,cf47cf36f25cff31,Magnesium=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c49135e668d4d057,Magnesium=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,f07e8961de4ceaa1,Magnesium=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8913a8f505720a6a,Magnesium=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,58b79268f0eb16e1,Magnesium=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Magnesium=observed
+observation_process,1637416326158a81,Magnesium=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,bedd9a4c4260d6be,O2Sat=observed AND PTT=missing,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,d6901f101ae2fae0,O2Sat=observed AND PTT=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,cfea929940f51506,O2Sat=observed AND PaCO2=missing,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,956f27b1426da06b,O2Sat=observed AND PaCO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6dbfba954912faac,O2Sat=observed AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a2ae53b2bf05988a,O2Sat=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a1b001720d1a68b0,O2Sat=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,cde4f84e957c9c61,O2Sat=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,66fb2e53b5c410f0,O2Sat=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,d9032e28e40df1bf,O2Sat=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,8aa30b585b01eec1,O2Sat=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,43e94417c3b8a40e,O2Sat=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,cba00319e1967282,O2Sat=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7faf7594ff2f1add,O2Sat=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fee50b2cd4897330,O2Sat=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): O2Sat=observed
+observation_process,f3346174d23fb19b,O2Sat=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,31bdfb6f833fdb9a,PTT=missing AND PaCO2=observed,selected,5,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,f81a9db739c7f3fc,PTT=missing AND Phosphate=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1582b7232880e4c6,PTT=missing AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,44f1006d0b862e6d,PTT=missing AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,b4a2e33bb2549d4d,PTT=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,d84ef454f019f3f0,PTT=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,fa2418d64ba00774,PTT=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): PTT=missing; SaO2=missing
+observation_process,4abbf922d418bf28,PTT=missing AND Temp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,451cc9cd281f4fb7,PTT=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,61d71e2da6e6e070,PTT=missing AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,51dc2e738028dcb9,PTT=missing AND pH=observed,selected,7,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,e0bd75f34586847b,PTT=observed AND PaCO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,5a38810f43ed0b25,PTT=observed AND Phosphate=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,b6e0a8710612b190,PTT=observed AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,7fdea50434978eaf,PTT=observed AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,694c485bb044e95e,PTT=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4298ff05224290b4,PTT=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): PTT=observed
+observation_process,80de18396d81396c,PTT=observed AND SaO2=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f227126415739d70,PTT=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): PTT=observed; Temp=observed
+observation_process,8f411198ecb8ddf4,PTT=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e1c22c3fb7e2848d,PTT=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,39c3c7cc4c2f1a07,PTT=observed AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,9523a3359d072793,PaCO2=missing AND Platelets=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,4e88305be3c31073,PaCO2=missing AND Potassium=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,c2dd0c366645a5a3,PaCO2=missing AND Resp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,cca91eae640bb1ca,PaCO2=missing AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,cc0516af36322b92,PaCO2=missing AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): PaCO2=missing; SaO2=missing
+observation_process,4742bb5c7f19b8c2,PaCO2=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,52cdbb4fbe8a033d,PaCO2=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,1e7912d0747c886c,PaCO2=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,56568971b5ea851e,PaCO2=missing AND pH=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7c03ef0b54b87a7d,PaCO2=observed AND Phosphate=observed,selected,9,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,f2e927c4101becd8,PaCO2=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4d756033bc5a60a9,PaCO2=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,744b73b409ede7f0,PaCO2=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,fcb795d9626f8c4b,PaCO2=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,ef3f41733f06a54b,PaCO2=observed AND SaO2=missing,selected,1,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,3db48350105dc3ba,PaCO2=observed AND SaO2=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,8ce342e7369ed830,PaCO2=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): PaCO2=observed
+observation_process,04b3055ee75cc4cb,PaCO2=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e311af8f2e2f7354,PaCO2=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8358dd5b43f4fcb0,PaCO2=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,99fa9faaa585d0e8,Phosphate=observed AND Platelets=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3d19d776d1625a2b,Phosphate=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,e121397e1b17c3d1,Phosphate=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,511d69349493e3ff,Phosphate=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,ecef811f0e528d36,Phosphate=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,1f78926b0d183d33,Phosphate=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,786bbb3221526f5e,Phosphate=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Phosphate=observed
+observation_process,bf1dcc7f046a6ff0,Phosphate=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,c7e219db4cdd6418,Phosphate=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,b456814b7de76e12,Phosphate=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,6695c010096643d3,Platelets=observed AND Potassium=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,5e39a14db09e9912,Platelets=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,d70454cf87505cb1,Platelets=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,04a30a9abe4e8c42,Platelets=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,5cdb6358f7899ab2,Platelets=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,1d3238fae1b050c8,Platelets=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,d66b92e601311053,Platelets=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3a011284ac234e58,Platelets=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,f06657cd424c1fb6,Platelets=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Platelets=observed
+observation_process,14c5b16aee03f492,Platelets=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,3b8c97fb76064494,Potassium=observed AND Resp=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,432f02a676a21e8f,Potassium=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,93844cef8fee6da6,Potassium=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,d79ad2fefc83cca8,Potassium=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ed6ae44bb6a21f72,Potassium=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,90a7a4c2c6db7815,Potassium=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,4ed2eb24bb8ec56c,Potassium=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2f3d90c0f47480d4,Potassium=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Potassium=observed
+observation_process,36b5c54763374667,Potassium=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,8880745485a94cb4,Resp=observed AND SBP=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,ceccadfbdd8ef8f2,Resp=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,893be06422c8804a,Resp=observed AND SaO2=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,48bcdd9cc8d9885d,Resp=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,82165188409113f6,Resp=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,ac23221c1a037026,Resp=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,7ba0c7456f412cc9,Resp=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Resp=observed
+observation_process,919ffdd8e1e276c0,Resp=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,62affc6ebf401c90,SBP=observed AND SaO2=missing,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,bb1dfca7f88984c6,SBP=observed AND SaO2=observed,redundant_pair,,Confidence did not exceed subset(s): SaO2=observed
+observation_process,1fb182f4e4b5b4d4,SBP=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): SBP=observed; Temp=observed
+observation_process,0742b340d4573b5d,SBP=observed AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,d7291c874d240071,SBP=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,dcedb37fb945e878,SBP=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): SBP=observed
+observation_process,99f135a392e442bd,SBP=observed AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,dcb20d4f3e2ea480,SaO2=missing AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,3b944fd74fdd6cef,SaO2=missing AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,b26c6b33aee8a842,SaO2=missing AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,f790100823d1fc2a,SaO2=missing AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): SaO2=missing; pH=missing
+observation_process,9ca150f2dc0db62f,SaO2=missing AND pH=observed,selected,3,"Selected by discovery lift, joint count, then antecedent name"
+observation_process,a4328cee8d133c46,SaO2=observed AND Temp=observed,redundant_pair,,Confidence did not exceed subset(s): SaO2=observed
+observation_process,95cd757b8801c157,SaO2=observed AND TroponinI=missing,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,a2da369497c213f0,SaO2=observed AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,df3f568975a43ba8,SaO2=observed AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,8265275ad2d66969,Temp=observed AND TroponinI=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,887fcfa872d38298,Temp=observed AND WBC=observed,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,11d1904e744ce58f,Temp=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): Temp=observed
+observation_process,265b7b542b31c653,Temp=observed AND pH=observed,redundant_pair,,Confidence did not exceed subset(s): pH=observed
+observation_process,c7006050e17589c8,TroponinI=missing AND WBC=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2ccee4e68c39ff2b,TroponinI=missing AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): TroponinI=missing
+observation_process,e3a4b962a19a67f7,TroponinI=missing AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking
+observation_process,2bac4f48ebd04bcb,WBC=observed AND pH=missing,redundant_pair,,Confidence did not exceed subset(s): WBC=observed
+observation_process,975a3ca5d8615113,WBC=observed AND pH=observed,not_in_top_n,,Nonredundant but outside the frozen top-N discovery ranking

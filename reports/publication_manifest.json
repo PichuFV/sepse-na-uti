@@ -1,0 +1,3925 @@
+{
+  "scope": "Curated aggregate CSV/JSON/Markdown scientific results. Aggregate figures are managed separately by the publishing task.",
+  "source_deck_sha256": "1a3e042e1df07ae33e6334b40caa898a3cd0ee57e5359963e7b7485e127cde3b",
+  "files": [
+    {
+      "path": "reports/audit/baseline24_followup48_variable_coverage.csv",
+      "bytes": 46576,
+      "source_sha256": "3590cb87f589fa8b0ba8c7990dfc49e90fc23c5400130ed56082eee329a348f9",
+      "published_sha256": "3590cb87f589fa8b0ba8c7990dfc49e90fc23c5400130ed56082eee329a348f9",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 369,
+      "columns": [
+        "source",
+        "variable",
+        "patients_denominator",
+        "hours_denominator",
+        "missing_hours",
+        "missing_hour_fraction",
+        "entirely_missing_patients",
+        "entirely_missing_patient_fraction",
+        "patients_with_any_finite_value",
+        "patient_finite_coverage_fraction",
+        "finite_hours",
+        "infinite_hours",
+        "minimum_recorded",
+        "maximum_recorded",
+        "mean_recorded",
+        "positive_label_hours25_to48_status"
+      ]
+    },
+    {
+      "path": "reports/audit/first24_variable_coverage.csv",
+      "bytes": 48806,
+      "source_sha256": "54e09f2843671bc2c5f7effb5e70248ae10cf110fc6f01f55c1bd0eab1d2ebe5",
+      "published_sha256": "54e09f2843671bc2c5f7effb5e70248ae10cf110fc6f01f55c1bd0eab1d2ebe5",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 369,
+      "columns": [
+        "source",
+        "ever_positive_status",
+        "variable",
+        "patients_denominator",
+        "hours_denominator",
+        "missing_hours",
+        "missing_hour_fraction",
+        "entirely_missing_patients",
+        "entirely_missing_patient_fraction",
+        "patients_with_any_finite_value",
+        "patient_finite_coverage_fraction",
+        "finite_hours",
+        "infinite_hours",
+        "minimum_recorded",
+        "maximum_recorded",
+        "mean_recorded"
+      ]
+    },
+    {
+      "path": "reports/audit/summary.json",
+      "bytes": 24095,
+      "source_sha256": "79e648e9d3850954cda9c465e4b0be248011118769191b863d6144f7c9f6025a",
+      "published_sha256": "79e648e9d3850954cda9c465e4b0be248011118769191b863d6144f7c9f6025a",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/audit/variable_summary.csv",
+      "bytes": 49336,
+      "source_sha256": "5a90b68e8c71393f65622beb6b14ce06cfb02e50bda15b110780880ca0ebb030",
+      "published_sha256": "5a90b68e8c71393f65622beb6b14ce06cfb02e50bda15b110780880ca0ebb030",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 369,
+      "columns": [
+        "source",
+        "ever_positive_status",
+        "variable",
+        "patients_denominator",
+        "hours_denominator",
+        "missing_hours",
+        "missing_hour_fraction",
+        "entirely_missing_patients",
+        "entirely_missing_patient_fraction",
+        "patients_with_any_finite_value",
+        "patient_finite_coverage_fraction",
+        "finite_hours",
+        "infinite_hours",
+        "minimum_recorded",
+        "maximum_recorded",
+        "mean_recorded"
+      ]
+    },
+    {
+      "path": "reports/classification/data_checks.json",
+      "bytes": 6995,
+      "source_sha256": "0ddd0370cb5910fc20a29b01a9938158e4a0b72914f3df372f5ab24ac14438aa",
+      "published_sha256": "0ddd0370cb5910fc20a29b01a9938158e4a0b72914f3df372f5ab24ac14438aa",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/data_feature_coverage.csv",
+      "bytes": 55440,
+      "source_sha256": "d3a508bfa89851214700f9af76cec6241b9202653f16007217dcb6dc9323ccc6",
+      "published_sha256": "d3a508bfa89851214700f9af76cec6241b9202653f16007217dcb6dc9323ccc6",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 936,
+      "columns": [
+        "group",
+        "feature",
+        "observed_rows",
+        "hourly_examples",
+        "observed_fraction"
+      ]
+    },
+    {
+      "path": "reports/classification/data_summary.json",
+      "bytes": 13902,
+      "source_sha256": "52c5cb5c04babdec49d07673758e8ceab64d0f153ed1681e7187839f4c578fd5",
+      "published_sha256": "52c5cb5c04babdec49d07673758e8ceab64d0f153ed1681e7187839f4c578fd5",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/importance.json",
+      "bytes": 82291,
+      "source_sha256": "355722cb0064591e8a0726031bd435aab74f64bf2f388a14e3d41903c4f5d61f",
+      "published_sha256": "355722cb0064591e8a0726031bd435aab74f64bf2f388a14e3d41903c4f5d61f",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/metrics.csv",
+      "bytes": 1048,
+      "source_sha256": "289f55b577ac0f6e6425f789e26c1048c084de028f5e598c3ea87aa7977e8b77",
+      "published_sha256": "289f55b577ac0f6e6425f789e26c1048c084de028f5e598c3ea87aa7977e8b77",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 3,
+      "columns": [
+        "key",
+        "threshold",
+        "n",
+        "positive",
+        "tn",
+        "fp",
+        "fn",
+        "tp",
+        "prevalence",
+        "precision",
+        "recall",
+        "specificity",
+        "f1",
+        "accuracy",
+        "roc_auc",
+        "average_precision",
+        "pr_auc_trapezoid",
+        "predicted_positive_fraction",
+        "false_positive_per_1000_negative_hours"
+      ]
+    },
+    {
+      "path": "reports/classification/metrics.json",
+      "bytes": 104852,
+      "source_sha256": "42d16bfbf523ba21259ceda712e20745a26be195a0360347d967052a54a8e2ce",
+      "published_sha256": "42d16bfbf523ba21259ceda712e20745a26be195a0360347d967052a54a8e2ce",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/model_preprocessing.json",
+      "bytes": 19237,
+      "source_sha256": "e37271476c06ae794d0dc1b0d163d8949bacef8424574f004f05609a8e113eb5",
+      "published_sha256": "e37271476c06ae794d0dc1b0d163d8949bacef8424574f004f05609a8e113eb5",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/model_protocol.json",
+      "bytes": 4016,
+      "source_sha256": "8af58a303f9635014199658a222c73ed6115591087701b46a738e6e2fe5c213a",
+      "published_sha256": "8af58a303f9635014199658a222c73ed6115591087701b46a738e6e2fe5c213a",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/model_protocol_prespecified.json",
+      "bytes": 3227,
+      "source_sha256": "2032d0dcbee13d0f7a5aa41e8299798a3441cee1858ed7ced17721b6ab401fdf",
+      "published_sha256": "2032d0dcbee13d0f7a5aa41e8299798a3441cee1858ed7ced17721b6ab401fdf",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/model_thresholds.json",
+      "bytes": 2807,
+      "source_sha256": "7401cb4d8c164d7d5d0191d839d82138a9249025fd3277812ae27fa14b5bc295",
+      "published_sha256": "7401cb4d8c164d7d5d0191d839d82138a9249025fd3277812ae27fa14b5bc295",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/model_validation.json",
+      "bytes": 1529,
+      "source_sha256": "008a2cdcfc54cc909c4465c325c9d5c686dc2629625307b33d6438d72676298c",
+      "published_sha256": "008a2cdcfc54cc909c4465c325c9d5c686dc2629625307b33d6438d72676298c",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/classification/verification.json",
+      "bytes": 4046,
+      "source_sha256": "f7eeac59442ad45d5582aee2966f1fabefeeeebe1d9522881bef16c4b4126696",
+      "published_sha256": "f7eeac59442ad45d5582aee2966f1fabefeeeebe1d9522881bef16c4b4126696",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/cohorts/primary_cohort_flow.csv",
+      "bytes": 661,
+      "source_sha256": "198511c1ba1756f9b2ebe8556d1d673044fa13c81f8268ae3fd2a8d6da8052f5",
+      "published_sha256": "198511c1ba1756f9b2ebe8556d1d673044fa13c81f8268ae3fd2a8d6da8052f5",
+      "cited_by_final_slides": true,
+      "changes": [],
+      "rows": 18,
+      "columns": [
+        "source",
+        "reason",
+        "patients",
+        "ever_positive_patients"
+      ]
+    },
+    {
+      "path": "reports/cohorts/split_counts.csv",
+      "bytes": 226,
+      "source_sha256": "d491a7a224b0443a412bb642dcb3752a00ca19fcaf4a97c95c1eb01b7fdba405",
+      "published_sha256": "d491a7a224b0443a412bb642dcb3752a00ca19fcaf4a97c95c1eb01b7fdba405",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 8,
+      "columns": [
+        "primary_cohort",
+        "source",
+        "ever_positive",
+        "patients",
+        "discovery",
+        "confirmation"
+      ]
+    },
+    {
+      "path": "reports/cohorts/split_metadata.json",
+      "bytes": 453,
+      "source_sha256": "9b9902e5261d19862a4de16b31a7e54bea1eea39a961333337e8a25ea394ecbd",
+      "published_sha256": "9b9902e5261d19862a4de16b31a7e54bea1eea39a961333337e8a25ea394ecbd",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/adaptation/report.md",
+      "bytes": 1380,
+      "source_sha256": "17ec074f13cc1ed790fed90c5fa5f62eac8f1bbe0b110d467d10b7d8ae962d22",
+      "published_sha256": "17ec074f13cc1ed790fed90c5fa5f62eac8f1bbe0b110d467d10b7d8ae962d22",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/adaptation/results.json",
+      "bytes": 2276,
+      "source_sha256": "1dd13d16e986ef9756036c80905486a6394aa9f9c7040b0cc72f3d766632d6ba",
+      "published_sha256": "1dd13d16e986ef9756036c80905486a6394aa9f9c7040b0cc72f3d766632d6ba",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/alerts/calibration.csv",
+      "bytes": 4173,
+      "source_sha256": "fb42b0d799b2ea692ecda1df0dfbd1b49a80cfa69c3d5bf657a31a150dc2d30a",
+      "published_sha256": "fb42b0d799b2ea692ecda1df0dfbd1b49a80cfa69c3d5bf657a31a150dc2d30a",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 27,
+      "columns": [
+        "model",
+        "source",
+        "score",
+        "calibration_intercept",
+        "calibration_slope",
+        "brier",
+        "mean_score",
+        "observed",
+        "log_loss"
+      ]
+    },
+    {
+      "path": "reports/extensions/alerts/fixed_threshold_policies.csv",
+      "bytes": 3527,
+      "source_sha256": "a644a3d9b61e1ece86842ed5f0863b597ad666f069418871101fbb99f783b177",
+      "published_sha256": "a644a3d9b61e1ece86842ed5f0863b597ad666f069418871101fbb99f783b177",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 24,
+      "columns": [
+        "model",
+        "split",
+        "fixed_hourly_threshold",
+        "persistence",
+        "minimum_alert_spacing_hours",
+        "alerts",
+        "true_alerts",
+        "false_alerts",
+        "fp_per_1000_negative_hours",
+        "precision",
+        "detected",
+        "events",
+        "first_alert_in_window",
+        "event_recall",
+        "negative_records_alerted",
+        "median_lead_among_detections"
+      ]
+    },
+    {
+      "path": "reports/extensions/alerts/hourly_budgets.csv",
+      "bytes": 3219,
+      "source_sha256": "93dc4c331f2aa21a0066ec6e6603c929948369e7cff302f3c3ad0e7fd1f52e2c",
+      "published_sha256": "93dc4c331f2aa21a0066ec6e6603c929948369e7cff302f3c3ad0e7fd1f52e2c",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 24,
+      "columns": [
+        "model",
+        "budget",
+        "threshold",
+        "split",
+        "alerts",
+        "true_alerts",
+        "false_alerts",
+        "fp_per_1000_negative_hours",
+        "precision",
+        "detected",
+        "events",
+        "first_alert_in_window",
+        "event_recall",
+        "negative_records_alerted",
+        "median_lead_among_detections"
+      ]
+    },
+    {
+      "path": "reports/extensions/alerts/reliability.csv",
+      "bytes": 2194,
+      "source_sha256": "d52c8935bf657b576bf1d82b193d422847de006a1b159cff725f8f1971e73341",
+      "published_sha256": "d52c8935bf657b576bf1d82b193d422847de006a1b159cff725f8f1971e73341",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 26,
+      "columns": [
+        "model",
+        "bin",
+        "hours",
+        "mean_raw",
+        "mean_recalibrated",
+        "observed"
+      ]
+    },
+    {
+      "path": "reports/extensions/alerts/report.md",
+      "bytes": 3629,
+      "source_sha256": "d8c03b06bb895419fe33c3382eb2b60c22c9c14c45b81cc2a5c9974de314b6ba",
+      "published_sha256": "d8c03b06bb895419fe33c3382eb2b60c22c9c14c45b81cc2a5c9974de314b6ba",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/alerts/results.json",
+      "bytes": 40002,
+      "source_sha256": "632b5ac3ea7e921c29ca4e14f0bb77c6843be8ab2e030ca77fb1538bb46fbb9f",
+      "published_sha256": "632b5ac3ea7e921c29ca4e14f0bb77c6843be8ab2e030ca77fb1538bb46fbb9f",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/alerts/selected_policies.csv",
+      "bytes": 1077,
+      "source_sha256": "d93065d806b55c6112e2ba329a68403e502d906db8742b765b0db03d4dc1cdf6",
+      "published_sha256": "d93065d806b55c6112e2ba329a68403e502d906db8742b765b0db03d4dc1cdf6",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 6,
+      "columns": [
+        "model",
+        "split",
+        "threshold",
+        "persistence",
+        "minimum_alert_spacing_hours",
+        "alerts",
+        "true_alerts",
+        "false_alerts",
+        "fp_per_1000_negative_hours",
+        "precision",
+        "detected",
+        "events",
+        "first_alert_in_window",
+        "event_recall",
+        "negative_records_alerted",
+        "median_lead_among_detections"
+      ]
+    },
+    {
+      "path": "reports/extensions/clock/clock_eligibility_accounting.csv",
+      "bytes": 3200,
+      "source_sha256": "4647a1bee5c64235bb6a7eafa4a93f1895964ee31ea7a283a723728444961f63",
+      "published_sha256": "4647a1bee5c64235bb6a7eafa4a93f1895964ee31ea7a283a723728444961f63",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 36,
+      "columns": [
+        "split",
+        "source",
+        "recorded_clock",
+        "raw_observed_hours",
+        "pre_positive_at_risk_hours",
+        "eligible_hours",
+        "positive_hours",
+        "prevalence",
+        "at_risk_hours_excluded_for_incomplete_future",
+        "eligible_positive_incomplete_six_hour_future",
+        "patients_reaching_stratum",
+        "eligible_patients"
+      ]
+    },
+    {
+      "path": "reports/extensions/clock/final_record_length_descriptors.csv",
+      "bytes": 2288,
+      "source_sha256": "4f4bad10eead63e31bf4d6637d713a52c8308db1f81bbae1b0accd6ddc62bc98",
+      "published_sha256": "4f4bad10eead63e31bf4d6637d713a52c8308db1f81bbae1b0accd6ddc62bc98",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 36,
+      "columns": [
+        "split",
+        "source",
+        "final_record_length",
+        "patients",
+        "eligible_hours",
+        "positive_hours",
+        "prevalence",
+        "ever_positive_patients"
+      ]
+    },
+    {
+      "path": "reports/extensions/clock/fixed_results.json",
+      "bytes": 84274,
+      "source_sha256": "fe134df1079fcd5ccd82ed461741897fbc6fd2b01f34cc59a5acdb6f08ef0b00",
+      "published_sha256": "fe134df1079fcd5ccd82ed461741897fbc6fd2b01f34cc59a5acdb6f08ef0b00",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/clock/fixed_simple_table.json",
+      "bytes": 895,
+      "source_sha256": "64e5f94875ab9b8244b5a99d988f82375309beee37878b9fa84e7c929dd1d60a",
+      "published_sha256": "64e5f94875ab9b8244b5a99d988f82375309beee37878b9fa84e7c929dd1d60a",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/clock/fixed_thresholds.json",
+      "bytes": 237,
+      "source_sha256": "010deed1f1d0e649c9e2ee1c56fb43a4afa17d2d19d1a85a1dd933020e005ebe",
+      "published_sha256": "010deed1f1d0e649c9e2ee1c56fb43a4afa17d2d19d1a85a1dd933020e005ebe",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/clock/oof_folds.json",
+      "bytes": 72750,
+      "source_sha256": "3c530d3f6636c82d654b7a1157b150f1ecfd25e76d357f5fe079c69647b48f6c",
+      "published_sha256": "3c530d3f6636c82d654b7a1157b150f1ecfd25e76d357f5fe079c69647b48f6c",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/clock/oof_results.json",
+      "bytes": 96534,
+      "source_sha256": "730921c6c67c0e6c616d15fc75979b5f5b61592cc285502d546d76777174e4de",
+      "published_sha256": "730921c6c67c0e6c616d15fc75979b5f5b61592cc285502d546d76777174e4de",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/clock/protocol.json",
+      "bytes": 3123,
+      "source_sha256": "0845acd955f583833bb9fbf1df85a804f2b23a946cd5c2779fdc50d4e1919b5f",
+      "published_sha256": "0845acd955f583833bb9fbf1df85a804f2b23a946cd5c2779fdc50d4e1919b5f",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/clock/report.md",
+      "bytes": 9331,
+      "source_sha256": "ed8b91d46932b67e4e1a26249586ab07041e19959a0a3ce09010139208e87816",
+      "published_sha256": "ed8b91d46932b67e4e1a26249586ab07041e19959a0a3ce09010139208e87816",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/clock/summary.json",
+      "bytes": 195009,
+      "source_sha256": "da3565dc5bc7dbd76b21a78303a20e3b662d75675fd2597847013f43e4f045d7",
+      "published_sha256": "da3565dc5bc7dbd76b21a78303a20e3b662d75675fd2597847013f43e4f045d7",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/clock/verification.json",
+      "bytes": 918,
+      "source_sha256": "cc30160acbc9a964c1f5ebdea04ed792401f71503f1eed03f5d4e8fbbe1d2b96",
+      "published_sha256": "cc30160acbc9a964c1f5ebdea04ed792401f71503f1eed03f5d4e8fbbe1d2b96",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/conditional_ranking/report.md",
+      "bytes": 1425,
+      "source_sha256": "9f60a81c0047c804cd0bb7fe4530df18d98dba251a673e7cc0b91594050e7823",
+      "published_sha256": "9f60a81c0047c804cd0bb7fe4530df18d98dba251a673e7cc0b91594050e7823",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/conditional_ranking/results.json",
+      "bytes": 5605,
+      "source_sha256": "a629cca49a34531c5c49ea8ad4f9e22404ced16477ea6f6b2470b454b3c09ba0",
+      "published_sha256": "a629cca49a34531c5c49ea8ad4f9e22404ced16477ea6f6b2470b454b3c09ba0",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/matching/rematches.csv",
+      "bytes": 11027,
+      "source_sha256": "1a054f9ca9d2c8ba26f4cca4a92136fbf1ee166b5d7b4939f9be08321f8aba46",
+      "published_sha256": "1a054f9ca9d2c8ba26f4cca4a92136fbf1ee166b5d7b4939f9be08321f8aba46",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 90,
+      "columns": [
+        "seed",
+        "source",
+        "pairs",
+        "case_pattern",
+        "control_pattern",
+        "case_only",
+        "control_only",
+        "support_difference",
+        "case_observable",
+        "control_observable",
+        "case_support_if_observable",
+        "control_support_if_observable",
+        "overlap_with_archived_cases",
+        "common_cases",
+        "common_case_difference"
+      ]
+    },
+    {
+      "path": "reports/extensions/matching/report.md",
+      "bytes": 2629,
+      "source_sha256": "32d2ff3b756b413130fbd2be3c8750d52c7a335f941eedd0121caf7f34b23039",
+      "published_sha256": "90d168542771d2dcefffe44d6c8e557f737efd908c5f30c8e84be10d423997cc",
+      "cited_by_final_slides": false,
+      "changes": [
+        "Replaced link to omitted record-level artifact extensions/matching/original_pairs.csv with an explicit omission notice."
+      ]
+    },
+    {
+      "path": "reports/extensions/matching/results.json",
+      "bytes": 4068,
+      "source_sha256": "d7c4456b3cb31867ea797e4e71a5219b63493f26b236608bbb1d9a237b2e6418",
+      "published_sha256": "d7c4456b3cb31867ea797e4e71a5219b63493f26b236608bbb1d9a237b2e6418",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/cohort_counts_followup.csv",
+      "bytes": 9432,
+      "source_sha256": "79488c552f6fe444a3682e10c81c386315a54003f6fad812000a885a60deea71",
+      "published_sha256": "79488c552f6fe444a3682e10c81c386315a54003f6fad812000a885a60deea71",
+      "cited_by_final_slides": true,
+      "changes": [],
+      "rows": 81,
+      "columns": [
+        "source",
+        "split",
+        "cohort",
+        "outcome_group",
+        "patients",
+        "positive_count",
+        "unknown_outcomes",
+        "future_hours_min",
+        "future_hours_p25",
+        "future_hours_median",
+        "future_hours_p75",
+        "future_hours_max",
+        "window_start_iculos_min",
+        "window_start_iculos_p25",
+        "window_start_iculos_median",
+        "window_start_iculos_p75",
+        "window_start_iculos_max",
+        "window_end_iculos_min",
+        "window_end_iculos_p25",
+        "window_end_iculos_median",
+        "window_end_iculos_p75",
+        "window_end_iculos_max"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/candidate_metrics.csv",
+      "bytes": 846,
+      "source_sha256": "78041225d189f6ad1ec3fa17a44524e909719f516d9829ba30f4606dd7f54fcb",
+      "published_sha256": "78041225d189f6ad1ec3fa17a44524e909719f516d9829ba30f4606dd7f54fcb",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_min",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/cluster_descriptions.csv",
+      "bytes": 679,
+      "source_sha256": "c90fc460808dfcb55c003d67c61911c4c4ec379a043c1115557155ee39fe321b",
+      "published_sha256": "c90fc460808dfcb55c003d67c61911c4c4ec379a043c1115557155ee39fe321b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 4,
+      "columns": [
+        "split",
+        "cluster",
+        "patients",
+        "positive_count",
+        "positive_fraction",
+        "source_A_fraction",
+        "source_A_enrichment_ratio",
+        "future_hours_median",
+        "mean_measured_variable_count",
+        "mean_hourly_measurement_fraction"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/frozen_selection.json",
+      "bytes": 2503,
+      "source_sha256": "efa31e640bcdfa116c02f7c80581ec3420f03f1e9c7a375bed3737723bfbad24",
+      "published_sha256": "efa31e640bcdfa116c02f7c80581ec3420f03f1e9c7a375bed3737723bfbad24",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/measurement_profiles.csv",
+      "bytes": 9494,
+      "source_sha256": "231a2fe4a8a2ead6793e2888cf8b1691b0caec13891712bf08b9ff20c6600468",
+      "published_sha256": "231a2fe4a8a2ead6793e2888cf8b1691b0caec13891712bf08b9ff20c6600468",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 136,
+      "columns": [
+        "split",
+        "cluster",
+        "variable",
+        "patients",
+        "any_measurement_fraction",
+        "mean_observed_hours",
+        "median_observed_value"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/pca_loadings.csv",
+      "bytes": 6465,
+      "source_sha256": "f87a751cc92975f152ae7ae5308f614f91d9543bf7b40deebffe58a00b3259fe",
+      "published_sha256": "f87a751cc92975f152ae7ae5308f614f91d9543bf7b40deebffe58a00b3259fe",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 180,
+      "columns": [
+        "component",
+        "feature",
+        "weight"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/preprocessing.json",
+      "bytes": 5365,
+      "source_sha256": "a0fb25da937fda51b0ca77443ebff3ce57f7c017bc106fcf3c32654b05703c60",
+      "published_sha256": "a0fb25da937fda51b0ca77443ebff3ce57f7c017bc106fcf3c32654b05703c60",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/stability.csv",
+      "bytes": 1967,
+      "source_sha256": "9756f618a5e25c5a257752bd504c47820d5171a6f257b32d772e5cbf065fe42e",
+      "published_sha256": "9756f618a5e25c5a257752bd504c47820d5171a6f257b32d772e5cbf065fe42e",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 50,
+      "columns": [
+        "replicate",
+        "k",
+        "patients",
+        "features",
+        "pca_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/summary.json",
+      "bytes": 5576,
+      "source_sha256": "ffeb07bb0f2269ae6fde20996dfbcb9ea769ab336896d8296e4332311d04aa6c",
+      "published_sha256": "ffeb07bb0f2269ae6fde20996dfbcb9ea769ab336896d8296e4332311d04aa6c",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/candidate_metrics.csv",
+      "bytes": 848,
+      "source_sha256": "d7146b8e8ec12ab0d33e7717a6909c375388be6aae78dd3f59ff105ca7cae337",
+      "published_sha256": "d7146b8e8ec12ab0d33e7717a6909c375388be6aae78dd3f59ff105ca7cae337",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_min",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/cluster_descriptions.csv",
+      "bytes": 682,
+      "source_sha256": "a6315639e304b17efdc5f3aaad1f3f20dc4714e4dec8bff959f4d31618145485",
+      "published_sha256": "a6315639e304b17efdc5f3aaad1f3f20dc4714e4dec8bff959f4d31618145485",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 4,
+      "columns": [
+        "split",
+        "cluster",
+        "patients",
+        "positive_count",
+        "positive_fraction",
+        "source_A_fraction",
+        "source_A_enrichment_ratio",
+        "future_hours_median",
+        "mean_measured_variable_count",
+        "mean_hourly_measurement_fraction"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/frozen_selection.json",
+      "bytes": 2505,
+      "source_sha256": "7c51a090dd1862b8a0ae8987c7b3ba3f282cd95e89790d04b0851303acf79141",
+      "published_sha256": "7c51a090dd1862b8a0ae8987c7b3ba3f282cd95e89790d04b0851303acf79141",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/measurement_profiles.csv",
+      "bytes": 9412,
+      "source_sha256": "6afbb272bf0d3c001372554f9f4d45225e704110eff12fd029a1e9b015b0cf8d",
+      "published_sha256": "6afbb272bf0d3c001372554f9f4d45225e704110eff12fd029a1e9b015b0cf8d",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 136,
+      "columns": [
+        "split",
+        "cluster",
+        "variable",
+        "patients",
+        "any_measurement_fraction",
+        "mean_observed_hours",
+        "median_observed_value"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/pca_loadings.csv",
+      "bytes": 5722,
+      "source_sha256": "1d0e81bdd62b13bc3c023f9a05c6f7ee71479627059afb6865696bcbdd6dd77b",
+      "published_sha256": "1d0e81bdd62b13bc3c023f9a05c6f7ee71479627059afb6865696bcbdd6dd77b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 160,
+      "columns": [
+        "component",
+        "feature",
+        "weight"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/preprocessing.json",
+      "bytes": 5136,
+      "source_sha256": "18b0da4a43bb6e5a4cd87f7c1d5bdec513e74dea9483b3125901f030dfc4bb1d",
+      "published_sha256": "18b0da4a43bb6e5a4cd87f7c1d5bdec513e74dea9483b3125901f030dfc4bb1d",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/stability.csv",
+      "bytes": 1967,
+      "source_sha256": "1b6384a9764b5b2dacb1df8ea013e7040239b90b5a1321c723e4d9696dc2cb12",
+      "published_sha256": "1b6384a9764b5b2dacb1df8ea013e7040239b90b5a1321c723e4d9696dc2cb12",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 50,
+      "columns": [
+        "replicate",
+        "k",
+        "patients",
+        "features",
+        "pca_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/summary.json",
+      "bytes": 5537,
+      "source_sha256": "01c51bd244f28e4c221963cb2d47b0f7069ce62b2ef538ebc48c622e8bda394d",
+      "published_sha256": "01c51bd244f28e4c221963cb2d47b0f7069ce62b2ef538ebc48c622e8bda394d",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/pairwise_agreement.csv",
+      "bytes": 8195,
+      "source_sha256": "90bac330d8fd2285312b6c0da4f2c4925b12113ca759f9c0df37173e3efdf749",
+      "published_sha256": "90bac330d8fd2285312b6c0da4f2c4925b12113ca759f9c0df37173e3efdf749",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 126,
+      "columns": [
+        "a",
+        "b",
+        "split",
+        "source",
+        "common_patients",
+        "ari"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/candidate_metrics.csv",
+      "bytes": 829,
+      "source_sha256": "6d9178d1b21e4fbccef40ace816ec286a1e25f8bb43e5aa8e3f3e8670942cbcd",
+      "published_sha256": "6d9178d1b21e4fbccef40ace816ec286a1e25f8bb43e5aa8e3f3e8670942cbcd",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_min",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/cluster_descriptions.csv",
+      "bytes": 680,
+      "source_sha256": "556e0a3ddfccaf144ae94d9f5ac084ef8d2f8e8bb6829135452863158b8dbfe5",
+      "published_sha256": "556e0a3ddfccaf144ae94d9f5ac084ef8d2f8e8bb6829135452863158b8dbfe5",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 4,
+      "columns": [
+        "split",
+        "cluster",
+        "patients",
+        "positive_count",
+        "positive_fraction",
+        "source_A_fraction",
+        "source_A_enrichment_ratio",
+        "future_hours_median",
+        "mean_measured_variable_count",
+        "mean_hourly_measurement_fraction"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/frozen_selection.json",
+      "bytes": 2486,
+      "source_sha256": "c72ea47160db7b67c654e85e56d5836f67d130978b784433fda364774c4d760b",
+      "published_sha256": "c72ea47160db7b67c654e85e56d5836f67d130978b784433fda364774c4d760b",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/measurement_profiles.csv",
+      "bytes": 9416,
+      "source_sha256": "3d0b04e82f890d5cacc3eaba53d7cd1514cd68def628d1ff688600a0b10c5560",
+      "published_sha256": "3d0b04e82f890d5cacc3eaba53d7cd1514cd68def628d1ff688600a0b10c5560",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 136,
+      "columns": [
+        "split",
+        "cluster",
+        "variable",
+        "patients",
+        "any_measurement_fraction",
+        "mean_observed_hours",
+        "median_observed_value"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/pca_loadings.csv",
+      "bytes": 15629,
+      "source_sha256": "a4dae2a4b95b580beb3c1c0ee47b5d6c71be3916395d0e07ac8b226fe22f7949",
+      "published_sha256": "a4dae2a4b95b580beb3c1c0ee47b5d6c71be3916395d0e07ac8b226fe22f7949",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 340,
+      "columns": [
+        "component",
+        "feature",
+        "weight"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/preprocessing.json",
+      "bytes": 7446,
+      "source_sha256": "25eed2356f23641baac6d7f7f62d801b7306970d75b4a301dcabec3dbea7e0f4",
+      "published_sha256": "25eed2356f23641baac6d7f7f62d801b7306970d75b4a301dcabec3dbea7e0f4",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/stability.csv",
+      "bytes": 1966,
+      "source_sha256": "c960117ca08029aec24c4bbcfe70af7751c6512dffb93b55308018f9b4d86f9e",
+      "published_sha256": "c960117ca08029aec24c4bbcfe70af7751c6512dffb93b55308018f9b4d86f9e",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 50,
+      "columns": [
+        "replicate",
+        "k",
+        "patients",
+        "features",
+        "pca_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/summary.json",
+      "bytes": 6243,
+      "source_sha256": "841dbc6c61bfeafe2454a4712ef76143dc99c5908730d4b9f002dfe7c3a5eaef",
+      "published_sha256": "841dbc6c61bfeafe2454a4712ef76143dc99c5908730d4b9f002dfe7c3a5eaef",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/candidate_metrics.csv",
+      "bytes": 830,
+      "source_sha256": "d3362259c544b26160aeeddfe32d6630994477b0be1641bd4c32d7ee0d7421a4",
+      "published_sha256": "d3362259c544b26160aeeddfe32d6630994477b0be1641bd4c32d7ee0d7421a4",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_min",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/cluster_descriptions.csv",
+      "bytes": 664,
+      "source_sha256": "5e5bff639d67e2a6b962d6914b23282b37062d2c51a4b8057b2744a3550b9dd6",
+      "published_sha256": "5e5bff639d67e2a6b962d6914b23282b37062d2c51a4b8057b2744a3550b9dd6",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 4,
+      "columns": [
+        "split",
+        "cluster",
+        "patients",
+        "positive_count",
+        "positive_fraction",
+        "source_A_fraction",
+        "source_A_enrichment_ratio",
+        "future_hours_median",
+        "mean_measured_variable_count",
+        "mean_hourly_measurement_fraction"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/frozen_selection.json",
+      "bytes": 2487,
+      "source_sha256": "41efe2443f1bb1c589fef1b293d896c9be2a889362deab410417737b24430a2e",
+      "published_sha256": "41efe2443f1bb1c589fef1b293d896c9be2a889362deab410417737b24430a2e",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/measurement_profiles.csv",
+      "bytes": 9484,
+      "source_sha256": "8597b6e7da011cf73e5f147790895eb468371ed803c51263966edd57d8c0c1ae",
+      "published_sha256": "8597b6e7da011cf73e5f147790895eb468371ed803c51263966edd57d8c0c1ae",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 136,
+      "columns": [
+        "split",
+        "cluster",
+        "variable",
+        "patients",
+        "any_measurement_fraction",
+        "mean_observed_hours",
+        "median_observed_value"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/pca_loadings.csv",
+      "bytes": 36743,
+      "source_sha256": "a666c8f1e6b5b3d648614a41fc3ca3f609c94561b7ab3f0dc8a1f8d6879c92c4",
+      "published_sha256": "a666c8f1e6b5b3d648614a41fc3ca3f609c94561b7ab3f0dc8a1f8d6879c92c4",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 850,
+      "columns": [
+        "component",
+        "feature",
+        "weight"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/preprocessing.json",
+      "bytes": 12869,
+      "source_sha256": "6140b089307f90cc39c4f93849ab3bd3dc63f76ad17b52d5f249e2c9b3377370",
+      "published_sha256": "6140b089307f90cc39c4f93849ab3bd3dc63f76ad17b52d5f249e2c9b3377370",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/stability.csv",
+      "bytes": 1965,
+      "source_sha256": "3f2dabe2c71ebb10db674815d4c4123fd11cbe8fd0c7622de5a2433259dc2b74",
+      "published_sha256": "3f2dabe2c71ebb10db674815d4c4123fd11cbe8fd0c7622de5a2433259dc2b74",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 50,
+      "columns": [
+        "replicate",
+        "k",
+        "patients",
+        "features",
+        "pca_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/summary.json",
+      "bytes": 6569,
+      "source_sha256": "9888da4fcdf19d16904cd72f0c8dbd7769c48a5c13b1d47dbc57e2e320abbe43",
+      "published_sha256": "9888da4fcdf19d16904cd72f0c8dbd7769c48a5c13b1d47dbc57e2e320abbe43",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/candidate_metrics.csv",
+      "bytes": 847,
+      "source_sha256": "78ca33bd8fec2f9b59df32021c97b51f2ac48116f9673f5f9ef677cc064ed5e2",
+      "published_sha256": "78ca33bd8fec2f9b59df32021c97b51f2ac48116f9673f5f9ef677cc064ed5e2",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_min",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/cluster_descriptions.csv",
+      "bytes": 682,
+      "source_sha256": "a6315639e304b17efdc5f3aaad1f3f20dc4714e4dec8bff959f4d31618145485",
+      "published_sha256": "a6315639e304b17efdc5f3aaad1f3f20dc4714e4dec8bff959f4d31618145485",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 4,
+      "columns": [
+        "split",
+        "cluster",
+        "patients",
+        "positive_count",
+        "positive_fraction",
+        "source_A_fraction",
+        "source_A_enrichment_ratio",
+        "future_hours_median",
+        "mean_measured_variable_count",
+        "mean_hourly_measurement_fraction"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/frozen_selection.json",
+      "bytes": 2504,
+      "source_sha256": "8795d646a54977851a670d5f783f7e1bc0d4a4890e36b65124342c2abec482ff",
+      "published_sha256": "8795d646a54977851a670d5f783f7e1bc0d4a4890e36b65124342c2abec482ff",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/measurement_profiles.csv",
+      "bytes": 9412,
+      "source_sha256": "6afbb272bf0d3c001372554f9f4d45225e704110eff12fd029a1e9b015b0cf8d",
+      "published_sha256": "6afbb272bf0d3c001372554f9f4d45225e704110eff12fd029a1e9b015b0cf8d",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 136,
+      "columns": [
+        "split",
+        "cluster",
+        "variable",
+        "patients",
+        "any_measurement_fraction",
+        "mean_observed_hours",
+        "median_observed_value"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/pca_loadings.csv",
+      "bytes": 5722,
+      "source_sha256": "1d0e81bdd62b13bc3c023f9a05c6f7ee71479627059afb6865696bcbdd6dd77b",
+      "published_sha256": "1d0e81bdd62b13bc3c023f9a05c6f7ee71479627059afb6865696bcbdd6dd77b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 160,
+      "columns": [
+        "component",
+        "feature",
+        "weight"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/preprocessing.json",
+      "bytes": 5136,
+      "source_sha256": "5ce9f75ce20fb5fe98e1e8dacf5082a6702ddb4e973bac91c48e202a410fab01",
+      "published_sha256": "5ce9f75ce20fb5fe98e1e8dacf5082a6702ddb4e973bac91c48e202a410fab01",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/stability.csv",
+      "bytes": 1967,
+      "source_sha256": "b06448a02866848bfb646c01437331af0f8df8f607677a9c9953d56e68d6a1e1",
+      "published_sha256": "b06448a02866848bfb646c01437331af0f8df8f607677a9c9953d56e68d6a1e1",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 50,
+      "columns": [
+        "replicate",
+        "k",
+        "patients",
+        "features",
+        "pca_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/summary.json",
+      "bytes": 5540,
+      "source_sha256": "969765f9d027c064ba5e91ea2d9d42517deabdf817019b04950d54e91ec0d586",
+      "published_sha256": "969765f9d027c064ba5e91ea2d9d42517deabdf817019b04950d54e91ec0d586",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_cohort_flow.csv",
+      "bytes": 307,
+      "source_sha256": "886b90afc93003eccda66cfc88f5afcefc283dd2faaaa0b7bdfb1f1fbd35053e",
+      "published_sha256": "886b90afc93003eccda66cfc88f5afcefc283dd2faaaa0b7bdfb1f1fbd35053e",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 8,
+      "columns": [
+        "source",
+        "reason",
+        "patients",
+        "ever_positive"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/candidate_metrics.csv",
+      "bytes": 844,
+      "source_sha256": "e34d6184413b18e967e7335cac6a376688bbe16fb584576eb4d17ae393fae554",
+      "published_sha256": "e34d6184413b18e967e7335cac6a376688bbe16fb584576eb4d17ae393fae554",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_min",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/cluster_descriptions.csv",
+      "bytes": 681,
+      "source_sha256": "08d4c220ffe4f2bcc6af9ed4e54e9c5474007f6eb412b16f2ba76cca485c4392",
+      "published_sha256": "08d4c220ffe4f2bcc6af9ed4e54e9c5474007f6eb412b16f2ba76cca485c4392",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 4,
+      "columns": [
+        "split",
+        "cluster",
+        "patients",
+        "positive_count",
+        "positive_fraction",
+        "source_A_fraction",
+        "source_A_enrichment_ratio",
+        "future_hours_median",
+        "mean_measured_variable_count",
+        "mean_hourly_measurement_fraction"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/frozen_selection.json",
+      "bytes": 2501,
+      "source_sha256": "0fa14e54f58f6b4735b0f89936bed67b6344d25081dc0a49dddb9b02f5cd4ef7",
+      "published_sha256": "0fa14e54f58f6b4735b0f89936bed67b6344d25081dc0a49dddb9b02f5cd4ef7",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/measurement_profiles.csv",
+      "bytes": 9500,
+      "source_sha256": "5064d4919c649795444f848c1e4e9861c57ccd6f3d8f07be44f59593d08a45ef",
+      "published_sha256": "5064d4919c649795444f848c1e4e9861c57ccd6f3d8f07be44f59593d08a45ef",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 136,
+      "columns": [
+        "split",
+        "cluster",
+        "variable",
+        "patients",
+        "any_measurement_fraction",
+        "mean_observed_hours",
+        "median_observed_value"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/pca_loadings.csv",
+      "bytes": 5735,
+      "source_sha256": "8a794399d7aeaa0b23ec3f27547a28e497e954c96b751564393d42ccdc3dfaeb",
+      "published_sha256": "8a794399d7aeaa0b23ec3f27547a28e497e954c96b751564393d42ccdc3dfaeb",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 160,
+      "columns": [
+        "component",
+        "feature",
+        "weight"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/preprocessing.json",
+      "bytes": 5123,
+      "source_sha256": "7858f79cf406acdf07ef0f2c196690797723b2b77def85640f30f1c492b6fa76",
+      "published_sha256": "7858f79cf406acdf07ef0f2c196690797723b2b77def85640f30f1c492b6fa76",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/stability.csv",
+      "bytes": 1971,
+      "source_sha256": "af295ad697eafeb45be5866cfefa6835c518d82a55cd52fb0b54bf66170191eb",
+      "published_sha256": "af295ad697eafeb45be5866cfefa6835c518d82a55cd52fb0b54bf66170191eb",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 50,
+      "columns": [
+        "replicate",
+        "k",
+        "patients",
+        "features",
+        "pca_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/summary.json",
+      "bytes": 5537,
+      "source_sha256": "fd54dcf1bf6a17c5be1e69fec5a72e9e5ed04169772261212bf8c0194e2a3445",
+      "published_sha256": "fd54dcf1bf6a17c5be1e69fec5a72e9e5ed04169772261212bf8c0194e2a3445",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/report.md",
+      "bytes": 11013,
+      "source_sha256": "b9e5dcd3a356d5dddfbdd298734959a1f753a16441ee01e738dec26bb6a91ce1",
+      "published_sha256": "6c2f5d74e39d4331354a470a43b923da284717ccb001f17967a58d731976a488",
+      "cited_by_final_slides": false,
+      "changes": [
+        "Replaced link to omitted record-level artifact extensions/profiles/cohort_membership.csv with an explicit omission notice."
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/summary.json",
+      "bytes": 64609,
+      "source_sha256": "1d71f7d101e7aa761b2678adb9d4d5839e53cf78389a01758cb6bad6097ccdfe",
+      "published_sha256": "1d71f7d101e7aa761b2678adb9d4d5839e53cf78389a01758cb6bad6097ccdfe",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/profiles/verification.json",
+      "bytes": 3657,
+      "source_sha256": "a399d55d45ed0a5408a6a0fd9a3fd00f8916ffa0b38589d47f89d3853d85bb78",
+      "published_sha256": "b681630f2fa6c6c4f6f3c467df836c17658bfad11b7005d2fc236717fb900da0",
+      "cited_by_final_slides": false,
+      "changes": [
+        "Removed 12 per-record raw-window audit examples; retained count and aggregate check outcome.",
+        "Removed machine-specific dynamic-library filesystem paths; retained library versions and numerical runtime metadata."
+      ]
+    },
+    {
+      "path": "reports/extensions/replay_verification.json",
+      "bytes": 279,
+      "source_sha256": "7f2bac25d362476fb4b4aeef02ef49749eb53b6653b7d7063c5798d77ac1e792",
+      "published_sha256": "7f2bac25d362476fb4b4aeef02ef49749eb53b6653b7d7063c5798d77ac1e792",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/rule_transport/evaluations.csv",
+      "bytes": 35734,
+      "source_sha256": "2d4d302c11525a6ee3dcb0316f19f1e93b302dc0cd8ec676b24ba5f9cabe1818",
+      "published_sha256": "2d4d302c11525a6ee3dcb0316f19f1e93b302dc0cd8ec676b24ba5f9cabe1818",
+      "cited_by_final_slides": true,
+      "changes": [],
+      "rows": 80,
+      "columns": [
+        "training_source",
+        "rank",
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid",
+        "confidence_exact_low",
+        "confidence_exact_high"
+      ]
+    },
+    {
+      "path": "reports/extensions/rule_transport/report.md",
+      "bytes": 2521,
+      "source_sha256": "1c2afcc1379b873651fde82c3468240563963dfb8adc8bdcc031db45f183249d",
+      "published_sha256": "1c2afcc1379b873651fde82c3468240563963dfb8adc8bdcc031db45f183249d",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/rule_transport/results.json",
+      "bytes": 6024,
+      "source_sha256": "5cbd416a3915f2b8afd43e3e05f97fde8c3f0624bf9de1b19ee716560ce1d20f",
+      "published_sha256": "5cbd416a3915f2b8afd43e3e05f97fde8c3f0624bf9de1b19ee716560ce1d20f",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/rule_transport/source_selected.csv",
+      "bytes": 6750,
+      "source_sha256": "b5d8ec306eae1850162bc80d0dd2d721a7cc7c57ef60199218f5d144a6d38df3",
+      "published_sha256": "b5d8ec306eae1850162bc80d0dd2d721a7cc7c57ef60199218f5d144a6d38df3",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 40,
+      "columns": [
+        "training_source",
+        "family",
+        "rank",
+        "antecedent",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence"
+      ]
+    },
+    {
+      "path": "reports/extensions/simple_baselines/report.md",
+      "bytes": 1745,
+      "source_sha256": "33aa288345bd918bbdfb58672ecfc9bb25b34fea33261af10e3d1d31607e3ac2",
+      "published_sha256": "33aa288345bd918bbdfb58672ecfc9bb25b34fea33261af10e3d1d31607e3ac2",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/simple_baselines/results.json",
+      "bytes": 5387,
+      "source_sha256": "061168e95799bf9be5d292c09d4876f9568e9fb5fa63940faeda7a9c51a7426e",
+      "published_sha256": "061168e95799bf9be5d292c09d4876f9568e9fb5fa63940faeda7a9c51a7426e",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/temporal/fixed_models.json",
+      "bytes": 73918,
+      "source_sha256": "4b7b749f8f67d8a2a81458f044616276c5e66c4ab8fb52d60d652257d0acde97",
+      "published_sha256": "4b7b749f8f67d8a2a81458f044616276c5e66c4ab8fb52d60d652257d0acde97",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/temporal/fixed_results.json",
+      "bytes": 83192,
+      "source_sha256": "6eaefd7a459c9a5177e76d8b2b1fd91ddc05ee82fba5ab6d96124c011fc39b3e",
+      "published_sha256": "6eaefd7a459c9a5177e76d8b2b1fd91ddc05ee82fba5ab6d96124c011fc39b3e",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/temporal/oof_folds.json",
+      "bytes": 66384,
+      "source_sha256": "7c0c2a738783730ee4b590941bebe3a51414f88b80a57911f4546b68790fd178",
+      "published_sha256": "7c0c2a738783730ee4b590941bebe3a51414f88b80a57911f4546b68790fd178",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/temporal/oof_results.json",
+      "bytes": 94071,
+      "source_sha256": "5c707345570d2dabe0125f98ec9fadde18b13a2d09d414eb69ede479e325b332",
+      "published_sha256": "5c707345570d2dabe0125f98ec9fadde18b13a2d09d414eb69ede479e325b332",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/temporal/protocol.json",
+      "bytes": 3151,
+      "source_sha256": "7da523a327eb08f51e995b2b769b14abb4650f8a7195e4c6a231b7b3e89fdc22",
+      "published_sha256": "7da523a327eb08f51e995b2b769b14abb4650f8a7195e4c6a231b7b3e89fdc22",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/temporal/report.md",
+      "bytes": 6357,
+      "source_sha256": "f3fbcf5bccbaa0dbeb245f684e80b03a61baa1d3c90020ac8266959a1fe914e4",
+      "published_sha256": "f3fbcf5bccbaa0dbeb245f684e80b03a61baa1d3c90020ac8266959a1fe914e4",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/temporal/summary.json",
+      "bytes": 189346,
+      "source_sha256": "a2ffca10017064f43377a1f17770a250420d7e12b3556829bf1bd9c1a955d9f5",
+      "published_sha256": "a2ffca10017064f43377a1f17770a250420d7e12b3556829bf1bd9c1a955d9f5",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/metrics.csv",
+      "bytes": 4189,
+      "source_sha256": "bbc0f9ef18dd9351453a2284582f3f1508e0bd0f8237e5db51d41ffa6f32d9d2",
+      "published_sha256": "bbc0f9ef18dd9351453a2284582f3f1508e0bd0f8237e5db51d41ffa6f32d9d2",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 12,
+      "columns": [
+        "training_source",
+        "confirmation_source",
+        "evaluation",
+        "variant",
+        "threshold",
+        "patients",
+        "hours",
+        "positive_hours",
+        "prevalence",
+        "precision",
+        "recall",
+        "specificity",
+        "f1",
+        "accuracy",
+        "roc_auc",
+        "average_precision",
+        "pr_auc_trapezoid",
+        "predicted_positive_fraction",
+        "false_positive_per_1000_negative_hours",
+        "events",
+        "events_captured",
+        "event_sensitivity",
+        "negative_patients_ever_flagged",
+        "false_positive_hours",
+        "first_flags_in_event_window"
+      ]
+    },
+    {
+      "path": "reports/extensions/transfer/protocol.json",
+      "bytes": 3640,
+      "source_sha256": "4308f2c201f496ec18fb3c958ecd9c8d80469d2f81e5760b027a6ae8108711c9",
+      "published_sha256": "4308f2c201f496ec18fb3c958ecd9c8d80469d2f81e5760b027a6ae8108711c9",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/report.md",
+      "bytes": 2999,
+      "source_sha256": "6189ad4e4f529b387c29a7867e14af9ad0022537f869ad2a1376b20bace1ee28",
+      "published_sha256": "6189ad4e4f529b387c29a7867e14af9ad0022537f869ad2a1376b20bace1ee28",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/summary.json",
+      "bytes": 80975,
+      "source_sha256": "7280c5e186ce17b0410f39aeae3178157f39e59518cb7d8e304ec4804b66eee8",
+      "published_sha256": "7280c5e186ce17b0410f39aeae3178157f39e59518cb7d8e304ec4804b66eee8",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/train_A_combined.json",
+      "bytes": 12170,
+      "source_sha256": "61a955e42f9ff5ab3c600143464244fbfb5e9eff7b7ed77119fb8e7feb2400c2",
+      "published_sha256": "61a955e42f9ff5ab3c600143464244fbfb5e9eff7b7ed77119fb8e7feb2400c2",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/train_A_observation.json",
+      "bytes": 10531,
+      "source_sha256": "c61db20fef0c443412706c3ee7e0c25e800f5c2d105f8cefbfa7d93f8be62375",
+      "published_sha256": "c61db20fef0c443412706c3ee7e0c25e800f5c2d105f8cefbfa7d93f8be62375",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/train_A_values.json",
+      "bytes": 7739,
+      "source_sha256": "05b8440cc766a5582f1ba85b0fa32ee4e719ab8f2e866797658daa119bd9362c",
+      "published_sha256": "05b8440cc766a5582f1ba85b0fa32ee4e719ab8f2e866797658daa119bd9362c",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/train_B_combined.json",
+      "bytes": 12171,
+      "source_sha256": "a7a0781abae169a22dd23bc63002a63a3a061cfeb7c8f77415e8fec5ba5c0b3b",
+      "published_sha256": "a7a0781abae169a22dd23bc63002a63a3a061cfeb7c8f77415e8fec5ba5c0b3b",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/train_B_observation.json",
+      "bytes": 10528,
+      "source_sha256": "47332ccaa74b3c82e6711b90e2d1eac563b04aa7621ace68d3bf14060ba05af7",
+      "published_sha256": "47332ccaa74b3c82e6711b90e2d1eac563b04aa7621ace68d3bf14060ba05af7",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/train_B_values.json",
+      "bytes": 7746,
+      "source_sha256": "917e10388623a12959bd47fc476c0db053a56aee9f75043fe38e94560cab533e",
+      "published_sha256": "917e10388623a12959bd47fc476c0db053a56aee9f75043fe38e94560cab533e",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/extensions/transfer/verification.json",
+      "bytes": 2810,
+      "source_sha256": "e1b0e833ec097fcb9a071c8d4d5a484f8d38592708fe595398290774ae80e9e4",
+      "published_sha256": "e1b0e833ec097fcb9a071c8d4d5a484f8d38592708fe595398290774ae80e9e4",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/features/cleaning_log.json",
+      "bytes": 764,
+      "source_sha256": "6a5313556ca857a2ba6f50503d15a388d9fa00e9485556f2d3d14688cfea7bdb",
+      "published_sha256": "6a5313556ca857a2ba6f50503d15a388d9fa00e9485556f2d3d14688cfea7bdb",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/features/coverage.csv",
+      "bytes": 34628,
+      "source_sha256": "d417f9c7bdfd0c25467bfade0dcb9b2aa2e82af40028b34b0a1be8008468a497",
+      "published_sha256": "d417f9c7bdfd0c25467bfade0dcb9b2aa2e82af40028b34b0a1be8008468a497",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 646,
+      "columns": [
+        "source",
+        "outcome",
+        "split",
+        "variable",
+        "patients",
+        "patients_with_measurement",
+        "patient_coverage",
+        "selected_primary"
+      ]
+    },
+    {
+      "path": "reports/features/decisions.md",
+      "bytes": 4392,
+      "source_sha256": "3790fc1e03d4d661b4a066dc62a9ceea16767425f5197cbd157570dc77692157",
+      "published_sha256": "3790fc1e03d4d661b4a066dc62a9ceea16767425f5197cbd157570dc77692157",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/features/descriptor_summary.csv",
+      "bytes": 6904,
+      "source_sha256": "45b87309601c25ad4037a436abe705523955afdc6c6e567aa7af503d30e0c652",
+      "published_sha256": "45b87309601c25ad4037a436abe705523955afdc6c6e567aa7af503d30e0c652",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 95,
+      "columns": [
+        "source",
+        "outcome",
+        "split",
+        "variable",
+        "patients",
+        "observed_patients",
+        "missing_patients",
+        "minimum",
+        "p01",
+        "p25",
+        "median",
+        "p75",
+        "p99",
+        "maximum"
+      ]
+    },
+    {
+      "path": "reports/features/distribution_summary.csv",
+      "bytes": 75146,
+      "source_sha256": "a4115fd1e45f98bb9f8ccb22446b8461d478e66ced0ed31097bf20f212cfe603",
+      "published_sha256": "a4115fd1e45f98bb9f8ccb22446b8461d478e66ced0ed31097bf20f212cfe603",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 646,
+      "columns": [
+        "source",
+        "outcome",
+        "split",
+        "variable",
+        "statistic",
+        "patients",
+        "observed_patients",
+        "missing_patients",
+        "minimum",
+        "p01",
+        "p25",
+        "median",
+        "p75",
+        "p99",
+        "maximum"
+      ]
+    },
+    {
+      "path": "reports/features/preprocessing.json",
+      "bytes": 6129,
+      "source_sha256": "e622ac25c26d9fc25c22eab643cc238c2c01e3bd39e84af654bc30ed64abc454",
+      "published_sha256": "e622ac25c26d9fc25c22eab643cc238c2c01e3bd39e84af654bc30ed64abc454",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/features/summary.json",
+      "bytes": 1121,
+      "source_sha256": "0e538f6bd552eea248e5e14ca8337da156ac64109d2c8716f8c99168e62a1b73",
+      "published_sha256": "0e538f6bd552eea248e5e14ca8337da156ac64109d2c8716f8c99168e62a1b73",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/models/candidate_metrics.csv",
+      "bytes": 1117,
+      "source_sha256": "aa6fa2e89d65eb85dcecec6879192fb999600cc7d7128bdc7006e2affe8c2446",
+      "published_sha256": "aa6fa2e89d65eb85dcecec6879192fb999600cc7d7128bdc7006e2affe8c2446",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_n",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_p25",
+        "stability_p75",
+        "stability_minimum",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/models/cluster_descriptions.csv",
+      "bytes": 3023,
+      "source_sha256": "815bbc77e951ebfc57d29f0e19ed5b9e8334384c96eabbf5c7ed980ebc15c759",
+      "published_sha256": "815bbc77e951ebfc57d29f0e19ed5b9e8334384c96eabbf5c7ed980ebc15c759",
+      "cited_by_final_slides": true,
+      "changes": [],
+      "rows": 12,
+      "columns": [
+        "split",
+        "source",
+        "cluster",
+        "patients",
+        "positive_count",
+        "positive_fraction",
+        "positive_ci_low",
+        "positive_ci_high",
+        "source_A_fraction",
+        "age_median",
+        "recorded_gender_1_fraction",
+        "future_hours_median",
+        "missing_selected_features_fraction",
+        "unit1_recorded_fraction",
+        "unit1_positive_fraction_among_recorded",
+        "unit2_positive_fraction_among_recorded",
+        "any_standardized_value_above_abs5_fraction"
+      ]
+    },
+    {
+      "path": "reports/models/cluster_profiles.csv",
+      "bytes": 16786,
+      "source_sha256": "9e1a3abaf9fd7d52966af0f6436f0a339d52915217de04bf2807fb654ede4d6a",
+      "published_sha256": "9e1a3abaf9fd7d52966af0f6436f0a339d52915217de04bf2807fb654ede4d6a",
+      "cited_by_final_slides": true,
+      "changes": [],
+      "rows": 192,
+      "columns": [
+        "split",
+        "source",
+        "cluster",
+        "variable",
+        "patients",
+        "observed_patients",
+        "median",
+        "p25",
+        "p75",
+        "missing_fraction",
+        "mean_observed_hours"
+      ]
+    },
+    {
+      "path": "reports/models/decisions.md",
+      "bytes": 2674,
+      "source_sha256": "10c87a05c366f2be574ad386139f02ff8bb1e55f1e1cf5a44369e3af39c14618",
+      "published_sha256": "10c87a05c366f2be574ad386139f02ff8bb1e55f1e1cf5a44369e3af39c14618",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/models/frozen_selection.json",
+      "bytes": 442,
+      "source_sha256": "3922a3d14d4d73e2a5b29f3ff1f9ccfcc6a3bc505be521dd86dcef454e870a9d",
+      "published_sha256": "3922a3d14d4d73e2a5b29f3ff1f9ccfcc6a3bc505be521dd86dcef454e870a9d",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/models/pca_loadings.csv",
+      "bytes": 12997,
+      "source_sha256": "def763170e4ab87a4f705c609fa49d0e542d3a06fbef81fca9f1514a85137402",
+      "published_sha256": "def763170e4ab87a4f705c609fa49d0e542d3a06fbef81fca9f1514a85137402",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 256,
+      "columns": [
+        "component",
+        "variable",
+        "weight",
+        "loading"
+      ]
+    },
+    {
+      "path": "reports/models/pca_variance.csv",
+      "bytes": 1018,
+      "source_sha256": "d890f1440ed1017d17ddf4c7d49149e7a5ebe355f8456082242bd1b5e6443f4e",
+      "published_sha256": "d890f1440ed1017d17ddf4c7d49149e7a5ebe355f8456082242bd1b5e6443f4e",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 16,
+      "columns": [
+        "component",
+        "variance",
+        "ratio",
+        "cumulative_ratio"
+      ]
+    },
+    {
+      "path": "reports/models/profile_contrasts.csv",
+      "bytes": 424,
+      "source_sha256": "132bd8a06cfc8f6e31f1d098eae8a96333bb72c760fe0b1fee3e02df3a6c1fd5",
+      "published_sha256": "132bd8a06cfc8f6e31f1d098eae8a96333bb72c760fe0b1fee3e02df3a6c1fd5",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 6,
+      "columns": [
+        "split",
+        "cluster",
+        "reference_cluster",
+        "variable",
+        "median_difference",
+        "ci_low",
+        "ci_high"
+      ]
+    },
+    {
+      "path": "reports/models/sensitivities.json",
+      "bytes": 688,
+      "source_sha256": "4baacec5fb07c3a4063a848bb97df0b74877686c4d9a0681cf907205f3032ed2",
+      "published_sha256": "4baacec5fb07c3a4063a848bb97df0b74877686c4d9a0681cf907205f3032ed2",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/models/stability.csv",
+      "bytes": 5546,
+      "source_sha256": "465e93297ebae7ef2e61a1c47ba0f30b0fe826f100036e9f81d2dae5d9eeb4f2",
+      "published_sha256": "465e93297ebae7ef2e61a1c47ba0f30b0fe826f100036e9f81d2dae5d9eeb4f2",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 150,
+      "columns": [
+        "subsample",
+        "k",
+        "n_patients",
+        "n_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/models/summary.json",
+      "bytes": 7825,
+      "source_sha256": "422fe5668003cb15e08a90090922c85390857a69dacf077a68e7f48354d5b30f",
+      "published_sha256": "422fe5668003cb15e08a90090922c85390857a69dacf077a68e7f48354d5b30f",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/rules/complete_case_estimates.csv",
+      "bytes": 25531,
+      "source_sha256": "bb28946eee02456c11057a61e3affa44da1e079028b5dd5feb97c966fd142bb1",
+      "published_sha256": "bb28946eee02456c11057a61e3affa44da1e079028b5dd5feb97c966fd142bb1",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 60,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/rules/confirmation.csv",
+      "bytes": 8811,
+      "source_sha256": "14f76aa9ec5a425b24fe7a946229784efb6b0a4e21d45b2b28d22877fb3cef3b",
+      "published_sha256": "14f76aa9ec5a425b24fe7a946229784efb6b0a4e21d45b2b28d22877fb3cef3b",
+      "cited_by_final_slides": true,
+      "changes": [],
+      "rows": 20,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/rules/discovery.csv",
+      "bytes": 8884,
+      "source_sha256": "de5402e941ef3c385bbfe3c2bb903c1ccdca6032500ca01de9307d86839cbfa3",
+      "published_sha256": "de5402e941ef3c385bbfe3c2bb903c1ccdca6032500ca01de9307d86839cbfa3",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 20,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/rules/discovery_candidates.csv",
+      "bytes": 498586,
+      "source_sha256": "4fb134c1182c1809e531550cdec7ca9027631ebb6fb8308f46b19c9baca5eeae",
+      "published_sha256": "4fb134c1182c1809e531550cdec7ca9027631ebb6fb8308f46b19c9baca5eeae",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 1782,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "selection_status",
+        "selection_rank",
+        "selection_reason",
+        "antecedent_items",
+        "consequent",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence"
+      ]
+    },
+    {
+      "path": "reports/rules/evaluations.csv",
+      "bytes": 73845,
+      "source_sha256": "4276eb3563b70b1a16335016a7f0412c8d3b29beda60b4308ceb68a0a8d12fe4",
+      "published_sha256": "4276eb3563b70b1a16335016a7f0412c8d3b29beda60b4308ceb68a0a8d12fe4",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 180,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/rules/frozen_selected.csv",
+      "bytes": 4418,
+      "source_sha256": "eb2ff700b9ffd290dd8107afe1b2c3942ffe5286c3f1a358a88f82ecc34ca38c",
+      "published_sha256": "eb2ff700b9ffd290dd8107afe1b2c3942ffe5286c3f1a358a88f82ecc34ca38c",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 20,
+      "columns": [
+        "family",
+        "rule_id",
+        "selection_rank",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence"
+      ]
+    },
+    {
+      "path": "reports/rules/item_counts.csv",
+      "bytes": 6460,
+      "source_sha256": "aff1e7e7d9264c7cc3fd64bcea70e45dfb0e974e5fb7d423f58ba506b507dd3d",
+      "published_sha256": "aff1e7e7d9264c7cc3fd64bcea70e45dfb0e974e5fb7d423f58ba506b507dd3d",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 116,
+      "columns": [
+        "family",
+        "item",
+        "variable",
+        "state",
+        "discovery_count",
+        "discovery_positive_count"
+      ]
+    },
+    {
+      "path": "reports/rules/selection_decisions.csv",
+      "bytes": 250270,
+      "source_sha256": "08977eeb6d32088415697ca6597944bd79a78e01a8bbf47d96fdf6181de719af",
+      "published_sha256": "08977eeb6d32088415697ca6597944bd79a78e01a8bbf47d96fdf6181de719af",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 1782,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "selection_status",
+        "selection_rank",
+        "selection_reason"
+      ]
+    },
+    {
+      "path": "reports/rules/source_estimates.csv",
+      "bytes": 32179,
+      "source_sha256": "4b5ca65df468483f5d1f7c14abbd2469cb59b43e314ae42d026491591646e547",
+      "published_sha256": "4b5ca65df468483f5d1f7c14abbd2469cb59b43e314ae42d026491591646e547",
+      "cited_by_final_slides": true,
+      "changes": [],
+      "rows": 80,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/rules/summary.json",
+      "bytes": 5881,
+      "source_sha256": "b07f1494d8afc561e4f58ebb1db7cd3b20cc882b57f7586db9847d2b17cbb8cd",
+      "published_sha256": "b07f1494d8afc561e4f58ebb1db7cd3b20cc882b57f7586db9847d2b17cbb8cd",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/horizon48/cohort_flow.csv",
+      "bytes": 2403,
+      "source_sha256": "9a752e4c9d9f55c00b7180baeff062d859bff0c81928a8418087bba6e7869855",
+      "published_sha256": "9a752e4c9d9f55c00b7180baeff062d859bff0c81928a8418087bba6e7869855",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 45,
+      "columns": [
+        "split",
+        "source",
+        "reason",
+        "patients",
+        "records_remaining",
+        "ever_positive",
+        "first_positive_25_to_48"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/counts_by_source_split.csv",
+      "bytes": 698,
+      "source_sha256": "73b18149132dc7d09d0d04b17baf5758208ed5df46c20af7336fb3c97f23d58b",
+      "published_sha256": "73b18149132dc7d09d0d04b17baf5758208ed5df46c20af7336fb3c97f23d58b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 9,
+      "columns": [
+        "split",
+        "source",
+        "patients",
+        "horizon_positive",
+        "horizon_negative",
+        "positive_after_hour_48",
+        "no_positive_in_entire_record",
+        "any_later_observed_positive",
+        "horizon_positive_fraction"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/decisions.md",
+      "bytes": 2478,
+      "source_sha256": "51f9ed566dc4055161a49a1f52da85f9f312bfc4983ee80c91c580d048d756db",
+      "published_sha256": "51f9ed566dc4055161a49a1f52da85f9f312bfc4983ee80c91c580d048d756db",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/horizon48/models/candidate_metrics.csv",
+      "bytes": 1100,
+      "source_sha256": "d8913a0148cf7390eef004887f01f41322a05ba1d1240e92e37bccc61d0afeef",
+      "published_sha256": "d8913a0148cf7390eef004887f01f41322a05ba1d1240e92e37bccc61d0afeef",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_n",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_p25",
+        "stability_p75",
+        "stability_minimum",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/cluster_descriptions.csv",
+      "bytes": 2177,
+      "source_sha256": "f5d7774961119598e996da22fc35211d9973079aa799bf111f9eb0d46ce2aad6",
+      "published_sha256": "f5d7774961119598e996da22fc35211d9973079aa799bf111f9eb0d46ce2aad6",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 12,
+      "columns": [
+        "split",
+        "source",
+        "cluster",
+        "patients",
+        "known_outcome_patients",
+        "unknown_outcome_patients",
+        "positive_count",
+        "positive_fraction_among_known",
+        "positive_ci_low",
+        "positive_ci_high",
+        "source_A_fraction",
+        "missing_selected_fraction",
+        "any_standardized_value_above_abs5_fraction",
+        "age_median",
+        "gender_median",
+        "future_hours_median"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/cluster_profiles.csv",
+      "bytes": 16446,
+      "source_sha256": "b3cc90991f0de5c6297f26da6987893d4b4b87f13d6dfff353523251e7e05313",
+      "published_sha256": "b3cc90991f0de5c6297f26da6987893d4b4b87f13d6dfff353523251e7e05313",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 192,
+      "columns": [
+        "split",
+        "source",
+        "cluster",
+        "variable",
+        "patients",
+        "observed_patients",
+        "median",
+        "p25",
+        "p75",
+        "missing_fraction",
+        "mean_observed_count"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/frozen_selection.json",
+      "bytes": 398,
+      "source_sha256": "ffd3c1ac66ee56a035f63af59bccc52c318888d7881b8d030ce01024bb240cac",
+      "published_sha256": "ffd3c1ac66ee56a035f63af59bccc52c318888d7881b8d030ce01024bb240cac",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/horizon48/models/pca_loadings.csv",
+      "bytes": 12721,
+      "source_sha256": "21042bd20f944592dbc9a5eb63334cf15c9b2fbe6683c3d3b20972f81ce7f69f",
+      "published_sha256": "21042bd20f944592dbc9a5eb63334cf15c9b2fbe6683c3d3b20972f81ce7f69f",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 256,
+      "columns": [
+        "component",
+        "variable",
+        "weight",
+        "loading"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/pca_variance.csv",
+      "bytes": 1002,
+      "source_sha256": "084f7e282bc012663c1139fc81c60931c891aa68ab64d645aa14c59e2bc8121f",
+      "published_sha256": "084f7e282bc012663c1139fc81c60931c891aa68ab64d645aa14c59e2bc8121f",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 16,
+      "columns": [
+        "component",
+        "variance",
+        "ratio",
+        "cumulative_ratio"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/preprocessing.json",
+      "bytes": 5360,
+      "source_sha256": "3def6cc59da935ae678af620b7b563d9133901f5401b81b27698d7ad1cae7f61",
+      "published_sha256": "3def6cc59da935ae678af620b7b563d9133901f5401b81b27698d7ad1cae7f61",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/horizon48/models/primary_comparison.csv",
+      "bytes": 272,
+      "source_sha256": "2333d4e5ded3f2ac73c590f88e4bae15fcb74a29d9522d905cf1128352621710",
+      "published_sha256": "2333d4e5ded3f2ac73c590f88e4bae15fcb74a29d9522d905cf1128352621710",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 6,
+      "columns": [
+        "split",
+        "source",
+        "common_patients",
+        "ari_to_primary"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/profile_contrasts.csv",
+      "bytes": 428,
+      "source_sha256": "c8c239217cc100bc397d369944d9540a650d0b4ed20878a0cb2ffc32ac27d36b",
+      "published_sha256": "c8c239217cc100bc397d369944d9540a650d0b4ed20878a0cb2ffc32ac27d36b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 6,
+      "columns": [
+        "split",
+        "cluster",
+        "reference_cluster",
+        "variable",
+        "median_difference",
+        "ci_low",
+        "ci_high"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/source_ari.csv",
+      "bytes": 112,
+      "source_sha256": "14b5ea1ad2f34939d490ec90a9f906d2cb8623cfe35e7ebddb38112e67d16568",
+      "published_sha256": "14b5ea1ad2f34939d490ec90a9f906d2cb8623cfe35e7ebddb38112e67d16568",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 2,
+      "columns": [
+        "split",
+        "patients",
+        "ari_cluster_vs_source"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/stability.csv",
+      "bytes": 5717,
+      "source_sha256": "fe5911a8ea15d3583102e3b349df880ace959968721defc012973084b663b3d5",
+      "published_sha256": "fe5911a8ea15d3583102e3b349df880ace959968721defc012973084b663b3d5",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 150,
+      "columns": [
+        "subsample",
+        "k",
+        "patients",
+        "selected_features",
+        "n_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/models/summary.json",
+      "bytes": 9315,
+      "source_sha256": "21ed4c4b5a93090b2d5b5a42d13828ba4f62694932d0d3c26dc0b782cf92ccdd",
+      "published_sha256": "21ed4c4b5a93090b2d5b5a42d13828ba4f62694932d0d3c26dc0b782cf92ccdd",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/horizon48/positive_timing_selection.csv",
+      "bytes": 287,
+      "source_sha256": "a994abe8dec33fb7bb4ed209b4bd8fdbb26d15a345e2cdafa506085543bf32d7",
+      "published_sha256": "a994abe8dec33fb7bb4ed209b4bd8fdbb26d15a345e2cdafa506085543bf32d7",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 9,
+      "columns": [
+        "source",
+        "first_positive_hours",
+        "primary_records",
+        "included_horizon48",
+        "excluded_before_hour48"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/preprocessing.json",
+      "bytes": 6181,
+      "source_sha256": "d07b1a1872395968cbbd0c6e690afbb300fb3f25ac54ee520920cce0ce7c8b05",
+      "published_sha256": "d07b1a1872395968cbbd0c6e690afbb300fb3f25ac54ee520920cce0ce7c8b05",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/complete_case_estimates.csv",
+      "bytes": 25670,
+      "source_sha256": "061924ed59ddddc839bfb544f6a90b26a2b06cff67b36d8b1246e6f78a7cd6b8",
+      "published_sha256": "061924ed59ddddc839bfb544f6a90b26a2b06cff67b36d8b1246e6f78a7cd6b8",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 60,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/confirmation.csv",
+      "bytes": 9063,
+      "source_sha256": "c8842ecf3c6483fcc7d97fbb59df8678a644645a24ea9f10a8f671f86e594270",
+      "published_sha256": "c8842ecf3c6483fcc7d97fbb59df8678a644645a24ea9f10a8f671f86e594270",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 20,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/discovery.csv",
+      "bytes": 9068,
+      "source_sha256": "5dcdb669cb99803034fffac524526a663fb9626b3531c0dbc54813c54460f10b",
+      "published_sha256": "5dcdb669cb99803034fffac524526a663fb9626b3531c0dbc54813c54460f10b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 20,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/discovery_candidates.csv",
+      "bytes": 282144,
+      "source_sha256": "3ba5a7983c0884b02b47a093bbeff0a56d4d2c79758407a3019acfaf2529a82e",
+      "published_sha256": "3ba5a7983c0884b02b47a093bbeff0a56d4d2c79758407a3019acfaf2529a82e",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 939,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "selection_status",
+        "selection_rank",
+        "selection_reason",
+        "antecedent_items",
+        "consequent",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/evaluations.csv",
+      "bytes": 76034,
+      "source_sha256": "b9c974267fcbef22778a07b41f18c6ef7f46cb40d8ff520bd98e32cb774280ef",
+      "published_sha256": "b9c974267fcbef22778a07b41f18c6ef7f46cb40d8ff520bd98e32cb774280ef",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 180,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/frozen_selected.csv",
+      "bytes": 4546,
+      "source_sha256": "949bac70d6f9395d8a76d5bcdc225de0c354f1c467289b818f3f3d294ebf4004",
+      "published_sha256": "949bac70d6f9395d8a76d5bcdc225de0c354f1c467289b818f3f3d294ebf4004",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 20,
+      "columns": [
+        "family",
+        "rule_id",
+        "selection_rank",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/item_counts.csv",
+      "bytes": 6312,
+      "source_sha256": "40e0aa0ab8b0dd09773db3fc6d37af56959f0778a01d292f84b90a20b06504d1",
+      "published_sha256": "40e0aa0ab8b0dd09773db3fc6d37af56959f0778a01d292f84b90a20b06504d1",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 116,
+      "columns": [
+        "family",
+        "item",
+        "variable",
+        "state",
+        "discovery_count",
+        "discovery_positive_count"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/selection_decisions.csv",
+      "bytes": 135724,
+      "source_sha256": "64d268d700fbea1967c488eaca4765d2bacfbf6e4beec5f3ec809e536be9e85a",
+      "published_sha256": "64d268d700fbea1967c488eaca4765d2bacfbf6e4beec5f3ec809e536be9e85a",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 939,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "selection_status",
+        "selection_rank",
+        "selection_reason"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/source_estimates.csv",
+      "bytes": 33793,
+      "source_sha256": "7d2dd9d2d3d3cf423f7af50ba5b0abb0fbce7a8c559adae6993d0cc4b36db250",
+      "published_sha256": "7d2dd9d2d3d3cf423f7af50ba5b0abb0fbce7a8c559adae6993d0cc4b36db250",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 80,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/summary.json",
+      "bytes": 5955,
+      "source_sha256": "ee5e1c3ba032353104fe748dcdac705be2cc8c35f5623c1160289cef9682dbab",
+      "published_sha256": "de86f848f2eac53449de93051842aaa8c3ecaee68815bf079242324de9cb2fb4",
+      "cited_by_final_slides": false,
+      "changes": [
+        "Replaced two absolute workstation input paths with project-relative provenance paths."
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/frozen_primary_confirmation.csv",
+      "bytes": 14595,
+      "source_sha256": "ec88bd9532e9661e7c1221f432381ae418ebba42fe4c267bb5b68db087cd18b8",
+      "published_sha256": "ec88bd9532e9661e7c1221f432381ae418ebba42fe4c267bb5b68db087cd18b8",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 30,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid",
+        "scenario",
+        "selection_rank",
+        "bin_boundaries"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/frozen_primary_evaluations.csv",
+      "bytes": 170504,
+      "source_sha256": "7e2322125cfb91d184fab3cf4201b062fe90b323ea5b479b68d2166c6f71d491",
+      "published_sha256": "7e2322125cfb91d184fab3cf4201b062fe90b323ea5b479b68d2166c6f71d491",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 360,
+      "columns": [
+        "family",
+        "rule_id",
+        "antecedent",
+        "consequent",
+        "antecedent_items",
+        "split",
+        "source",
+        "scope",
+        "n",
+        "antecedent_count",
+        "joint_count",
+        "outcome_count",
+        "antecedent_negative_count",
+        "nonantecedent_positive_count",
+        "nonantecedent_negative_count",
+        "support",
+        "confidence",
+        "lift",
+        "outcome_prevalence",
+        "bootstrap_replicates",
+        "support_ci_low",
+        "support_ci_high",
+        "support_bootstrap_valid",
+        "confidence_ci_low",
+        "confidence_ci_high",
+        "confidence_bootstrap_valid",
+        "lift_ci_low",
+        "lift_ci_high",
+        "lift_bootstrap_valid",
+        "outcome_prevalence_ci_low",
+        "outcome_prevalence_ci_high",
+        "outcome_prevalence_bootstrap_valid",
+        "scenario",
+        "selection_rank",
+        "bin_boundaries"
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/frozen_primary_summary.json",
+      "bytes": 43526,
+      "source_sha256": "083d921ee918668c47c99301d35decae16a29e6193e193ababca978e39dbf903",
+      "published_sha256": "083d921ee918668c47c99301d35decae16a29e6193e193ababca978e39dbf903",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/horizon48/summary.json",
+      "bytes": 16051,
+      "source_sha256": "dcc425d4b64ce9cbc179bd037f1f380ac3fe0c4ab1e92e76cb74b3340fc0b4eb",
+      "published_sha256": "dcc425d4b64ce9cbc179bd037f1f380ac3fe0c4ab1e92e76cb74b3340fc0b4eb",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/profiles/decisions.md",
+      "bytes": 3807,
+      "source_sha256": "475fced15b29d4c2187eb4ba13b902b5c059134cdc861fc172d2625a5915f97c",
+      "published_sha256": "475fced15b29d4c2187eb4ba13b902b5c059134cdc861fc172d2625a5915f97c",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/candidate_metrics.csv",
+      "bytes": 1111,
+      "source_sha256": "9dd9d0e834866b7d1d191f12038376cddddf7011f7a53f427cfae8a8ba874bd8",
+      "published_sha256": "9dd9d0e834866b7d1d191f12038376cddddf7011f7a53f427cfae8a8ba874bd8",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_n",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_p25",
+        "stability_p75",
+        "stability_minimum",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/cluster_descriptions.csv",
+      "bytes": 3112,
+      "source_sha256": "9aef2357c4e588bd655b52f467523499d460c3457e678460bfd19d095665c7da",
+      "published_sha256": "9aef2357c4e588bd655b52f467523499d460c3457e678460bfd19d095665c7da",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 18,
+      "columns": [
+        "split",
+        "source",
+        "cluster",
+        "patients",
+        "known_outcome_patients",
+        "unknown_outcome_patients",
+        "positive_count",
+        "positive_fraction_among_known",
+        "positive_ci_low",
+        "positive_ci_high",
+        "source_A_fraction",
+        "missing_selected_fraction",
+        "any_standardized_value_above_abs5_fraction",
+        "age_median",
+        "gender_median",
+        "future_hours_median"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/cluster_profiles.csv",
+      "bytes": 24518,
+      "source_sha256": "66f69a665470fdfc76fc103993257c3686c94f73e7fb7f6971cdec79fb56c944",
+      "published_sha256": "66f69a665470fdfc76fc103993257c3686c94f73e7fb7f6971cdec79fb56c944",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 288,
+      "columns": [
+        "split",
+        "source",
+        "cluster",
+        "variable",
+        "patients",
+        "observed_patients",
+        "median",
+        "p25",
+        "p75",
+        "missing_fraction",
+        "mean_observed_count"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/frozen_selection.json",
+      "bytes": 405,
+      "source_sha256": "bcf11912bc4e007e6f6d1f4a7e3b24d2108bbf2211b9f173a9e9e70228f79d8c",
+      "published_sha256": "bcf11912bc4e007e6f6d1f4a7e3b24d2108bbf2211b9f173a9e9e70228f79d8c",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/pca_loadings.csv",
+      "bytes": 12724,
+      "source_sha256": "fa283e30c060cebb85c45a10deda55d5c24848c26ef51eed8d9b9fd23033c9d1",
+      "published_sha256": "fa283e30c060cebb85c45a10deda55d5c24848c26ef51eed8d9b9fd23033c9d1",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 256,
+      "columns": [
+        "component",
+        "variable",
+        "weight",
+        "loading"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/pca_variance.csv",
+      "bytes": 1011,
+      "source_sha256": "4e143733cbd7b743f976b7adb1b7d71f20e098e0f0c0e0371a80d2fddbdc1c25",
+      "published_sha256": "4e143733cbd7b743f976b7adb1b7d71f20e098e0f0c0e0371a80d2fddbdc1c25",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 16,
+      "columns": [
+        "component",
+        "variance",
+        "ratio",
+        "cumulative_ratio"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/preprocessing.json",
+      "bytes": 5328,
+      "source_sha256": "bf62f9db60f2426541e1cb1ea2a1bb61a8ecf8a3070f77195c14c0539b35e4e1",
+      "published_sha256": "bf62f9db60f2426541e1cb1ea2a1bb61a8ecf8a3070f77195c14c0539b35e4e1",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/preprocessing_comparison.csv",
+      "bytes": 2978,
+      "source_sha256": "f5b0d31421b047579a946572fcebf6f9713260de1f809e1ef512399a00806292",
+      "published_sha256": "f5b0d31421b047579a946572fcebf6f9713260de1f809e1ef512399a00806292",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 16,
+      "columns": [
+        "variable",
+        "primary_selected",
+        "secondary_selected",
+        "primary_median_imputation",
+        "secondary_median_imputation",
+        "median_imputation_difference",
+        "median_imputation_substantively_changed",
+        "primary_mean",
+        "secondary_mean",
+        "mean_difference",
+        "mean_substantively_changed",
+        "primary_scale",
+        "secondary_scale",
+        "scale_difference",
+        "scale_substantively_changed"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/primary_comparison.csv",
+      "bytes": 274,
+      "source_sha256": "1348beee80b4d1d5390398ca66169bbfe57eb30f9fdce6b2d6ed28ebc66331ba",
+      "published_sha256": "1348beee80b4d1d5390398ca66169bbfe57eb30f9fdce6b2d6ed28ebc66331ba",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 6,
+      "columns": [
+        "split",
+        "source",
+        "common_patients",
+        "ari_to_primary"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/profile_contrasts.csv",
+      "bytes": 823,
+      "source_sha256": "032bd81c326a6c36a944039e8260f448b1447fd4d1e7786e0db791b365977fb8",
+      "published_sha256": "032bd81c326a6c36a944039e8260f448b1447fd4d1e7786e0db791b365977fb8",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 12,
+      "columns": [
+        "split",
+        "cluster",
+        "reference_cluster",
+        "variable",
+        "median_difference",
+        "ci_low",
+        "ci_high"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/source_ari.csv",
+      "bytes": 113,
+      "source_sha256": "e75748a1e34b3b2d10b1e0e4b0865dbd1f2f84ddebe75366f07a17750c20e5c8",
+      "published_sha256": "e75748a1e34b3b2d10b1e0e4b0865dbd1f2f84ddebe75366f07a17750c20e5c8",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 2,
+      "columns": [
+        "split",
+        "patients",
+        "ari_cluster_vs_source"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/stability.csv",
+      "bytes": 5865,
+      "source_sha256": "ef09bf324c2e60ead275f546126ff28c8423bd00b7fbbf8a290c85fe23a6ea4b",
+      "published_sha256": "ef09bf324c2e60ead275f546126ff28c8423bd00b7fbbf8a290c85fe23a6ea4b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 150,
+      "columns": [
+        "subsample",
+        "k",
+        "patients",
+        "selected_features",
+        "n_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/summary.json",
+      "bytes": 12500,
+      "source_sha256": "fbe5ee0510434c541c4d8deba9ff4db925ec325d461ef8f49a2c558cf5ce94db",
+      "published_sha256": "fbe5ee0510434c541c4d8deba9ff4db925ec325d461ef8f49a2c558cf5ce94db",
+      "cited_by_final_slides": true,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/profiles/extended/candidate_metrics.csv",
+      "bytes": 1114,
+      "source_sha256": "453a5cb444accf48375de97ab22ce1c7c03fbeac60669e755b8cfac8a2f6bde7",
+      "published_sha256": "453a5cb444accf48375de97ab22ce1c7c03fbeac60669e755b8cfac8a2f6bde7",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 5,
+      "columns": [
+        "k",
+        "silhouette",
+        "smallest_cluster_n",
+        "smallest_cluster_fraction",
+        "inertia",
+        "converged_initializations",
+        "stability_median_ari",
+        "stability_p25",
+        "stability_p75",
+        "stability_minimum",
+        "silhouette_rank",
+        "stability_median_ari_rank",
+        "smallest_cluster_fraction_rank",
+        "mean_selection_rank"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/cluster_descriptions.csv",
+      "bytes": 3105,
+      "source_sha256": "5b9e4651685be9029ae9f340ffad5899f2a38a4d235fa37479d3d6206b76a174",
+      "published_sha256": "5b9e4651685be9029ae9f340ffad5899f2a38a4d235fa37479d3d6206b76a174",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 18,
+      "columns": [
+        "split",
+        "source",
+        "cluster",
+        "patients",
+        "known_outcome_patients",
+        "unknown_outcome_patients",
+        "positive_count",
+        "positive_fraction_among_known",
+        "positive_ci_low",
+        "positive_ci_high",
+        "source_A_fraction",
+        "missing_selected_fraction",
+        "any_standardized_value_above_abs5_fraction",
+        "age_median",
+        "gender_median",
+        "future_hours_median"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/cluster_profiles.csv",
+      "bytes": 44916,
+      "source_sha256": "60c793551b6dca061f3b7277931e416ee6b0453855390e080af2fe2b0aab83af",
+      "published_sha256": "60c793551b6dca061f3b7277931e416ee6b0453855390e080af2fe2b0aab83af",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 468,
+      "columns": [
+        "split",
+        "source",
+        "cluster",
+        "variable",
+        "patients",
+        "observed_patients",
+        "median",
+        "p25",
+        "p75",
+        "missing_fraction",
+        "mean_observed_count"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/frozen_selection.json",
+      "bytes": 405,
+      "source_sha256": "7deac27d2e73903acfdc6eb9575674dd13dfd175c25a3c6cac5ebe4932789382",
+      "published_sha256": "7deac27d2e73903acfdc6eb9575674dd13dfd175c25a3c6cac5ebe4932789382",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/profiles/extended/pca_loadings.csv",
+      "bytes": 34642,
+      "source_sha256": "0ab71264da43048d6f56064dab0ebcb4a621a25aa8946dd26de5c213acd9ecfe",
+      "published_sha256": "0ab71264da43048d6f56064dab0ebcb4a621a25aa8946dd26de5c213acd9ecfe",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 676,
+      "columns": [
+        "component",
+        "variable",
+        "weight",
+        "loading"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/pca_variance.csv",
+      "bytes": 1625,
+      "source_sha256": "d08fb97fb8c858b562c09940e73c1342ad22651564379f0da616d0ec5e6fe401",
+      "published_sha256": "d08fb97fb8c858b562c09940e73c1342ad22651564379f0da616d0ec5e6fe401",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 26,
+      "columns": [
+        "component",
+        "variance",
+        "ratio",
+        "cumulative_ratio"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/preprocessing.json",
+      "bytes": 6482,
+      "source_sha256": "cbf897868e33301e889dd4ffd1db9339d46cd2494878eaee1034a84bdf71be09",
+      "published_sha256": "cbf897868e33301e889dd4ffd1db9339d46cd2494878eaee1034a84bdf71be09",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/profiles/extended/preprocessing_comparison.csv",
+      "bytes": 3735,
+      "source_sha256": "a06274c230b7c14b30346e4284ac6254c79ebb1f1d8fed85f17588de623bfa21",
+      "published_sha256": "a06274c230b7c14b30346e4284ac6254c79ebb1f1d8fed85f17588de623bfa21",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 26,
+      "columns": [
+        "variable",
+        "primary_selected",
+        "secondary_selected",
+        "primary_median_imputation",
+        "secondary_median_imputation",
+        "median_imputation_difference",
+        "median_imputation_substantively_changed",
+        "primary_mean",
+        "secondary_mean",
+        "mean_difference",
+        "mean_substantively_changed",
+        "primary_scale",
+        "secondary_scale",
+        "scale_difference",
+        "scale_substantively_changed"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/primary_comparison.csv",
+      "bytes": 272,
+      "source_sha256": "6cd56895b03ac7acbf5c46bee2fb63ce78a5dbe4c48ce2d33d824e71b279c70b",
+      "published_sha256": "6cd56895b03ac7acbf5c46bee2fb63ce78a5dbe4c48ce2d33d824e71b279c70b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 6,
+      "columns": [
+        "split",
+        "source",
+        "common_patients",
+        "ari_to_primary"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/profile_contrasts.csv",
+      "bytes": 786,
+      "source_sha256": "5aa2aaaaec5ecb54fc6dc89eb49bdbb3ec66dca958dae5ed1cc022292ce00124",
+      "published_sha256": "5aa2aaaaec5ecb54fc6dc89eb49bdbb3ec66dca958dae5ed1cc022292ce00124",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 12,
+      "columns": [
+        "split",
+        "cluster",
+        "reference_cluster",
+        "variable",
+        "median_difference",
+        "ci_low",
+        "ci_high"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/source_ari.csv",
+      "bytes": 113,
+      "source_sha256": "0da7b0704d7dfff13a09eb961b905e865851f0a9c64fbcc3752cdff19acd164a",
+      "published_sha256": "0da7b0704d7dfff13a09eb961b905e865851f0a9c64fbcc3752cdff19acd164a",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 2,
+      "columns": [
+        "split",
+        "patients",
+        "ari_cluster_vs_source"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/stability.csv",
+      "bytes": 5854,
+      "source_sha256": "da5109be69177ef2605b5fba0243ef1c83ed1a92c3ffa067fd3d64b3d77d4b83",
+      "published_sha256": "da5109be69177ef2605b5fba0243ef1c83ed1a92c3ffa067fd3d64b3d77d4b83",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 150,
+      "columns": [
+        "subsample",
+        "k",
+        "patients",
+        "selected_features",
+        "n_components",
+        "ari",
+        "converged_initializations"
+      ]
+    },
+    {
+      "path": "reports/secondary/profiles/extended/summary.json",
+      "bytes": 13076,
+      "source_sha256": "70a8ed04afd8f88afa74d78d9650191d1850ea497193fd70c621eaf73a4bc37a",
+      "published_sha256": "70a8ed04afd8f88afa74d78d9650191d1850ea497193fd70c621eaf73a4bc37a",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/secondary/profiles/summary.json",
+      "bytes": 29387,
+      "source_sha256": "76b603de55d5a4d2f5fa8eedd25aba939606f4e1941e3cddd8f4961a284460e5",
+      "published_sha256": "76b603de55d5a4d2f5fa8eedd25aba939606f4e1941e3cddd8f4961a284460e5",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/temporal/decisions.md",
+      "bytes": 2981,
+      "source_sha256": "c82e39f1fce773a98a4d30bc2e230e40d99ed6cbb6a9d776c2e7bd40ce60c853",
+      "published_sha256": "c82e39f1fce773a98a4d30bc2e230e40d99ed6cbb6a9d776c2e7bd40ce60c853",
+      "cited_by_final_slides": false,
+      "changes": []
+    },
+    {
+      "path": "reports/temporal/matching_summary.csv",
+      "bytes": 337,
+      "source_sha256": "22a33f9a929d1af783738311e8fe6f22f383b691c34736c846490f5fd14a81ed",
+      "published_sha256": "22a33f9a929d1af783738311e8fe6f22f383b691c34736c846490f5fd14a81ed",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 6,
+      "columns": [
+        "split",
+        "source",
+        "matched_cases",
+        "matched_controls",
+        "patients_in_both_roles",
+        "unique_matched_patients",
+        "controls_with_later_positive_label"
+      ]
+    },
+    {
+      "path": "reports/temporal/measurement_coverage.csv",
+      "bytes": 54084,
+      "source_sha256": "f2b2c4085ae2be2695f4aac94e04cc4bddbddd238314f03c1fd9b4ea68156bb6",
+      "published_sha256": "f2b2c4085ae2be2695f4aac94e04cc4bddbddd238314f03c1fd9b4ea68156bb6",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 600,
+      "columns": [
+        "variant",
+        "split",
+        "role",
+        "source",
+        "variable",
+        "bin_index",
+        "relative_start_hour",
+        "relative_end_hour",
+        "patient_denominator",
+        "hour_denominator",
+        "patients_with_any_finite_value",
+        "patient_coverage_fraction",
+        "finite_values",
+        "original_observed_values",
+        "filled_values"
+      ]
+    },
+    {
+      "path": "reports/temporal/observation_patterns_12h_ffill2h.csv",
+      "bytes": 2823,
+      "source_sha256": "694446a58da8ae8cf50f30833f8f2f58d341461105d5524e0da67a2837f97fa8",
+      "published_sha256": "694446a58da8ae8cf50f30833f8f2f58d341461105d5524e0da67a2837f97fa8",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 10,
+      "columns": [
+        "variant",
+        "pattern_id",
+        "pattern",
+        "length",
+        "missingness_class",
+        "selected_primary_display",
+        "selected_observation_display",
+        "discovery_case_count",
+        "discovery_case_n",
+        "discovery_case_support",
+        "discovery_control_count",
+        "discovery_control_n",
+        "discovery_control_support",
+        "discovery_support_difference",
+        "confirmation_case_count",
+        "confirmation_case_n",
+        "confirmation_case_support",
+        "confirmation_control_count",
+        "confirmation_control_n",
+        "confirmation_control_support",
+        "confirmation_support_difference"
+      ]
+    },
+    {
+      "path": "reports/temporal/observation_patterns_12h_observed.csv",
+      "bytes": 2843,
+      "source_sha256": "d98d06da944e2ccff790caca3e7efc1d4c89faad2ee96beed1428d43604ef7af",
+      "published_sha256": "d98d06da944e2ccff790caca3e7efc1d4c89faad2ee96beed1428d43604ef7af",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 10,
+      "columns": [
+        "variant",
+        "pattern_id",
+        "pattern",
+        "length",
+        "missingness_class",
+        "selected_primary_display",
+        "selected_observation_display",
+        "discovery_case_count",
+        "discovery_case_n",
+        "discovery_case_support",
+        "discovery_control_count",
+        "discovery_control_n",
+        "discovery_control_support",
+        "discovery_support_difference",
+        "confirmation_case_count",
+        "confirmation_case_n",
+        "confirmation_case_support",
+        "confirmation_control_count",
+        "confirmation_control_n",
+        "confirmation_control_support",
+        "confirmation_support_difference"
+      ]
+    },
+    {
+      "path": "reports/temporal/observation_patterns_6h_observed.csv",
+      "bytes": 2734,
+      "source_sha256": "1e41c3fc72510002b0beb2f8c448abcb1c7642b445dc3883823c8444df12736c",
+      "published_sha256": "1e41c3fc72510002b0beb2f8c448abcb1c7642b445dc3883823c8444df12736c",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 10,
+      "columns": [
+        "variant",
+        "pattern_id",
+        "pattern",
+        "length",
+        "missingness_class",
+        "selected_primary_display",
+        "selected_observation_display",
+        "discovery_case_count",
+        "discovery_case_n",
+        "discovery_case_support",
+        "discovery_control_count",
+        "discovery_control_n",
+        "discovery_control_support",
+        "discovery_support_difference",
+        "confirmation_case_count",
+        "confirmation_case_n",
+        "confirmation_case_support",
+        "confirmation_control_count",
+        "confirmation_control_n",
+        "confirmation_control_support",
+        "confirmation_support_difference"
+      ]
+    },
+    {
+      "path": "reports/temporal/primary_pattern_sensitivity.csv",
+      "bytes": 6086,
+      "source_sha256": "e161511b86d512b739ea17f16e9082098c601fb1484cca4a204bf300d09fcac6",
+      "published_sha256": "e161511b86d512b739ea17f16e9082098c601fb1484cca4a204bf300d09fcac6",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 24,
+      "columns": [
+        "variant",
+        "pattern_id",
+        "pattern",
+        "length",
+        "missingness_class",
+        "selected_primary_display",
+        "selected_observation_display",
+        "discovery_case_count",
+        "discovery_case_n",
+        "discovery_case_support",
+        "discovery_control_count",
+        "discovery_control_n",
+        "discovery_control_support",
+        "discovery_support_difference",
+        "confirmation_case_count",
+        "confirmation_case_n",
+        "confirmation_case_support",
+        "confirmation_control_count",
+        "confirmation_control_n",
+        "confirmation_control_support",
+        "confirmation_support_difference"
+      ]
+    },
+    {
+      "path": "reports/temporal/selected_patterns_12h_ffill2h.csv",
+      "bytes": 2792,
+      "source_sha256": "ab0ecf8af72d3f9d847283a25834fb303577446e927b670c46b26b6ffbf4843d",
+      "published_sha256": "ab0ecf8af72d3f9d847283a25834fb303577446e927b670c46b26b6ffbf4843d",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 10,
+      "columns": [
+        "variant",
+        "pattern_id",
+        "pattern",
+        "length",
+        "missingness_class",
+        "selected_primary_display",
+        "selected_observation_display",
+        "discovery_case_count",
+        "discovery_case_n",
+        "discovery_case_support",
+        "discovery_control_count",
+        "discovery_control_n",
+        "discovery_control_support",
+        "discovery_support_difference",
+        "confirmation_case_count",
+        "confirmation_case_n",
+        "confirmation_case_support",
+        "confirmation_control_count",
+        "confirmation_control_n",
+        "confirmation_control_support",
+        "confirmation_support_difference"
+      ]
+    },
+    {
+      "path": "reports/temporal/selected_patterns_12h_observed.csv",
+      "bytes": 2818,
+      "source_sha256": "024d911e4663aa6943cb27df92900730c1969a6112206750f2c6b51bea7b903b",
+      "published_sha256": "024d911e4663aa6943cb27df92900730c1969a6112206750f2c6b51bea7b903b",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 10,
+      "columns": [
+        "variant",
+        "pattern_id",
+        "pattern",
+        "length",
+        "missingness_class",
+        "selected_primary_display",
+        "selected_observation_display",
+        "discovery_case_count",
+        "discovery_case_n",
+        "discovery_case_support",
+        "discovery_control_count",
+        "discovery_control_n",
+        "discovery_control_support",
+        "discovery_support_difference",
+        "confirmation_case_count",
+        "confirmation_case_n",
+        "confirmation_case_support",
+        "confirmation_control_count",
+        "confirmation_control_n",
+        "confirmation_control_support",
+        "confirmation_support_difference"
+      ]
+    },
+    {
+      "path": "reports/temporal/selected_patterns_6h_observed.csv",
+      "bytes": 2708,
+      "source_sha256": "efe9618e58223babdcce94c628cea442bc5a1801e409e0c4bde7ce99fe528330",
+      "published_sha256": "efe9618e58223babdcce94c628cea442bc5a1801e409e0c4bde7ce99fe528330",
+      "cited_by_final_slides": false,
+      "changes": [],
+      "rows": 10,
+      "columns": [
+        "variant",
+        "pattern_id",
+        "pattern",
+        "length",
+        "missingness_class",
+        "selected_primary_display",
+        "selected_observation_display",
+        "discovery_case_count",
+        "discovery_case_n",
+        "discovery_case_support",
+        "discovery_control_count",
+        "discovery_control_n",
+        "discovery_control_support",
+        "discovery_support_difference",
+        "confirmation_case_count",
+        "confirmation_case_n",
+        "confirmation_case_support",
+        "confirmation_control_count",
+        "confirmation_control_n",
+        "confirmation_control_support",
+        "confirmation_support_difference"
+      ]
+    },
+    {
+      "path": "reports/temporal/summary.json",
+      "bytes": 7353,
+      "source_sha256": "747eab859e9731feae041336ab5165a244c44005a7c689945d162c39e3bd0078",
+      "published_sha256": "747eab859e9731feae041336ab5165a244c44005a7c689945d162c39e3bd0078",
+      "cited_by_final_slides": false,
+      "changes": []
+    }
+  ],
+  "file_count": 221,
+  "bytes": 4400824,
+  "cited_files_included": 22,
+  "published_copy_changes": [
+    {
+      "path": "reports/extensions/matching/report.md",
+      "changes": [
+        "Replaced link to omitted record-level artifact extensions/matching/original_pairs.csv with an explicit omission notice."
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/report.md",
+      "changes": [
+        "Replaced link to omitted record-level artifact extensions/profiles/cohort_membership.csv with an explicit omission notice."
+      ]
+    },
+    {
+      "path": "reports/extensions/profiles/verification.json",
+      "changes": [
+        "Removed 12 per-record raw-window audit examples; retained count and aggregate check outcome.",
+        "Removed machine-specific dynamic-library filesystem paths; retained library versions and numerical runtime metadata."
+      ]
+    },
+    {
+      "path": "reports/secondary/horizon48/rules/fresh/summary.json",
+      "changes": [
+        "Replaced two absolute workstation input paths with project-relative provenance paths."
+      ]
+    }
+  ],
+  "excluded_trees": [
+    "reports/validation",
+    "reports/reproduction"
+  ],
+  "excluded_files": [
+    {
+      "path": "reports/audit/patient_summary.csv",
+      "reason": "Per-record audit summary omitted."
+    },
+    {
+      "path": "reports/classification/data_independent_checks.json",
+      "reason": "Individual patient memberships/raw-record verification examples omitted."
+    },
+    {
+      "path": "reports/classification/data_patients.csv",
+      "reason": "Individual patient memberships/raw-record verification examples omitted."
+    },
+    {
+      "path": "reports/classification/model_patient_split.csv",
+      "reason": "Individual patient memberships/raw-record verification examples omitted."
+    },
+    {
+      "path": "reports/cohorts/patient_splits.csv",
+      "reason": "Per-record split membership omitted."
+    },
+    {
+      "path": "reports/extensions/clock/fixed_clock_fit.json",
+      "reason": "Repeated per-fit checkpoints omitted; protocol/fixed/OOF aggregate results retained."
+    },
+    {
+      "path": "reports/extensions/clock/fold0_clock_fit.json",
+      "reason": "Repeated per-fit checkpoints omitted; protocol/fixed/OOF aggregate results retained."
+    },
+    {
+      "path": "reports/extensions/clock/fold0_simple_table.json",
+      "reason": "Repeated per-fit checkpoints omitted; protocol/fixed/OOF aggregate results retained."
+    },
+    {
+      "path": "reports/extensions/clock/fold1_clock_fit.json",
+      "reason": "Repeated per-fit checkpoints omitted; protocol/fixed/OOF aggregate results retained."
+    },
+    {
+      "path": "reports/extensions/clock/fold1_simple_table.json",
+      "reason": "Repeated per-fit checkpoints omitted; protocol/fixed/OOF aggregate results retained."
+    },
+    {
+      "path": "reports/extensions/clock/fold2_clock_fit.json",
+      "reason": "Repeated per-fit checkpoints omitted; protocol/fixed/OOF aggregate results retained."
+    },
+    {
+      "path": "reports/extensions/clock/fold2_simple_table.json",
+      "reason": "Repeated per-fit checkpoints omitted; protocol/fixed/OOF aggregate results retained."
+    },
+    {
+      "path": "reports/extensions/matching/original_pairs.csv",
+      "reason": "Individual original matched-pair records omitted."
+    },
+    {
+      "path": "reports/extensions/profiles/cohort_membership.csv",
+      "reason": "Individual assignments/cohort memberships omitted."
+    },
+    {
+      "path": "reports/extensions/profiles/coverage50/assignments.csv",
+      "reason": "Individual assignments/cohort memberships omitted."
+    },
+    {
+      "path": "reports/extensions/profiles/coverage80/assignments.csv",
+      "reason": "Individual assignments/cohort memberships omitted."
+    },
+    {
+      "path": "reports/extensions/profiles/primary_behavior/assignments.csv",
+      "reason": "Individual assignments/cohort memberships omitted."
+    },
+    {
+      "path": "reports/extensions/profiles/primary_combined/assignments.csv",
+      "reason": "Individual assignments/cohort memberships omitted."
+    },
+    {
+      "path": "reports/extensions/profiles/primary_values/assignments.csv",
+      "reason": "Individual assignments/cohort memberships omitted."
+    },
+    {
+      "path": "reports/extensions/profiles/recorded_values/assignments.csv",
+      "reason": "Individual assignments/cohort memberships omitted."
+    },
+    {
+      "path": "reports/extensions/temporal/cache_guard_before.json",
+      "reason": "Operational cache guard and raw-record feature verification examples omitted."
+    },
+    {
+      "path": "reports/extensions/temporal/feature_validation.json",
+      "reason": "Operational cache guard and raw-record feature verification examples omitted."
+    },
+    {
+      "path": "reports/extensions/temporal/verification.json",
+      "reason": "Operational cache guard and raw-record feature verification examples omitted."
+    },
+    {
+      "path": "reports/features/checks.json",
+      "reason": "Redundant operational checks omitted."
+    },
+    {
+      "path": "reports/models/assignments.csv",
+      "reason": "Individual assignments or operational checkpoint/check files omitted."
+    },
+    {
+      "path": "reports/models/checkpoint_reporting_migration.json",
+      "reason": "Individual assignments or operational checkpoint/check files omitted."
+    },
+    {
+      "path": "reports/models/checks.json",
+      "reason": "Individual assignments or operational checkpoint/check files omitted."
+    },
+    {
+      "path": "reports/secondary/horizon48/checks.json",
+      "reason": "Individual cohort classification or operational protected-input/check files omitted."
+    },
+    {
+      "path": "reports/secondary/horizon48/cohort_classification.csv",
+      "reason": "Individual cohort classification or operational protected-input/check files omitted."
+    },
+    {
+      "path": "reports/secondary/horizon48/models/assignments.csv",
+      "reason": "Individual assignments or redundant operational checks omitted."
+    },
+    {
+      "path": "reports/secondary/horizon48/models/checks.json",
+      "reason": "Individual assignments or redundant operational checks omitted."
+    },
+    {
+      "path": "reports/secondary/horizon48/protected_inputs.json",
+      "reason": "Individual cohort classification or operational protected-input/check files omitted."
+    },
+    {
+      "path": "reports/secondary/profiles/added_patients.csv",
+      "reason": "Individual added-patient/example records and operational extraction artifacts omitted."
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/assignments.csv",
+      "reason": "Individual assignments or redundant operational checks omitted."
+    },
+    {
+      "path": "reports/secondary/profiles/expanded/checks.json",
+      "reason": "Individual assignments or redundant operational checks omitted."
+    },
+    {
+      "path": "reports/secondary/profiles/explanation_example.json",
+      "reason": "Individual added-patient/example records and operational extraction artifacts omitted."
+    },
+    {
+      "path": "reports/secondary/profiles/extended/assignments.csv",
+      "reason": "Individual assignments or redundant operational checks omitted."
+    },
+    {
+      "path": "reports/secondary/profiles/extended/checks.json",
+      "reason": "Individual assignments or redundant operational checks omitted."
+    },
+    {
+      "path": "reports/secondary/profiles/extraction_checks.json",
+      "reason": "Individual added-patient/example records and operational extraction artifacts omitted."
+    },
+    {
+      "path": "reports/secondary/profiles/extraction_provenance.json",
+      "reason": "Individual added-patient/example records and operational extraction artifacts omitted."
+    },
+    {
+      "path": "reports/temporal/case_matching.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/matched_pairs.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/pattern_counts_by_source_12h_ffill2h.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/pattern_counts_by_source_12h_observed.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/pattern_counts_by_source_6h_observed.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/patterns_12h_ffill2h.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/patterns_12h_observed.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/patterns_6h_observed.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/role_overlap.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    },
+    {
+      "path": "reports/temporal/window_metadata.csv",
+      "reason": "Individual matching/window/overlap records or exhaustive temporal candidate grids omitted; selected-pattern aggregates retained."
+    }
+  ],
+  "checks": {
+    "all_22_cited_sources_present": true,
+    "no_patient_identifiers_or_record_id_columns": true,
+    "no_absolute_workstation_paths": true,
+    "no_detected_credentials": true,
+    "markdown_relative_links_resolve": true,
+    "source_files_unchanged": true
+  },
+  "provenance_note": "Hashes refer to original inputs, scripts and derived artifacts. Project-relative paths in provenance are references, not a promise that raw data, per-record arrays, saved predictions or fitted models are distributed."
+}

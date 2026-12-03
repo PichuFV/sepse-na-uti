@@ -1,0 +1,3462 @@
+{
+  "protocol": {
+    "seed": 42,
+    "target": "First observed 0-to-1 challenge-label transition in the next 1–6 hours",
+    "unit": "Eligible patient-hour; all splits group entire patient records",
+    "internal_validation_fraction_of_discovery_patients": 0.2,
+    "stratification": "Source A/B and whether the eligible patient has any positive target hour",
+    "fit_row_cap": 250000,
+    "fit_sampling": "Uniform without replacement among internal-training hours, seed 43; identical sample for all models; no outcome oversampling",
+    "evaluation_rows": "All eligible internal-validation and confirmation hours; no row cap",
+    "preprocessing": "Fit on sampled internal-training hours only: median imputation (all-missing feature=0), fixed binary missingness indicator for every raw feature, then mean/standard-deviation scaling. No post-selection refit.",
+    "threshold_rule": "Maximize hourly validation F1 over unique predicted probabilities; exact ties choose the highest threshold. Predict positive when probability >= threshold.",
+    "model_selection": "No hyperparameter search. Comparison uses prespecified configurations; all three confirmation results are reported.",
+    "class_imbalance": "Balanced class weights for tree/forest; XGBoost scale_pos_weight=negative/positive fitting rows. Validation and confirmation preserve natural prevalence. Scores are not calibrated risk estimates.",
+    "parameters": {
+      "decision_tree": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 100,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "random_forest": {
+        "n_estimators": 160,
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 30,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "bootstrap": true,
+        "max_samples": 0.8,
+        "n_jobs": 4,
+        "random_state": 42
+      },
+      "xgboost": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.0,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "importance_type": "total_gain",
+        "n_jobs": 4,
+        "random_state": 42
+      }
+    },
+    "threads": 4,
+    "importance": "Grouped normalized model-specific training split importance; no confirmation-based selection",
+    "uncertainty": "This module reports point estimates; patient-bootstrap uncertainty is evaluated independently from saved scores.",
+    "limitations": [
+      "The target is an observed label transition, not a validated clinical-onset endpoint.",
+      "Hourly observations within one patient are correlated; long stays contribute more training/evaluation hours.",
+      "Positive targets can be established with incomplete six-hour follow-up; negatives require all six hours, so retained outcomes are selected by observation availability.",
+      "The sample cap reduces fitting cost and excludes some training hours; all evaluation hours remain included.",
+      "Public A/B patient-held confirmation is not validation at an unseen hospital."
+    ],
+    "versions": {
+      "python": "3.13.7",
+      "numpy": "2.2.6",
+      "scipy": "1.16.3",
+      "scikit_learn": "1.7.2",
+      "xgboost": "3.1.2",
+      "joblib": "1.5.2"
+    },
+    "script_sha256": "0a76c3b669e2d47e6cf83ace636cc265afe2aace012506023aae18b3948dcd1f",
+    "dataset_metadata_sha256": "52c5cb5c04babdec49d07673758e8ceab64d0f153ed1681e7187839f4c578fd5",
+    "patient_split_sha256": "4b6779e4a22d3b2c5d0f35204b44789246083aa5bf90dea625ace3e99409258b",
+    "fitting_rows": 250000,
+    "fitting_patients": 22137,
+    "internal_training_rows_available": 729495,
+    "internal_training_patients": 22323,
+    "validation_patients": 5579,
+    "confirmation_patients": 12008,
+    "fit_positive_rows": 2706,
+    "fit_negative_rows": 247294,
+    "validation_rows": 181731,
+    "confirmation_rows": 388644
+  },
+  "models": [
+    {
+      "key": "decision_tree",
+      "name": "Decision tree",
+      "threshold": 0.8206986243283977,
+      "n": 388644,
+      "positive": 4420,
+      "negative": 384224,
+      "confusion": {
+        "tn": 374997,
+        "fp": 9227,
+        "fn": 3920,
+        "tp": 500
+      },
+      "metrics": {
+        "prevalence": 0.011372875948168503,
+        "precision": 0.05140331037318804,
+        "recall": 0.11312217194570136,
+        "specificity": 0.9759853627050887,
+        "f1": 0.07068636460026861,
+        "accuracy": 0.9661721266763413,
+        "roc_auc": 0.6753427122734211,
+        "average_precision": 0.02677216832766615,
+        "pr_auc_trapezoid": 0.05946523234382763,
+        "predicted_positive_fraction": 0.025028046232541862,
+        "false_positive_per_1000_negative_hours": 24.014637294911303
+      },
+      "validation": {
+        "n": 181731,
+        "positive": 1924,
+        "negative": 179807,
+        "confusion": {
+          "tn": 174013,
+          "fp": 5794,
+          "fn": 1651,
+          "tp": 273
+        },
+        "metrics": {
+          "prevalence": 0.010587076503183277,
+          "precision": 0.04499752760837317,
+          "recall": 0.14189189189189189,
+          "specificity": 0.9677765604231203,
+          "f1": 0.06832686772619197,
+          "accuracy": 0.959032856254574,
+          "roc_auc": 0.6662935308656832,
+          "average_precision": 0.024947467549508492,
+          "pr_auc_trapezoid": 0.0699479120188509,
+          "predicted_positive_fraction": 0.033384507871524395,
+          "false_positive_per_1000_negative_hours": 32.223439576879656
+        },
+        "threshold": 0.8206986243283977
+      },
+      "parameters": {
+        "criterion": "gini",
+        "max_depth": 5,
+        "min_samples_leaf": 100,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "fit_seconds": 7.453672885894775,
+      "confirmation_predict_seconds": 1.1243207454681396,
+      "by_source": {
+        "A": {
+          "n": 199486,
+          "positive": 2723,
+          "negative": 196763,
+          "confusion": {
+            "tn": 191395,
+            "fp": 5368,
+            "fn": 2419,
+            "tp": 304
+          },
+          "metrics": {
+            "prevalence": 0.013650080707418064,
+            "precision": 0.0535966149506347,
+            "recall": 0.11164157179581344,
+            "specificity": 0.9727184480822105,
+            "f1": 0.07242406194163192,
+            "accuracy": 0.9609646792256098,
+            "roc_auc": 0.6784503544998831,
+            "average_precision": 0.030502069226261974,
+            "pr_auc_trapezoid": 0.06242431808427713,
+            "predicted_positive_fraction": 0.028433072997603843,
+            "false_positive_per_1000_negative_hours": 27.28155191778942
+          }
+        },
+        "B": {
+          "n": 189158,
+          "positive": 1697,
+          "negative": 187461,
+          "confusion": {
+            "tn": 183602,
+            "fp": 3859,
+            "fn": 1501,
+            "tp": 196
+          },
+          "metrics": {
+            "prevalence": 0.008971336131699426,
+            "precision": 0.04833538840937115,
+            "recall": 0.1154979375368297,
+            "specificity": 0.9794143848587172,
+            "f1": 0.06815020862308763,
+            "accuracy": 0.9716639000200891,
+            "roc_auc": 0.6550562627024458,
+            "average_precision": 0.02170383261244999,
+            "pr_auc_trapezoid": 0.05574127956567895,
+            "predicted_positive_fraction": 0.021437105488533396,
+            "false_positive_per_1000_negative_hours": 20.58561514128272
+          }
+        }
+      },
+      "importance": {
+        "key": "decision_tree",
+        "name": "Decision tree",
+        "method": "normalized mean decrease in Gini impurity",
+        "grouping": "Sum current, last-observed, recency and missing-indicator contributions by variable",
+        "limitation": "Model-specific training importance; affected by correlated features and splitting opportunities, not a causal effect or directly comparable effect size across algorithms.",
+        "grouped": [
+          {
+            "variable": "Lactate",
+            "importance": 0.40370320479632854
+          },
+          {
+            "variable": "Phosphate",
+            "importance": 0.10682571443858278
+          },
+          {
+            "variable": "PaCO2",
+            "importance": 0.09399035643473215
+          },
+          {
+            "variable": "WBC",
+            "importance": 0.08303591110134978
+          },
+          {
+            "variable": "Alkalinephos",
+            "importance": 0.06370949041686207
+          },
+          {
+            "variable": "HR",
+            "importance": 0.04272526149753709
+          },
+          {
+            "variable": "AST",
+            "importance": 0.03829150370678229
+          },
+          {
+            "variable": "Hct",
+            "importance": 0.03564338469176105
+          },
+          {
+            "variable": "Bilirubin_total",
+            "importance": 0.0228520063185544
+          },
+          {
+            "variable": "SaO2",
+            "importance": 0.02135886811392497
+          },
+          {
+            "variable": "BUN",
+            "importance": 0.020165716757632193
+          },
+          {
+            "variable": "Calcium",
+            "importance": 0.01914945497899605
+          },
+          {
+            "variable": "FiO2",
+            "importance": 0.0094997699627881
+          },
+          {
+            "variable": "Resp",
+            "importance": 0.009159243754985311
+          },
+          {
+            "variable": "BaseExcess",
+            "importance": 0.006532190651740903
+          },
+          {
+            "variable": "TroponinI",
+            "importance": 0.006509699353085918
+          },
+          {
+            "variable": "DBP",
+            "importance": 0.005970328730993155
+          },
+          {
+            "variable": "HCO3",
+            "importance": 0.005938095919306934
+          },
+          {
+            "variable": "Potassium",
+            "importance": 0.004939798374056283
+          },
+          {
+            "variable": "Age",
+            "importance": 0.0
+          },
+          {
+            "variable": "Bilirubin_direct",
+            "importance": 0.0
+          },
+          {
+            "variable": "Chloride",
+            "importance": 0.0
+          },
+          {
+            "variable": "Creatinine",
+            "importance": 0.0
+          },
+          {
+            "variable": "EtCO2",
+            "importance": 0.0
+          },
+          {
+            "variable": "Fibrinogen",
+            "importance": 0.0
+          },
+          {
+            "variable": "Gender",
+            "importance": 0.0
+          },
+          {
+            "variable": "Glucose",
+            "importance": 0.0
+          },
+          {
+            "variable": "Hgb",
+            "importance": 0.0
+          },
+          {
+            "variable": "MAP",
+            "importance": 0.0
+          },
+          {
+            "variable": "Magnesium",
+            "importance": 0.0
+          },
+          {
+            "variable": "O2Sat",
+            "importance": 0.0
+          },
+          {
+            "variable": "PTT",
+            "importance": 0.0
+          },
+          {
+            "variable": "Platelets",
+            "importance": 0.0
+          },
+          {
+            "variable": "SBP",
+            "importance": 0.0
+          },
+          {
+            "variable": "Temp",
+            "importance": 0.0
+          },
+          {
+            "variable": "pH",
+            "importance": 0.0
+          }
+        ],
+        "features": [
+          {
+            "feature": "HR__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "O2Sat__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Temp__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "SBP__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "MAP__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "DBP__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Resp__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "EtCO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "BaseExcess__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "HCO3__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "FiO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "pH__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "PaCO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "SaO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "AST__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "BUN__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Alkalinephos__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Calcium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Chloride__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Creatinine__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Bilirubin_direct__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Glucose__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Lactate__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Magnesium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Phosphate__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Potassium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Bilirubin_total__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "TroponinI__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Hct__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Hgb__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "PTT__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "WBC__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Fibrinogen__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Platelets__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "HR__locf24h",
+            "importance": 0.04272526149753709
+          },
+          {
+            "feature": "O2Sat__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Temp__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "SBP__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "MAP__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "DBP__locf24h",
+            "importance": 0.005970328730993155
+          },
+          {
+            "feature": "Resp__locf24h",
+            "importance": 0.009159243754985311
+          },
+          {
+            "feature": "EtCO2__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "BaseExcess__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "HCO3__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "FiO2__locf24h",
+            "importance": 0.0094997699627881
+          },
+          {
+            "feature": "pH__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "PaCO2__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "SaO2__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "AST__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "BUN__locf24h",
+            "importance": 0.020165716757632193
+          },
+          {
+            "feature": "Alkalinephos__locf24h",
+            "importance": 0.006953931557851162
+          },
+          {
+            "feature": "Calcium__locf24h",
+            "importance": 0.01914945497899605
+          },
+          {
+            "feature": "Chloride__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Creatinine__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Bilirubin_direct__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Glucose__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Lactate__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Magnesium__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Phosphate__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Potassium__locf24h",
+            "importance": 0.004939798374056283
+          },
+          {
+            "feature": "Bilirubin_total__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "TroponinI__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Hct__locf24h",
+            "importance": 0.03564338469176105
+          },
+          {
+            "feature": "Hgb__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "PTT__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "WBC__locf24h",
+            "importance": 0.08303591110134978
+          },
+          {
+            "feature": "Fibrinogen__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Platelets__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "HR__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "O2Sat__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Temp__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "SBP__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "MAP__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "DBP__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Resp__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "EtCO2__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "BaseExcess__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "HCO3__recency24h",
+            "importance": 0.005938095919306934
+          },
+          {
+            "feature": "FiO2__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "pH__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "PaCO2__recency24h",
+            "importance": 0.09399035643473215
+          },
+          {
+            "feature": "SaO2__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "AST__recency24h",
+            "importance": 0.03829150370678229
+          },
+          {
+            "feature": "BUN__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Alkalinephos__recency24h",
+            "importance": 0.05675555885901091
+          },
+          {
+            "feature": "Calcium__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Chloride__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Creatinine__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Bilirubin_direct__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Glucose__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Lactate__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Magnesium__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Phosphate__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Potassium__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Bilirubin_total__recency24h",
+            "importance": 0.0228520063185544
+          },
+          {
+            "feature": "TroponinI__recency24h",
+            "importance": 0.006509699353085918
+          },
+          {
+            "feature": "Hct__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Hgb__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "PTT__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "WBC__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Fibrinogen__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Platelets__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "Age",
+            "importance": 0.0
+          },
+          {
+            "feature": "Gender",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__HR__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__O2Sat__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Temp__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SBP__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__MAP__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__DBP__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Resp__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__EtCO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__BaseExcess__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__HCO3__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__FiO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__pH__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__PaCO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SaO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__AST__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__BUN__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Alkalinephos__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Calcium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Chloride__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Creatinine__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_direct__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Glucose__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Lactate__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Magnesium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Phosphate__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Potassium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_total__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__TroponinI__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Hct__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Hgb__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__PTT__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__WBC__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Fibrinogen__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Platelets__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__HR__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__O2Sat__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Temp__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SBP__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__MAP__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__DBP__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Resp__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__EtCO2__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__BaseExcess__locf24h",
+            "importance": 0.006532190651740903
+          },
+          {
+            "feature": "missing__HCO3__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__FiO2__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__pH__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__PaCO2__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SaO2__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__AST__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__BUN__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Alkalinephos__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Calcium__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Chloride__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Creatinine__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_direct__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Glucose__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Lactate__locf24h",
+            "importance": 0.04758060751417018
+          },
+          {
+            "feature": "missing__Magnesium__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Phosphate__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Potassium__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_total__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__TroponinI__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Hct__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Hgb__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__PTT__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__WBC__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Fibrinogen__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Platelets__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__HR__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__O2Sat__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Temp__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SBP__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__MAP__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__DBP__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Resp__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__EtCO2__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__BaseExcess__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__HCO3__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__FiO2__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__pH__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__PaCO2__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SaO2__recency24h",
+            "importance": 0.02135886811392497
+          },
+          {
+            "feature": "missing__AST__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__BUN__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Alkalinephos__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Calcium__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Chloride__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Creatinine__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_direct__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Glucose__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Lactate__recency24h",
+            "importance": 0.35612259728215834
+          },
+          {
+            "feature": "missing__Magnesium__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Phosphate__recency24h",
+            "importance": 0.10682571443858278
+          },
+          {
+            "feature": "missing__Potassium__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_total__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__TroponinI__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Hct__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Hgb__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__PTT__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__WBC__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Fibrinogen__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Platelets__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Age",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Gender",
+            "importance": 0.0
+          }
+        ],
+        "parameters": {
+          "criterion": "gini",
+          "max_depth": 5,
+          "min_samples_leaf": 100,
+          "class_weight": "balanced",
+          "random_state": 42
+        },
+        "first_split": {
+          "leaf_only": false,
+          "feature": "missing__Lactate__recency24h",
+          "feature_index": 194,
+          "standardized_threshold": -0.44421061873435974,
+          "original_threshold": 0.499999990921257,
+          "comparison": "left: feature <= threshold; right: feature > threshold",
+          "unit": "binary missingness indicator",
+          "imputation_note": "When the source feature was absent, the training median was used; a separate missingness indicator was also available.",
+          "root_training_rows": 250000,
+          "left_training_rows": 74255,
+          "right_training_rows": 175745
+        }
+      }
+    },
+    {
+      "key": "random_forest",
+      "name": "Random forest",
+      "threshold": 0.5779545191836333,
+      "n": 388644,
+      "positive": 4420,
+      "negative": 384224,
+      "confusion": {
+        "tn": 377788,
+        "fp": 6436,
+        "fn": 3962,
+        "tp": 458
+      },
+      "metrics": {
+        "prevalence": 0.011372875948168503,
+        "precision": 0.06643458079489412,
+        "recall": 0.10361990950226245,
+        "specificity": 0.9832493545431832,
+        "f1": 0.08096164044546579,
+        "accuracy": 0.9732454379843765,
+        "roc_auc": 0.7412793867863466,
+        "average_precision": 0.037473435558214495,
+        "pr_auc_trapezoid": 0.03732409373024063,
+        "predicted_positive_fraction": 0.017738598820514404,
+        "false_positive_per_1000_negative_hours": 16.75064545681686
+      },
+      "validation": {
+        "n": 181731,
+        "positive": 1924,
+        "negative": 179807,
+        "confusion": {
+          "tn": 176349,
+          "fp": 3458,
+          "fn": 1665,
+          "tp": 259
+        },
+        "metrics": {
+          "prevalence": 0.010587076503183277,
+          "precision": 0.0696798493408663,
+          "recall": 0.1346153846153846,
+          "specificity": 0.9807682681986797,
+          "f1": 0.09182769012586421,
+          "accuracy": 0.9718099828867942,
+          "roc_auc": 0.7488398611206677,
+          "average_precision": 0.0357940835609183,
+          "pr_auc_trapezoid": 0.035635783503051924,
+          "predicted_positive_fraction": 0.020453307360879542,
+          "false_positive_per_1000_negative_hours": 19.231731801320304
+        },
+        "threshold": 0.5779545191836333
+      },
+      "parameters": {
+        "n_estimators": 160,
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 30,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "bootstrap": true,
+        "max_samples": 0.8,
+        "n_jobs": 4,
+        "random_state": 42
+      },
+      "fit_seconds": 40.32183766365051,
+      "confirmation_predict_seconds": 3.8870291709899902,
+      "by_source": {
+        "A": {
+          "n": 199486,
+          "positive": 2723,
+          "negative": 196763,
+          "confusion": {
+            "tn": 191779,
+            "fp": 4984,
+            "fn": 2337,
+            "tp": 386
+          },
+          "metrics": {
+            "prevalence": 0.013650080707418064,
+            "precision": 0.07188081936685288,
+            "recall": 0.14175541681968418,
+            "specificity": 0.9746700345085204,
+            "f1": 0.09539107870999629,
+            "accuracy": 0.9633006827546795,
+            "roc_auc": 0.7381201759287883,
+            "average_precision": 0.04385733400829571,
+            "pr_auc_trapezoid": 0.043602126631362544,
+            "predicted_positive_fraction": 0.026919182298507163,
+            "false_positive_per_1000_negative_hours": 25.329965491479598
+          }
+        },
+        "B": {
+          "n": 189158,
+          "positive": 1697,
+          "negative": 187461,
+          "confusion": {
+            "tn": 186009,
+            "fp": 1452,
+            "fn": 1625,
+            "tp": 72
+          },
+          "metrics": {
+            "prevalence": 0.008971336131699426,
+            "precision": 0.047244094488188976,
+            "recall": 0.04242781378903948,
+            "specificity": 0.9922543889128939,
+            "f1": 0.044706612853151195,
+            "accuracy": 0.9837331754406369,
+            "roc_auc": 0.7309634236174121,
+            "average_precision": 0.027915448087153946,
+            "pr_auc_trapezoid": 0.027820083081476377,
+            "predicted_positive_fraction": 0.008056756785332896,
+            "false_positive_per_1000_negative_hours": 7.745611087106118
+          }
+        }
+      },
+      "importance": {
+        "key": "random_forest",
+        "name": "Random forest",
+        "method": "normalized mean decrease in Gini impurity",
+        "grouping": "Sum current, last-observed, recency and missing-indicator contributions by variable",
+        "limitation": "Model-specific training importance; affected by correlated features and splitting opportunities, not a causal effect or directly comparable effect size across algorithms.",
+        "grouped": [
+          {
+            "variable": "FiO2",
+            "importance": 0.05639436304029649
+          },
+          {
+            "variable": "Phosphate",
+            "importance": 0.05262007399961599
+          },
+          {
+            "variable": "Lactate",
+            "importance": 0.04595444487573036
+          },
+          {
+            "variable": "HR",
+            "importance": 0.04575254741336534
+          },
+          {
+            "variable": "PaCO2",
+            "importance": 0.04082781634505174
+          },
+          {
+            "variable": "Resp",
+            "importance": 0.037263224405459094
+          },
+          {
+            "variable": "Alkalinephos",
+            "importance": 0.03619642816002578
+          },
+          {
+            "variable": "pH",
+            "importance": 0.03524367358065428
+          },
+          {
+            "variable": "WBC",
+            "importance": 0.035235537693434196
+          },
+          {
+            "variable": "SBP",
+            "importance": 0.035028509602952645
+          },
+          {
+            "variable": "Calcium",
+            "importance": 0.033613207867397854
+          },
+          {
+            "variable": "AST",
+            "importance": 0.03276693183631572
+          },
+          {
+            "variable": "Temp",
+            "importance": 0.0326695081531153
+          },
+          {
+            "variable": "PTT",
+            "importance": 0.03120359727155066
+          },
+          {
+            "variable": "Hct",
+            "importance": 0.02949021485033688
+          },
+          {
+            "variable": "DBP",
+            "importance": 0.027585284991742866
+          },
+          {
+            "variable": "Bilirubin_total",
+            "importance": 0.027574375805060967
+          },
+          {
+            "variable": "Hgb",
+            "importance": 0.02726695894733035
+          },
+          {
+            "variable": "Glucose",
+            "importance": 0.027033806390813795
+          },
+          {
+            "variable": "Magnesium",
+            "importance": 0.0260843502633858
+          },
+          {
+            "variable": "BUN",
+            "importance": 0.02590215323279172
+          },
+          {
+            "variable": "Platelets",
+            "importance": 0.025622097901690045
+          },
+          {
+            "variable": "Potassium",
+            "importance": 0.025338767350074773
+          },
+          {
+            "variable": "MAP",
+            "importance": 0.024958328804191725
+          },
+          {
+            "variable": "SaO2",
+            "importance": 0.02431670790614927
+          },
+          {
+            "variable": "BaseExcess",
+            "importance": 0.022880482102265613
+          },
+          {
+            "variable": "Chloride",
+            "importance": 0.022300036141557456
+          },
+          {
+            "variable": "Creatinine",
+            "importance": 0.02034492953426073
+          },
+          {
+            "variable": "O2Sat",
+            "importance": 0.01878094816533561
+          },
+          {
+            "variable": "Age",
+            "importance": 0.018408022895674593
+          },
+          {
+            "variable": "HCO3",
+            "importance": 0.01731016389041944
+          },
+          {
+            "variable": "EtCO2",
+            "importance": 0.012534545037673076
+          },
+          {
+            "variable": "Fibrinogen",
+            "importance": 0.011180582604117749
+          },
+          {
+            "variable": "TroponinI",
+            "importance": 0.008611271298734279
+          },
+          {
+            "variable": "Bilirubin_direct",
+            "importance": 0.003503696779648532
+          },
+          {
+            "variable": "Gender",
+            "importance": 0.0022024108617792392
+          }
+        ],
+        "features": [
+          {
+            "feature": "HR__current",
+            "importance": 0.019880841503031658
+          },
+          {
+            "feature": "O2Sat__current",
+            "importance": 0.00779825082570697
+          },
+          {
+            "feature": "Temp__current",
+            "importance": 0.00618268936490369
+          },
+          {
+            "feature": "SBP__current",
+            "importance": 0.011621315772227978
+          },
+          {
+            "feature": "MAP__current",
+            "importance": 0.01115312454195191
+          },
+          {
+            "feature": "DBP__current",
+            "importance": 0.008907039191866578
+          },
+          {
+            "feature": "Resp__current",
+            "importance": 0.01593249950343254
+          },
+          {
+            "feature": "EtCO2__current",
+            "importance": 0.001101053771865303
+          },
+          {
+            "feature": "BaseExcess__current",
+            "importance": 0.0009842155247655115
+          },
+          {
+            "feature": "HCO3__current",
+            "importance": 0.0003996627743570537
+          },
+          {
+            "feature": "FiO2__current",
+            "importance": 0.0006293108775562772
+          },
+          {
+            "feature": "pH__current",
+            "importance": 0.0012580724514149604
+          },
+          {
+            "feature": "PaCO2__current",
+            "importance": 0.0010074240127155383
+          },
+          {
+            "feature": "SaO2__current",
+            "importance": 0.0007683810867191691
+          },
+          {
+            "feature": "AST__current",
+            "importance": 0.00011842083901679351
+          },
+          {
+            "feature": "BUN__current",
+            "importance": 0.000575807978386339
+          },
+          {
+            "feature": "Alkalinephos__current",
+            "importance": 0.000191480488118883
+          },
+          {
+            "feature": "Calcium__current",
+            "importance": 0.0006962950336272635
+          },
+          {
+            "feature": "Chloride__current",
+            "importance": 0.0005497319536691778
+          },
+          {
+            "feature": "Creatinine__current",
+            "importance": 0.0005223211549741176
+          },
+          {
+            "feature": "Bilirubin_direct__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Glucose__current",
+            "importance": 0.0023994533264768956
+          },
+          {
+            "feature": "Lactate__current",
+            "importance": 0.0005289537295173063
+          },
+          {
+            "feature": "Magnesium__current",
+            "importance": 0.0004547774199951519
+          },
+          {
+            "feature": "Phosphate__current",
+            "importance": 0.0003633349659865479
+          },
+          {
+            "feature": "Potassium__current",
+            "importance": 0.0010840298927508479
+          },
+          {
+            "feature": "Bilirubin_total__current",
+            "importance": 7.330268412904035e-05
+          },
+          {
+            "feature": "TroponinI__current",
+            "importance": 0.00024602582365835065
+          },
+          {
+            "feature": "Hct__current",
+            "importance": 0.0011753800388134472
+          },
+          {
+            "feature": "Hgb__current",
+            "importance": 0.0008189792395352792
+          },
+          {
+            "feature": "PTT__current",
+            "importance": 0.00035233915883336255
+          },
+          {
+            "feature": "WBC__current",
+            "importance": 0.001103257831743118
+          },
+          {
+            "feature": "Fibrinogen__current",
+            "importance": 4.6288576983325844e-05
+          },
+          {
+            "feature": "Platelets__current",
+            "importance": 0.0007362251282623675
+          },
+          {
+            "feature": "HR__locf24h",
+            "importance": 0.024600889589311024
+          },
+          {
+            "feature": "O2Sat__locf24h",
+            "importance": 0.00937909255299511
+          },
+          {
+            "feature": "Temp__locf24h",
+            "importance": 0.020042342424474426
+          },
+          {
+            "feature": "SBP__locf24h",
+            "importance": 0.012788141768576105
+          },
+          {
+            "feature": "MAP__locf24h",
+            "importance": 0.012485431548668692
+          },
+          {
+            "feature": "DBP__locf24h",
+            "importance": 0.010976800664290666
+          },
+          {
+            "feature": "Resp__locf24h",
+            "importance": 0.018344434588404405
+          },
+          {
+            "feature": "EtCO2__locf24h",
+            "importance": 0.00324319277796977
+          },
+          {
+            "feature": "BaseExcess__locf24h",
+            "importance": 0.006020550990121785
+          },
+          {
+            "feature": "HCO3__locf24h",
+            "importance": 0.008561217105323803
+          },
+          {
+            "feature": "FiO2__locf24h",
+            "importance": 0.0072790632405749095
+          },
+          {
+            "feature": "pH__locf24h",
+            "importance": 0.0076138346615495095
+          },
+          {
+            "feature": "PaCO2__locf24h",
+            "importance": 0.00800261648910575
+          },
+          {
+            "feature": "SaO2__locf24h",
+            "importance": 0.0056179405183439755
+          },
+          {
+            "feature": "AST__locf24h",
+            "importance": 0.0077590115487718
+          },
+          {
+            "feature": "BUN__locf24h",
+            "importance": 0.017438631443154013
+          },
+          {
+            "feature": "Alkalinephos__locf24h",
+            "importance": 0.008765969477760779
+          },
+          {
+            "feature": "Calcium__locf24h",
+            "importance": 0.014393846361553794
+          },
+          {
+            "feature": "Chloride__locf24h",
+            "importance": 0.008299032833330338
+          },
+          {
+            "feature": "Creatinine__locf24h",
+            "importance": 0.013141482121396954
+          },
+          {
+            "feature": "Bilirubin_direct__locf24h",
+            "importance": 0.0005133464531781016
+          },
+          {
+            "feature": "Glucose__locf24h",
+            "importance": 0.015280074187350497
+          },
+          {
+            "feature": "Lactate__locf24h",
+            "importance": 0.00659595346886333
+          },
+          {
+            "feature": "Magnesium__locf24h",
+            "importance": 0.010140757708978177
+          },
+          {
+            "feature": "Phosphate__locf24h",
+            "importance": 0.012922441237127987
+          },
+          {
+            "feature": "Potassium__locf24h",
+            "importance": 0.017055555128662254
+          },
+          {
+            "feature": "Bilirubin_total__locf24h",
+            "importance": 0.0042875040743435636
+          },
+          {
+            "feature": "TroponinI__locf24h",
+            "importance": 0.0028309054425485715
+          },
+          {
+            "feature": "Hct__locf24h",
+            "importance": 0.016884469663865025
+          },
+          {
+            "feature": "Hgb__locf24h",
+            "importance": 0.016498427903154048
+          },
+          {
+            "feature": "PTT__locf24h",
+            "importance": 0.009341769094236268
+          },
+          {
+            "feature": "WBC__locf24h",
+            "importance": 0.02516919601553221
+          },
+          {
+            "feature": "Fibrinogen__locf24h",
+            "importance": 0.0032077478390507555
+          },
+          {
+            "feature": "Platelets__locf24h",
+            "importance": 0.015878959134662883
+          },
+          {
+            "feature": "HR__recency24h",
+            "importance": 0.0006248496254033252
+          },
+          {
+            "feature": "O2Sat__recency24h",
+            "importance": 0.0008708681544689484
+          },
+          {
+            "feature": "Temp__recency24h",
+            "importance": 0.004110932613513818
+          },
+          {
+            "feature": "SBP__recency24h",
+            "importance": 0.0013865286990785
+          },
+          {
+            "feature": "MAP__recency24h",
+            "importance": 0.0007685644553672684
+          },
+          {
+            "feature": "DBP__recency24h",
+            "importance": 0.0014669150877332038
+          },
+          {
+            "feature": "Resp__recency24h",
+            "importance": 0.0017635445446445794
+          },
+          {
+            "feature": "EtCO2__recency24h",
+            "importance": 0.0032254005810220233
+          },
+          {
+            "feature": "BaseExcess__recency24h",
+            "importance": 0.005526984654242869
+          },
+          {
+            "feature": "HCO3__recency24h",
+            "importance": 0.004568548417615373
+          },
+          {
+            "feature": "FiO2__recency24h",
+            "importance": 0.013804838655411347
+          },
+          {
+            "feature": "pH__recency24h",
+            "importance": 0.010365862085446848
+          },
+          {
+            "feature": "PaCO2__recency24h",
+            "importance": 0.01069062252842237
+          },
+          {
+            "feature": "SaO2__recency24h",
+            "importance": 0.012476392747697324
+          },
+          {
+            "feature": "AST__recency24h",
+            "importance": 0.017289372700335752
+          },
+          {
+            "feature": "BUN__recency24h",
+            "importance": 0.006469840143787249
+          },
+          {
+            "feature": "Alkalinephos__recency24h",
+            "importance": 0.017209121629387657
+          },
+          {
+            "feature": "Calcium__recency24h",
+            "importance": 0.007492614665721967
+          },
+          {
+            "feature": "Chloride__recency24h",
+            "importance": 0.005691161938192638
+          },
+          {
+            "feature": "Creatinine__recency24h",
+            "importance": 0.005360836903120552
+          },
+          {
+            "feature": "Bilirubin_direct__recency24h",
+            "importance": 0.0017877686351479977
+          },
+          {
+            "feature": "Glucose__recency24h",
+            "importance": 0.0062858815147498305
+          },
+          {
+            "feature": "Lactate__recency24h",
+            "importance": 0.021074084126370445
+          },
+          {
+            "feature": "Magnesium__recency24h",
+            "importance": 0.008441155629946193
+          },
+          {
+            "feature": "Phosphate__recency24h",
+            "importance": 0.012724778727905003
+          },
+          {
+            "feature": "Potassium__recency24h",
+            "importance": 0.005779147006818048
+          },
+          {
+            "feature": "Bilirubin_total__recency24h",
+            "importance": 0.01429567491692286
+          },
+          {
+            "feature": "TroponinI__recency24h",
+            "importance": 0.0029248926088485
+          },
+          {
+            "feature": "Hct__recency24h",
+            "importance": 0.009171313785205545
+          },
+          {
+            "feature": "Hgb__recency24h",
+            "importance": 0.007600907795560263
+          },
+          {
+            "feature": "PTT__recency24h",
+            "importance": 0.013047475631160307
+          },
+          {
+            "feature": "WBC__recency24h",
+            "importance": 0.007118872001626098
+          },
+          {
+            "feature": "Fibrinogen__recency24h",
+            "importance": 0.0053154458672645686
+          },
+          {
+            "feature": "Platelets__recency24h",
+            "importance": 0.007258344809040472
+          },
+          {
+            "feature": "Age",
+            "importance": 0.018408022895674593
+          },
+          {
+            "feature": "Gender",
+            "importance": 0.0022024108617792392
+          },
+          {
+            "feature": "missing__HR__current",
+            "importance": 0.0002718445219234744
+          },
+          {
+            "feature": "missing__O2Sat__current",
+            "importance": 0.0004470136871112896
+          },
+          {
+            "feature": "missing__Temp__current",
+            "importance": 0.001218062574812267
+          },
+          {
+            "feature": "missing__SBP__current",
+            "importance": 0.001144823404585067
+          },
+          {
+            "feature": "missing__MAP__current",
+            "importance": 0.00029344803125737557
+          },
+          {
+            "feature": "missing__DBP__current",
+            "importance": 0.001819810098134645
+          },
+          {
+            "feature": "missing__Resp__current",
+            "importance": 0.0007263968527301501
+          },
+          {
+            "feature": "missing__EtCO2__current",
+            "importance": 0.001513264898746062
+          },
+          {
+            "feature": "missing__BaseExcess__current",
+            "importance": 0.0003120870126598303
+          },
+          {
+            "feature": "missing__HCO3__current",
+            "importance": 0.00013530563223058476
+          },
+          {
+            "feature": "missing__FiO2__current",
+            "importance": 0.0009322971298554635
+          },
+          {
+            "feature": "missing__pH__current",
+            "importance": 0.00032835544151143614
+          },
+          {
+            "feature": "missing__PaCO2__current",
+            "importance": 0.00034745897077867514
+          },
+          {
+            "feature": "missing__SaO2__current",
+            "importance": 0.0003118930714776543
+          },
+          {
+            "feature": "missing__AST__current",
+            "importance": 9.464398703364257e-05
+          },
+          {
+            "feature": "missing__BUN__current",
+            "importance": 0.00013350355569484315
+          },
+          {
+            "feature": "missing__Alkalinephos__current",
+            "importance": 4.6414960013462416e-05
+          },
+          {
+            "feature": "missing__Calcium__current",
+            "importance": 0.0001398994693264639
+          },
+          {
+            "feature": "missing__Chloride__current",
+            "importance": 0.00013228910026598554
+          },
+          {
+            "feature": "missing__Creatinine__current",
+            "importance": 0.00020434379533872772
+          },
+          {
+            "feature": "missing__Bilirubin_direct__current",
+            "importance": 1.8803164601111427e-05
+          },
+          {
+            "feature": "missing__Glucose__current",
+            "importance": 0.0007222587470537889
+          },
+          {
+            "feature": "missing__Lactate__current",
+            "importance": 0.0001982894375293127
+          },
+          {
+            "feature": "missing__Magnesium__current",
+            "importance": 0.00015384546915658676
+          },
+          {
+            "feature": "missing__Phosphate__current",
+            "importance": 7.724086255236178e-05
+          },
+          {
+            "feature": "missing__Potassium__current",
+            "importance": 0.00026564286297598696
+          },
+          {
+            "feature": "missing__Bilirubin_total__current",
+            "importance": 5.6599969997511476e-05
+          },
+          {
+            "feature": "missing__TroponinI__current",
+            "importance": 5.886258673778985e-05
+          },
+          {
+            "feature": "missing__Hct__current",
+            "importance": 0.00040160076249357225
+          },
+          {
+            "feature": "missing__Hgb__current",
+            "importance": 0.00020750287521734964
+          },
+          {
+            "feature": "missing__PTT__current",
+            "importance": 0.00011947598860456544
+          },
+          {
+            "feature": "missing__WBC__current",
+            "importance": 0.0002677469506300141
+          },
+          {
+            "feature": "missing__Fibrinogen__current",
+            "importance": 7.574069065923938e-05
+          },
+          {
+            "feature": "missing__Platelets__current",
+            "importance": 0.00017353759470861954
+          },
+          {
+            "feature": "missing__HR__locf24h",
+            "importance": 0.0002510754553761619
+          },
+          {
+            "feature": "missing__O2Sat__locf24h",
+            "importance": 0.00012521816416040247
+          },
+          {
+            "feature": "missing__Temp__locf24h",
+            "importance": 0.0006474818676738182
+          },
+          {
+            "feature": "missing__SBP__locf24h",
+            "importance": 0.004417849215770314
+          },
+          {
+            "feature": "missing__MAP__locf24h",
+            "importance": 9.93218188936381e-05
+          },
+          {
+            "feature": "missing__DBP__locf24h",
+            "importance": 0.0022059462384817416
+          },
+          {
+            "feature": "missing__Resp__locf24h",
+            "importance": 0.0002556358067674006
+          },
+          {
+            "feature": "missing__EtCO2__locf24h",
+            "importance": 0.0010315964875960196
+          },
+          {
+            "feature": "missing__BaseExcess__locf24h",
+            "importance": 0.00210404026575369
+          },
+          {
+            "feature": "missing__HCO3__locf24h",
+            "importance": 0.0018550779023994615
+          },
+          {
+            "feature": "missing__FiO2__locf24h",
+            "importance": 0.00831145503734803
+          },
+          {
+            "feature": "missing__pH__locf24h",
+            "importance": 0.003378523062540291
+          },
+          {
+            "feature": "missing__PaCO2__locf24h",
+            "importance": 0.0024565858773084497
+          },
+          {
+            "feature": "missing__SaO2__locf24h",
+            "importance": 0.0028968744815276045
+          },
+          {
+            "feature": "missing__AST__locf24h",
+            "importance": 0.002121712880430291
+          },
+          {
+            "feature": "missing__BUN__locf24h",
+            "importance": 0.0004975379660917137
+          },
+          {
+            "feature": "missing__Alkalinephos__locf24h",
+            "importance": 0.0020749804153746424
+          },
+          {
+            "feature": "missing__Calcium__locf24h",
+            "importance": 0.003953775501365758
+          },
+          {
+            "feature": "missing__Chloride__locf24h",
+            "importance": 0.0037877098639764587
+          },
+          {
+            "feature": "missing__Creatinine__locf24h",
+            "importance": 0.0005849634828009455
+          },
+          {
+            "feature": "missing__Bilirubin_direct__locf24h",
+            "importance": 0.00041375212043519484
+          },
+          {
+            "feature": "missing__Glucose__locf24h",
+            "importance": 0.0010620877227283648
+          },
+          {
+            "feature": "missing__Lactate__locf24h",
+            "importance": 0.002759765580691292
+          },
+          {
+            "feature": "missing__Magnesium__locf24h",
+            "importance": 0.0018061861623832002
+          },
+          {
+            "feature": "missing__Phosphate__locf24h",
+            "importance": 0.008909614225478138
+          },
+          {
+            "feature": "missing__Potassium__locf24h",
+            "importance": 0.0005668089877267796
+          },
+          {
+            "feature": "missing__Bilirubin_total__locf24h",
+            "importance": 0.001826446974935642
+          },
+          {
+            "feature": "missing__TroponinI__locf24h",
+            "importance": 0.0014060612118345635
+          },
+          {
+            "feature": "missing__Hct__locf24h",
+            "importance": 0.0010077592131707155
+          },
+          {
+            "feature": "missing__Hgb__locf24h",
+            "importance": 0.0006307557457323101
+          },
+          {
+            "feature": "missing__PTT__locf24h",
+            "importance": 0.0019795556074224925
+          },
+          {
+            "feature": "missing__WBC__locf24h",
+            "importance": 0.0004568914561387659
+          },
+          {
+            "feature": "missing__Fibrinogen__locf24h",
+            "importance": 0.001241440546812216
+          },
+          {
+            "feature": "missing__Platelets__locf24h",
+            "importance": 0.0006649997480818556
+          },
+          {
+            "feature": "missing__HR__recency24h",
+            "importance": 0.00012304671831969333
+          },
+          {
+            "feature": "missing__O2Sat__recency24h",
+            "importance": 0.00016050478089288552
+          },
+          {
+            "feature": "missing__Temp__recency24h",
+            "importance": 0.000467999307737278
+          },
+          {
+            "feature": "missing__SBP__recency24h",
+            "importance": 0.0036698507427146768
+          },
+          {
+            "feature": "missing__MAP__recency24h",
+            "importance": 0.00015843840805284136
+          },
+          {
+            "feature": "missing__DBP__recency24h",
+            "importance": 0.002208773711236033
+          },
+          {
+            "feature": "missing__Resp__recency24h",
+            "importance": 0.00024071310948002114
+          },
+          {
+            "feature": "missing__EtCO2__recency24h",
+            "importance": 0.002420036520473897
+          },
+          {
+            "feature": "missing__BaseExcess__recency24h",
+            "importance": 0.007932603654721928
+          },
+          {
+            "feature": "missing__HCO3__recency24h",
+            "importance": 0.0017903520584931624
+          },
+          {
+            "feature": "missing__FiO2__recency24h",
+            "importance": 0.02543739809955047
+          },
+          {
+            "feature": "missing__pH__recency24h",
+            "importance": 0.012299025878191237
+          },
+          {
+            "feature": "missing__PaCO2__recency24h",
+            "importance": 0.01832310846672096
+          },
+          {
+            "feature": "missing__SaO2__recency24h",
+            "importance": 0.0022452260003835425
+          },
+          {
+            "feature": "missing__AST__recency24h",
+            "importance": 0.005383769880727433
+          },
+          {
+            "feature": "missing__BUN__recency24h",
+            "importance": 0.000786832145677561
+          },
+          {
+            "feature": "missing__Alkalinephos__recency24h",
+            "importance": 0.007908461189370353
+          },
+          {
+            "feature": "missing__Calcium__recency24h",
+            "importance": 0.006936776835802605
+          },
+          {
+            "feature": "missing__Chloride__recency24h",
+            "importance": 0.0038401104521228586
+          },
+          {
+            "feature": "missing__Creatinine__recency24h",
+            "importance": 0.0005309820766294317
+          },
+          {
+            "feature": "missing__Bilirubin_direct__recency24h",
+            "importance": 0.000770026406286127
+          },
+          {
+            "feature": "missing__Glucose__recency24h",
+            "importance": 0.0012840508924544147
+          },
+          {
+            "feature": "missing__Lactate__recency24h",
+            "importance": 0.014797398532758674
+          },
+          {
+            "feature": "missing__Magnesium__recency24h",
+            "importance": 0.005087627872926494
+          },
+          {
+            "feature": "missing__Phosphate__recency24h",
+            "importance": 0.01762266398056595
+          },
+          {
+            "feature": "missing__Potassium__recency24h",
+            "importance": 0.0005875834711408544
+          },
+          {
+            "feature": "missing__Bilirubin_total__recency24h",
+            "importance": 0.007034847184732353
+          },
+          {
+            "feature": "missing__TroponinI__recency24h",
+            "importance": 0.001144523625106503
+          },
+          {
+            "feature": "missing__Hct__recency24h",
+            "importance": 0.0008496913867885815
+          },
+          {
+            "feature": "missing__Hgb__recency24h",
+            "importance": 0.0015103853881311027
+          },
+          {
+            "feature": "missing__PTT__recency24h",
+            "importance": 0.006362981791293662
+          },
+          {
+            "feature": "missing__WBC__recency24h",
+            "importance": 0.0011195734377639926
+          },
+          {
+            "feature": "missing__Fibrinogen__recency24h",
+            "importance": 0.0012939190833476436
+          },
+          {
+            "feature": "missing__Platelets__recency24h",
+            "importance": 0.0009100314869338466
+          },
+          {
+            "feature": "missing__Age",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Gender",
+            "importance": 0.0
+          }
+        ],
+        "parameters": {
+          "n_estimators": 160,
+          "criterion": "gini",
+          "max_depth": 12,
+          "min_samples_leaf": 30,
+          "max_features": "sqrt",
+          "class_weight": "balanced",
+          "bootstrap": true,
+          "max_samples": 0.8,
+          "n_jobs": 4,
+          "random_state": 42
+        }
+      }
+    },
+    {
+      "key": "xgboost",
+      "name": "XGBoost",
+      "threshold": 0.7305549383163452,
+      "n": 388644,
+      "positive": 4420,
+      "negative": 384224,
+      "confusion": {
+        "tn": 371737,
+        "fp": 12487,
+        "fn": 3609,
+        "tp": 811
+      },
+      "metrics": {
+        "prevalence": 0.011372875948168503,
+        "precision": 0.06098661452850053,
+        "recall": 0.1834841628959276,
+        "specificity": 0.9675007287415675,
+        "f1": 0.09154532114234112,
+        "accuracy": 0.9585842055968958,
+        "roc_auc": 0.7410839917759136,
+        "average_precision": 0.04161030360741611,
+        "pr_auc_trapezoid": 0.04144873868596549,
+        "predicted_positive_fraction": 0.034216403701073476,
+        "false_positive_per_1000_negative_hours": 32.49927125843258
+      },
+      "validation": {
+        "n": 181731,
+        "positive": 1924,
+        "negative": 179807,
+        "confusion": {
+          "tn": 172968,
+          "fp": 6839,
+          "fn": 1527,
+          "tp": 397
+        },
+        "metrics": {
+          "prevalence": 0.010587076503183277,
+          "precision": 0.05486456605859591,
+          "recall": 0.20634095634095634,
+          "specificity": 0.9619647733403037,
+          "f1": 0.08668122270742358,
+          "accuracy": 0.9539649261821043,
+          "roc_auc": 0.7603315255429743,
+          "average_precision": 0.038288792106024594,
+          "pr_auc_trapezoid": 0.038096732453344925,
+          "predicted_positive_fraction": 0.039817092295755814,
+          "false_positive_per_1000_negative_hours": 38.03522665969623
+        },
+        "threshold": 0.7305549383163452
+      },
+      "parameters": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "learning_rate": 0.05,
+        "min_child_weight": 20,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.0,
+        "tree_method": "hist",
+        "max_bin": 256,
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "importance_type": "total_gain",
+        "n_jobs": 4,
+        "random_state": 42,
+        "scale_pos_weight": 91.38728750923873
+      },
+      "fit_seconds": 12.995636463165283,
+      "confirmation_predict_seconds": 1.9640672206878662,
+      "by_source": {
+        "A": {
+          "n": 199486,
+          "positive": 2723,
+          "negative": 196763,
+          "confusion": {
+            "tn": 188133,
+            "fp": 8630,
+            "fn": 2132,
+            "tp": 591
+          },
+          "metrics": {
+            "prevalence": 0.013650080707418064,
+            "precision": 0.06409283158008892,
+            "recall": 0.217040029379361,
+            "specificity": 0.9561401279712141,
+            "f1": 0.09896182183523108,
+            "accuracy": 0.9460513519745747,
+            "roc_auc": 0.7446522489817564,
+            "average_precision": 0.04760045592870612,
+            "pr_auc_trapezoid": 0.04737412618106403,
+            "predicted_positive_fraction": 0.04622379515354461,
+            "false_positive_per_1000_negative_hours": 43.8598720287859
+          }
+        },
+        "B": {
+          "n": 189158,
+          "positive": 1697,
+          "negative": 187461,
+          "confusion": {
+            "tn": 183604,
+            "fp": 3857,
+            "fn": 1477,
+            "tp": 220
+          },
+          "metrics": {
+            "prevalence": 0.008971336131699426,
+            "precision": 0.053961246014226145,
+            "recall": 0.1296405421331762,
+            "specificity": 0.9794250537445122,
+            "f1": 0.07620367163145134,
+            "accuracy": 0.9718013512513348,
+            "roc_auc": 0.7201902065556959,
+            "average_precision": 0.032937248969095424,
+            "pr_auc_trapezoid": 0.03275805703602751,
+            "predicted_positive_fraction": 0.02155341037651064,
+            "false_positive_per_1000_negative_hours": 20.57494625548781
+          }
+        }
+      },
+      "importance": {
+        "key": "xgboost",
+        "name": "XGBoost",
+        "method": "normalized total training split gain",
+        "grouping": "Sum current, last-observed, recency and missing-indicator contributions by variable",
+        "limitation": "Model-specific training importance; affected by correlated features and splitting opportunities, not a causal effect or directly comparable effect size across algorithms.",
+        "grouped": [
+          {
+            "variable": "Lactate",
+            "importance": 0.08699961929199762
+          },
+          {
+            "variable": "FiO2",
+            "importance": 0.05845613995076552
+          },
+          {
+            "variable": "Phosphate",
+            "importance": 0.055771006952366114
+          },
+          {
+            "variable": "Temp",
+            "importance": 0.04628864621378351
+          },
+          {
+            "variable": "WBC",
+            "importance": 0.04594249424625806
+          },
+          {
+            "variable": "HR",
+            "importance": 0.04221076893289352
+          },
+          {
+            "variable": "Alkalinephos",
+            "importance": 0.03839100723875942
+          },
+          {
+            "variable": "Resp",
+            "importance": 0.03761430982030558
+          },
+          {
+            "variable": "PaCO2",
+            "importance": 0.036092103754165134
+          },
+          {
+            "variable": "SBP",
+            "importance": 0.0345649430646441
+          },
+          {
+            "variable": "PTT",
+            "importance": 0.03299234082188728
+          },
+          {
+            "variable": "BUN",
+            "importance": 0.03218831949039658
+          },
+          {
+            "variable": "Potassium",
+            "importance": 0.03097828019400749
+          },
+          {
+            "variable": "Platelets",
+            "importance": 0.03048817433592699
+          },
+          {
+            "variable": "Hct",
+            "importance": 0.029142083522918267
+          },
+          {
+            "variable": "Age",
+            "importance": 0.026839388624110064
+          },
+          {
+            "variable": "AST",
+            "importance": 0.0268035301728343
+          },
+          {
+            "variable": "Glucose",
+            "importance": 0.0254015233052316
+          },
+          {
+            "variable": "Magnesium",
+            "importance": 0.025367530002040718
+          },
+          {
+            "variable": "SaO2",
+            "importance": 0.02408864374638295
+          },
+          {
+            "variable": "Bilirubin_total",
+            "importance": 0.023820174908464945
+          },
+          {
+            "variable": "Calcium",
+            "importance": 0.022137037319527257
+          },
+          {
+            "variable": "Hgb",
+            "importance": 0.02063198190790163
+          },
+          {
+            "variable": "Chloride",
+            "importance": 0.018580358261046273
+          },
+          {
+            "variable": "pH",
+            "importance": 0.017848840916100596
+          },
+          {
+            "variable": "MAP",
+            "importance": 0.01660076671122735
+          },
+          {
+            "variable": "Creatinine",
+            "importance": 0.016193678452960353
+          },
+          {
+            "variable": "Fibrinogen",
+            "importance": 0.015563151094446781
+          },
+          {
+            "variable": "HCO3",
+            "importance": 0.013925862639701898
+          },
+          {
+            "variable": "BaseExcess",
+            "importance": 0.01384815403696677
+          },
+          {
+            "variable": "DBP",
+            "importance": 0.013007321613066686
+          },
+          {
+            "variable": "TroponinI",
+            "importance": 0.01297553704323229
+          },
+          {
+            "variable": "EtCO2",
+            "importance": 0.012913822938067266
+          },
+          {
+            "variable": "O2Sat",
+            "importance": 0.010838814290602208
+          },
+          {
+            "variable": "Bilirubin_direct",
+            "importance": 0.0037311894245325586
+          },
+          {
+            "variable": "Gender",
+            "importance": 0.0007624547604803036
+          }
+        ],
+        "features": [
+          {
+            "feature": "HR__current",
+            "importance": 0.007362353640063963
+          },
+          {
+            "feature": "O2Sat__current",
+            "importance": 0.0031037663678973675
+          },
+          {
+            "feature": "Temp__current",
+            "importance": 0.0038218354002687405
+          },
+          {
+            "feature": "SBP__current",
+            "importance": 0.005584899354761474
+          },
+          {
+            "feature": "MAP__current",
+            "importance": 0.005682625361148863
+          },
+          {
+            "feature": "DBP__current",
+            "importance": 0.003923782626239679
+          },
+          {
+            "feature": "Resp__current",
+            "importance": 0.010368171182647221
+          },
+          {
+            "feature": "EtCO2__current",
+            "importance": 0.001650362281055487
+          },
+          {
+            "feature": "BaseExcess__current",
+            "importance": 0.001122074671113753
+          },
+          {
+            "feature": "HCO3__current",
+            "importance": 0.0003902959883216203
+          },
+          {
+            "feature": "FiO2__current",
+            "importance": 0.0004216817629178502
+          },
+          {
+            "feature": "pH__current",
+            "importance": 0.0009928561081758319
+          },
+          {
+            "feature": "PaCO2__current",
+            "importance": 0.0003695653880256789
+          },
+          {
+            "feature": "SaO2__current",
+            "importance": 0.0005683879154169128
+          },
+          {
+            "feature": "AST__current",
+            "importance": 0.0002596213898449141
+          },
+          {
+            "feature": "BUN__current",
+            "importance": 0.0005953725214452776
+          },
+          {
+            "feature": "Alkalinephos__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Calcium__current",
+            "importance": 9.860086753384128e-05
+          },
+          {
+            "feature": "Chloride__current",
+            "importance": 0.00014384857834420442
+          },
+          {
+            "feature": "Creatinine__current",
+            "importance": 0.00014557762236550132
+          },
+          {
+            "feature": "Bilirubin_direct__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Glucose__current",
+            "importance": 0.0008555047708279058
+          },
+          {
+            "feature": "Lactate__current",
+            "importance": 0.00024273953830909254
+          },
+          {
+            "feature": "Magnesium__current",
+            "importance": 0.0010567790631126684
+          },
+          {
+            "feature": "Phosphate__current",
+            "importance": 0.00033558291145976147
+          },
+          {
+            "feature": "Potassium__current",
+            "importance": 0.001002077831509845
+          },
+          {
+            "feature": "Bilirubin_total__current",
+            "importance": 0.00041522082895018806
+          },
+          {
+            "feature": "TroponinI__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Hct__current",
+            "importance": 0.0005137875576907895
+          },
+          {
+            "feature": "Hgb__current",
+            "importance": 0.0005689003174576462
+          },
+          {
+            "feature": "PTT__current",
+            "importance": 0.0005119688593194711
+          },
+          {
+            "feature": "WBC__current",
+            "importance": 0.0002769135471838857
+          },
+          {
+            "feature": "Fibrinogen__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "Platelets__current",
+            "importance": 0.0006940229236987218
+          },
+          {
+            "feature": "HR__locf24h",
+            "importance": 0.03309514384599566
+          },
+          {
+            "feature": "O2Sat__locf24h",
+            "importance": 0.007041425002053252
+          },
+          {
+            "feature": "Temp__locf24h",
+            "importance": 0.04049301533520642
+          },
+          {
+            "feature": "SBP__locf24h",
+            "importance": 0.008782709046743251
+          },
+          {
+            "feature": "MAP__locf24h",
+            "importance": 0.008895143896261979
+          },
+          {
+            "feature": "DBP__locf24h",
+            "importance": 0.006332376527339103
+          },
+          {
+            "feature": "Resp__locf24h",
+            "importance": 0.023686630730503276
+          },
+          {
+            "feature": "EtCO2__locf24h",
+            "importance": 0.001697430858472545
+          },
+          {
+            "feature": "BaseExcess__locf24h",
+            "importance": 0.006229180863452721
+          },
+          {
+            "feature": "HCO3__locf24h",
+            "importance": 0.010182460804035473
+          },
+          {
+            "feature": "FiO2__locf24h",
+            "importance": 0.00991001449111481
+          },
+          {
+            "feature": "pH__locf24h",
+            "importance": 0.005911306963496956
+          },
+          {
+            "feature": "PaCO2__locf24h",
+            "importance": 0.010087505947978113
+          },
+          {
+            "feature": "SaO2__locf24h",
+            "importance": 0.0062624858901548335
+          },
+          {
+            "feature": "AST__locf24h",
+            "importance": 0.011207897253532623
+          },
+          {
+            "feature": "BUN__locf24h",
+            "importance": 0.03015260035934321
+          },
+          {
+            "feature": "Alkalinephos__locf24h",
+            "importance": 0.015092098204557595
+          },
+          {
+            "feature": "Calcium__locf24h",
+            "importance": 0.01083067249400473
+          },
+          {
+            "feature": "Chloride__locf24h",
+            "importance": 0.013037200129382358
+          },
+          {
+            "feature": "Creatinine__locf24h",
+            "importance": 0.014607964132364632
+          },
+          {
+            "feature": "Bilirubin_direct__locf24h",
+            "importance": 0.0014488616773843366
+          },
+          {
+            "feature": "Glucose__locf24h",
+            "importance": 0.02004913433635058
+          },
+          {
+            "feature": "Lactate__locf24h",
+            "importance": 0.007046600827278973
+          },
+          {
+            "feature": "Magnesium__locf24h",
+            "importance": 0.012501455885222048
+          },
+          {
+            "feature": "Phosphate__locf24h",
+            "importance": 0.01502377172364262
+          },
+          {
+            "feature": "Potassium__locf24h",
+            "importance": 0.02723287800113539
+          },
+          {
+            "feature": "Bilirubin_total__locf24h",
+            "importance": 0.005059929581502894
+          },
+          {
+            "feature": "TroponinI__locf24h",
+            "importance": 0.008203399395042006
+          },
+          {
+            "feature": "Hct__locf24h",
+            "importance": 0.019654275915135994
+          },
+          {
+            "feature": "Hgb__locf24h",
+            "importance": 0.01535108131829463
+          },
+          {
+            "feature": "PTT__locf24h",
+            "importance": 0.01479248148675431
+          },
+          {
+            "feature": "WBC__locf24h",
+            "importance": 0.039992757275225256
+          },
+          {
+            "feature": "Fibrinogen__locf24h",
+            "importance": 0.00415271941097407
+          },
+          {
+            "feature": "Platelets__locf24h",
+            "importance": 0.02767615402052087
+          },
+          {
+            "feature": "HR__recency24h",
+            "importance": 0.0017532714468338957
+          },
+          {
+            "feature": "O2Sat__recency24h",
+            "importance": 0.00011431086060836433
+          },
+          {
+            "feature": "Temp__recency24h",
+            "importance": 0.001973795478308352
+          },
+          {
+            "feature": "SBP__recency24h",
+            "importance": 0.0005758184726033115
+          },
+          {
+            "feature": "MAP__recency24h",
+            "importance": 0.0009487828969993901
+          },
+          {
+            "feature": "DBP__recency24h",
+            "importance": 0.0007674379183477567
+          },
+          {
+            "feature": "Resp__recency24h",
+            "importance": 0.0035595079071550862
+          },
+          {
+            "feature": "EtCO2__recency24h",
+            "importance": 0.007429880580545961
+          },
+          {
+            "feature": "BaseExcess__recency24h",
+            "importance": 0.0019298981706837785
+          },
+          {
+            "feature": "HCO3__recency24h",
+            "importance": 0.0027698143477903597
+          },
+          {
+            "feature": "FiO2__recency24h",
+            "importance": 0.013641402170941102
+          },
+          {
+            "feature": "pH__recency24h",
+            "importance": 0.009510712729881887
+          },
+          {
+            "feature": "PaCO2__recency24h",
+            "importance": 0.0035803611509929822
+          },
+          {
+            "feature": "SaO2__recency24h",
+            "importance": 0.011224451512351729
+          },
+          {
+            "feature": "AST__recency24h",
+            "importance": 0.014109157072959573
+          },
+          {
+            "feature": "BUN__recency24h",
+            "importance": 0.0009407061765670319
+          },
+          {
+            "feature": "Alkalinephos__recency24h",
+            "importance": 0.018608676331831046
+          },
+          {
+            "feature": "Calcium__recency24h",
+            "importance": 0.0030368014805910283
+          },
+          {
+            "feature": "Chloride__recency24h",
+            "importance": 0.0037781766276393874
+          },
+          {
+            "feature": "Creatinine__recency24h",
+            "importance": 0.001440136698230219
+          },
+          {
+            "feature": "Bilirubin_direct__recency24h",
+            "importance": 0.0007132015913342026
+          },
+          {
+            "feature": "Glucose__recency24h",
+            "importance": 0.001767721731534593
+          },
+          {
+            "feature": "Lactate__recency24h",
+            "importance": 0.009686376000525111
+          },
+          {
+            "feature": "Magnesium__recency24h",
+            "importance": 0.009030303016677257
+          },
+          {
+            "feature": "Phosphate__recency24h",
+            "importance": 0.004783838537674294
+          },
+          {
+            "feature": "Potassium__recency24h",
+            "importance": 0.0024075186891834377
+          },
+          {
+            "feature": "Bilirubin_total__recency24h",
+            "importance": 0.00924129228401626
+          },
+          {
+            "feature": "TroponinI__recency24h",
+            "importance": 0.0032582823295987775
+          },
+          {
+            "feature": "Hct__recency24h",
+            "importance": 0.00813089220707561
+          },
+          {
+            "feature": "Hgb__recency24h",
+            "importance": 0.0034556125871821864
+          },
+          {
+            "feature": "PTT__recency24h",
+            "importance": 0.014524310875787995
+          },
+          {
+            "feature": "WBC__recency24h",
+            "importance": 0.004691137947916323
+          },
+          {
+            "feature": "Fibrinogen__recency24h",
+            "importance": 0.010957323982672467
+          },
+          {
+            "feature": "Platelets__recency24h",
+            "importance": 0.000980943677499442
+          },
+          {
+            "feature": "Age",
+            "importance": 0.026839388624110064
+          },
+          {
+            "feature": "Gender",
+            "importance": 0.0007624547604803036
+          },
+          {
+            "feature": "missing__HR__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__O2Sat__current",
+            "importance": 0.0003130465348932675
+          },
+          {
+            "feature": "missing__Temp__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SBP__current",
+            "importance": 2.696762212424714e-05
+          },
+          {
+            "feature": "missing__MAP__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__DBP__current",
+            "importance": 0.00036678998853638986
+          },
+          {
+            "feature": "missing__Resp__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__EtCO2__current",
+            "importance": 0.00044075003972403977
+          },
+          {
+            "feature": "missing__BaseExcess__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__HCO3__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__FiO2__current",
+            "importance": 0.0006761756398957634
+          },
+          {
+            "feature": "missing__pH__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__PaCO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SaO2__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__AST__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__BUN__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Alkalinephos__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Calcium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Chloride__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Creatinine__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_direct__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Glucose__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Lactate__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Magnesium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Phosphate__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Potassium__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_total__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__TroponinI__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Hct__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Hgb__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__PTT__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__WBC__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Fibrinogen__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Platelets__current",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__HR__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__O2Sat__locf24h",
+            "importance": 7.052807655702068e-05
+          },
+          {
+            "feature": "missing__Temp__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SBP__locf24h",
+            "importance": 0.0173711963578369
+          },
+          {
+            "feature": "missing__MAP__locf24h",
+            "importance": 0.0007734348790487272
+          },
+          {
+            "feature": "missing__DBP__locf24h",
+            "importance": 0.0005970320218634657
+          },
+          {
+            "feature": "missing__Resp__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__EtCO2__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__BaseExcess__locf24h",
+            "importance": 0.0014710691806655706
+          },
+          {
+            "feature": "missing__HCO3__locf24h",
+            "importance": 0.00010876509659247219
+          },
+          {
+            "feature": "missing__FiO2__locf24h",
+            "importance": 0.000421261154358684
+          },
+          {
+            "feature": "missing__pH__locf24h",
+            "importance": 0.0005108579078995644
+          },
+          {
+            "feature": "missing__PaCO2__locf24h",
+            "importance": 0.0008173518608627553
+          },
+          {
+            "feature": "missing__SaO2__locf24h",
+            "importance": 0.005105903854891122
+          },
+          {
+            "feature": "missing__AST__locf24h",
+            "importance": 0.0005565573247120406
+          },
+          {
+            "feature": "missing__BUN__locf24h",
+            "importance": 0.00024264173488651588
+          },
+          {
+            "feature": "missing__Alkalinephos__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Calcium__locf24h",
+            "importance": 0.0003658869548819609
+          },
+          {
+            "feature": "missing__Chloride__locf24h",
+            "importance": 0.001156646529352219
+          },
+          {
+            "feature": "missing__Creatinine__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_direct__locf24h",
+            "importance": 0.00033843459208893244
+          },
+          {
+            "feature": "missing__Glucose__locf24h",
+            "importance": 0.0008560316665762551
+          },
+          {
+            "feature": "missing__Lactate__locf24h",
+            "importance": 0.00787203482188657
+          },
+          {
+            "feature": "missing__Magnesium__locf24h",
+            "importance": 0.00013782430369825896
+          },
+          {
+            "feature": "missing__Phosphate__locf24h",
+            "importance": 0.001947248011814908
+          },
+          {
+            "feature": "missing__Potassium__locf24h",
+            "importance": 0.00021758745497155933
+          },
+          {
+            "feature": "missing__Bilirubin_total__locf24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__TroponinI__locf24h",
+            "importance": 0.0014699585784916306
+          },
+          {
+            "feature": "missing__Hct__locf24h",
+            "importance": 0.0005511566432914602
+          },
+          {
+            "feature": "missing__Hgb__locf24h",
+            "importance": 0.0006385472391648569
+          },
+          {
+            "feature": "missing__PTT__locf24h",
+            "importance": 0.0004161977863342242
+          },
+          {
+            "feature": "missing__WBC__locf24h",
+            "importance": 0.00038849248214985107
+          },
+          {
+            "feature": "missing__Fibrinogen__locf24h",
+            "importance": 0.00014222381334778246
+          },
+          {
+            "feature": "missing__Platelets__locf24h",
+            "importance": 0.0005457320385221642
+          },
+          {
+            "feature": "missing__HR__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__O2Sat__recency24h",
+            "importance": 0.00019573744859293529
+          },
+          {
+            "feature": "missing__Temp__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__SBP__recency24h",
+            "importance": 0.002223352210574918
+          },
+          {
+            "feature": "missing__MAP__recency24h",
+            "importance": 0.00030077967776839115
+          },
+          {
+            "feature": "missing__DBP__recency24h",
+            "importance": 0.0010199025307402933
+          },
+          {
+            "feature": "missing__Resp__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__EtCO2__recency24h",
+            "importance": 0.0016953991782692325
+          },
+          {
+            "feature": "missing__BaseExcess__recency24h",
+            "importance": 0.003095931151050946
+          },
+          {
+            "feature": "missing__HCO3__recency24h",
+            "importance": 0.00047452640296197386
+          },
+          {
+            "feature": "missing__FiO2__recency24h",
+            "importance": 0.03338560473153731
+          },
+          {
+            "feature": "missing__pH__recency24h",
+            "importance": 0.0009231072066463601
+          },
+          {
+            "feature": "missing__PaCO2__recency24h",
+            "importance": 0.021237319406305608
+          },
+          {
+            "feature": "missing__SaO2__recency24h",
+            "importance": 0.0009274145735683497
+          },
+          {
+            "feature": "missing__AST__recency24h",
+            "importance": 0.0006702971317851476
+          },
+          {
+            "feature": "missing__BUN__recency24h",
+            "importance": 0.00025699869815454186
+          },
+          {
+            "feature": "missing__Alkalinephos__recency24h",
+            "importance": 0.004690232702370772
+          },
+          {
+            "feature": "missing__Calcium__recency24h",
+            "importance": 0.007805075522515696
+          },
+          {
+            "feature": "missing__Chloride__recency24h",
+            "importance": 0.000464486396328105
+          },
+          {
+            "feature": "missing__Creatinine__recency24h",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Bilirubin_direct__recency24h",
+            "importance": 0.0012306915637250867
+          },
+          {
+            "feature": "missing__Glucose__recency24h",
+            "importance": 0.0018731307999422667
+          },
+          {
+            "feature": "missing__Lactate__recency24h",
+            "importance": 0.06215186810399788
+          },
+          {
+            "feature": "missing__Magnesium__recency24h",
+            "importance": 0.0026411677333304856
+          },
+          {
+            "feature": "missing__Phosphate__recency24h",
+            "importance": 0.033680565767774534
+          },
+          {
+            "feature": "missing__Potassium__recency24h",
+            "importance": 0.00011821821720726232
+          },
+          {
+            "feature": "missing__Bilirubin_total__recency24h",
+            "importance": 0.009103732213995602
+          },
+          {
+            "feature": "missing__TroponinI__recency24h",
+            "importance": 4.3896740099877774e-05
+          },
+          {
+            "feature": "missing__Hct__recency24h",
+            "importance": 0.0002919711997244141
+          },
+          {
+            "feature": "missing__Hgb__recency24h",
+            "importance": 0.0006178404458023085
+          },
+          {
+            "feature": "missing__PTT__recency24h",
+            "importance": 0.002747381813691282
+          },
+          {
+            "feature": "missing__WBC__recency24h",
+            "importance": 0.0005931929937827508
+          },
+          {
+            "feature": "missing__Fibrinogen__recency24h",
+            "importance": 0.00031088388745246213
+          },
+          {
+            "feature": "missing__Platelets__recency24h",
+            "importance": 0.0005913216756857909
+          },
+          {
+            "feature": "missing__Age",
+            "importance": 0.0
+          },
+          {
+            "feature": "missing__Gender",
+            "importance": 0.0
+          }
+        ],
+        "parameters": {
+          "n_estimators": 300,
+          "max_depth": 4,
+          "learning_rate": 0.05,
+          "min_child_weight": 20,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 5.0,
+          "reg_alpha": 0.0,
+          "tree_method": "hist",
+          "max_bin": 256,
+          "objective": "binary:logistic",
+          "eval_metric": "logloss",
+          "importance_type": "total_gain",
+          "n_jobs": 4,
+          "random_state": 42,
+          "scale_pos_weight": 91.38728750923873
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 78.50855088233948,
+  "validation_ap_ranking": [
+    "xgboost",
+    "random_forest",
+    "decision_tree"
+  ],
+  "validation_ap_leader": "xgboost",
+  "validation_scores": "derived/classification/validation_scores.npz",
+  "confirmation_scores": "derived/classification/confirmation_scores.npz",
+  "importance_path": "reports/classification/importance.json",
+  "curve_files": "derived/classification/models_confirmation_curves_{key}.npz",
+  "metric_definitions": {
+    "average_precision": "Step-weighted precision across recall increments, sklearn average_precision_score",
+    "pr_auc_trapezoid": "Trapezoidal area under precision-recall curve; not the same quantity as AP"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "resp_upper": 19.58333333333303,
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129
+  ],
+  "original": {
+    "pooled": {
+      "pairs": 517,
+      "case_pattern": 180,
+      "control_pattern": 125,
+      "case_only": 133,
+      "control_only": 78,
+      "support_difference": 0.10638297872340426,
+      "case_observable": 475,
+      "control_observable": 495,
+      "case_support_if_observable": 0.37894736842105264,
+      "control_support_if_observable": 0.25252525252525254,
+      "components": 432,
+      "largest_component_pairs": 4,
+      "bootstrap_draws": 5000,
+      "interval": [
+        0.054684834917154,
+        0.15551290463692036
+      ]
+    },
+    "A": {
+      "pairs": 300,
+      "case_pattern": 109,
+      "control_pattern": 79,
+      "case_only": 79,
+      "control_only": 49,
+      "support_difference": 0.1,
+      "case_observable": 286,
+      "control_observable": 294,
+      "case_support_if_observable": 0.3811188811188811,
+      "control_support_if_observable": 0.2687074829931973,
+      "components": 250,
+      "largest_component_pairs": 4,
+      "bootstrap_draws": 5000,
+      "interval": [
+        0.03146306818181819,
+        0.17000347222222217
+      ]
+    },
+    "B": {
+      "pairs": 217,
+      "case_pattern": 71,
+      "control_pattern": 46,
+      "case_only": 54,
+      "control_only": 29,
+      "support_difference": 0.1152073732718894,
+      "case_observable": 189,
+      "control_observable": 201,
+      "case_support_if_observable": 0.37566137566137564,
+      "control_support_if_observable": 0.22885572139303484,
+      "components": 182,
+      "largest_component_pairs": 3,
+      "bootstrap_draws": 5000,
+      "interval": [
+        0.04128440366972477,
+        0.19069767441860466
+      ]
+    }
+  },
+  "rematch_ranges": {
+    "pooled": {
+      "pairs": {
+        "min": 509.0,
+        "median": 517.0,
+        "max": 526.0
+      },
+      "overlap_with_archived_cases": {
+        "min": 509.0,
+        "median": 514.0,
+        "max": 517.0
+      },
+      "support_difference": {
+        "min": 0.03653846153846154,
+        "median": 0.07335189305426668,
+        "max": 0.119140625
+      },
+      "common_cases": {
+        "min": 506.0,
+        "median": 506.0,
+        "max": 506.0
+      },
+      "common_case_difference": {
+        "min": 0.045454545454545456,
+        "median": 0.07806324110671936,
+        "max": 0.11857707509881422
+      }
+    },
+    "A": {
+      "pairs": {
+        "min": 296.0,
+        "median": 302.5,
+        "max": 310.0
+      },
+      "overlap_with_archived_cases": {
+        "min": 296.0,
+        "median": 300.0,
+        "max": 300.0
+      },
+      "support_difference": {
+        "min": 0.03278688524590164,
+        "median": 0.06678708411381679,
+        "max": 0.10702341137123746
+      },
+      "common_cases": {
+        "min": 296.0,
+        "median": 296.0,
+        "max": 296.0
+      },
+      "common_case_difference": {
+        "min": 0.037162162162162164,
+        "median": 0.06756756756756757,
+        "max": 0.10810810810810811
+      }
+    },
+    "B": {
+      "pairs": {
+        "min": 210.0,
+        "median": 215.0,
+        "max": 219.0
+      },
+      "overlap_with_archived_cases": {
+        "min": 210.0,
+        "median": 215.0,
+        "max": 217.0
+      },
+      "support_difference": {
+        "min": 0.04186046511627907,
+        "median": 0.08776028332479946,
+        "max": 0.13953488372093023
+      },
+      "common_cases": {
+        "min": 210.0,
+        "median": 210.0,
+        "max": 210.0
+      },
+      "common_case_difference": {
+        "min": 0.05238095238095238,
+        "median": 0.09047619047619047,
+        "max": 0.1380952380952381
+      }
+    }
+  }
+}

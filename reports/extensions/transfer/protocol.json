@@ -1,0 +1,62 @@
+{
+  "experiment": "Bidirectional A/B transport and observation-process ablation",
+  "status": "Prespecified before extension model fitting",
+  "parameters": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 20,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 5.0,
+    "reg_alpha": 0.0,
+    "tree_method": "hist",
+    "max_bin": 256,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "importance_type": "total_gain",
+    "n_jobs": 2,
+    "random_state": 42
+  },
+  "training_hour_cap_per_source": 100000,
+  "source_sampling_seeds": {
+    "A": 43,
+    "B": 44
+  },
+  "feature_variants": {
+    "values": "68 current and last-observed physiological values; no explicit recency or missing flags",
+    "observation": "34 measurement recencies plus102 current/LOCF/recency missingness indicators; no physiological magnitudes",
+    "combined": "Union of values and observation features:204 columns"
+  },
+  "covariates": "Age and Gender excluded from every variant; source and time/length/label metadata never enter features",
+  "preprocessing": "Source internal-training sample only: median imputation (all-missing=0), then StandardScaler. Fixed explicit missingness flags only in observation/combined. No refit.",
+  "split": "Reuse original patient roles. Each fit and validation uses only its training source; both A/B confirmation subsets are untouched by all fitting and threshold selection.",
+  "operating_point": "Maximum hourly validation sensitivity subject to at most20 FP per1000 negative source-validation hours; ties choose highest threshold",
+  "evaluation": "Every eligible hour of A and B confirmation; identical rows across variants. Evaluate within-source and transferred fits side-by-side on each target source.",
+  "class_imbalance": "XGBoost scale_pos_weight is the negative/positive ratio of the same fixed source training-hour sample",
+  "interpretation": [
+    "This is source transport using the two public A/B data sources; it is not prospective validation.",
+    "Values-only is value-focused: median-imputation point masses and carried-value patterns may still reveal measurement status.",
+    "The source-validation FP budget is frozen; target-source false-positive burden can exceed it.",
+    "Patient-hour weighting, rather than equal patient weighting, is retained from the original endpoint.",
+    "These are exploratory follow-ups after the primary results were inspected. Report every variant and direction, not only the best result.",
+    "Scores from class-weighted fitting are not calibrated probabilities. Point estimates condition on these fixed fits."
+  ],
+  "inputs": {
+    "dataset_metadata_sha256": "52c5cb5c04babdec49d07673758e8ceab64d0f153ed1681e7187839f4c578fd5",
+    "master_patient_split_sha256": "6ad34975417b13417f80265b34e08b403bf12f048cd60056296b9756a82f6e68",
+    "raw_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+    "original_model_splits_sha256": "5cb6341df20512c174b943f8050752323368c3f4104366df2166b103b634a8b2"
+  },
+  "code": {
+    "extension_sha256": "cb114578e1c42a28109d1d6237e19c08782463f8dee9ed020653302995ba4d3e",
+    "classification_models_sha256": "0a76c3b669e2d47e6cf83ace636cc265afe2aace012506023aae18b3948dcd1f",
+    "event_metrics_sha256": "c437835540ebdea38c20b2f7493ed08a1fde077bdae86110e917a24b3c4ac21f"
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "xgboost": "3.1.2"
+  },
+  "signature": "51ed6c534e6502fe194e86c6e3f5273caac15c945a77a53e429c59639b5a4bb4"
+}

@@ -1,0 +1,10 @@
+{
+  "thresholds": {
+    "clock_xgboost": 0.7673255205154419,
+    "simple_time_lactate": 0.06847467532467533,
+    "original_xgboost": 0.7305549383163452
+  },
+  "fit_rows": 250000,
+  "validation_rows": 181731,
+  "frozen": true
+}

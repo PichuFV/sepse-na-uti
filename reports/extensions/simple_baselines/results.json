@@ -1,0 +1,239 @@
+{
+  "fit_hours": 250000,
+  "training_prevalence": 0.010824,
+  "shrinkage_prior_hours": 100,
+  "recorded_hour_bin_upper_bounds": [
+    1,
+    6,
+    12,
+    24,
+    48,
+    72,
+    120
+  ],
+  "fits": {
+    "constant": {
+      "training_count": [
+        250000
+      ],
+      "training_positives": [
+        2706
+      ],
+      "rates": [
+        0.010823999999999999
+      ]
+    },
+    "recorded_time": {
+      "training_count": [
+        7536,
+        38174,
+        43338,
+        70245,
+        72557,
+        6588,
+        5892,
+        5670
+      ],
+      "training_positives": [
+        58,
+        255,
+        253,
+        365,
+        579,
+        369,
+        423,
+        404
+      ],
+      "rates": [
+        0.007737349397590362,
+        0.006690766577833516,
+        0.0058493116625995675,
+        0.005204099793873054,
+        0.007983847392543045,
+        0.05533528708133972,
+        0.07077476635514018,
+        0.07020492201039862
+      ]
+    },
+    "lactate_measured": {
+      "training_count": [
+        175745,
+        74255
+      ],
+      "training_positives": [
+        1221,
+        1485
+      ],
+      "rates": [
+        0.006949770536552077,
+        0.01998631430300585
+      ]
+    },
+    "recorded_time_and_lactate_measured": {
+      "training_count": [
+        7302,
+        234,
+        32363,
+        5811,
+        33504,
+        9834,
+        49989,
+        20256,
+        46489,
+        26068,
+        2992,
+        3596,
+        1929,
+        3963,
+        1177,
+        4493
+      ],
+      "training_positives": [
+        57,
+        1,
+        190,
+        65,
+        162,
+        91,
+        184,
+        181,
+        286,
+        293,
+        117,
+        252,
+        139,
+        284,
+        86,
+        318
+      ],
+      "rates": [
+        0.007846852202107539,
+        0.006234730538922155,
+        0.005886159627884053,
+        0.011179563525630182,
+        0.0048530651112962744,
+        0.009269418159855044,
+        0.0036950707740222404,
+        0.008944900766358814,
+        0.0061620210779368524,
+        0.011238245184958728,
+        0.03818965071151358,
+        0.06847467532467533,
+        0.0690401182848694,
+        0.07016549347772583,
+        0.06819295223179327,
+        0.06947145656433704
+      ]
+    }
+  },
+  "confirmation": [
+    {
+      "variant": "constant",
+      "source": "pooled",
+      "hours": 388644,
+      "positives": 4420,
+      "average_precision": 0.011372875948168503,
+      "auroc": 0.5,
+      "brier": 0.01124383490564255
+    },
+    {
+      "variant": "constant",
+      "source": "A",
+      "hours": 199486,
+      "positives": 2723,
+      "average_precision": 0.013650080707418064,
+      "auroc": 0.5,
+      "brier": 0.013471742736263875
+    },
+    {
+      "variant": "constant",
+      "source": "B",
+      "hours": 189158,
+      "positives": 1697,
+      "average_precision": 0.008971336131699426,
+      "auroc": 0.5,
+      "brier": 0.008894283623120395
+    },
+    {
+      "variant": "recorded_time",
+      "source": "pooled",
+      "hours": 388644,
+      "positives": 4420,
+      "average_precision": 0.04009611505479468,
+      "auroc": 0.686474986946717,
+      "brier": 0.01100920014546208
+    },
+    {
+      "variant": "recorded_time",
+      "source": "A",
+      "hours": 199486,
+      "positives": 2723,
+      "average_precision": 0.04532881778706887,
+      "auroc": 0.6851294994278581,
+      "brier": 0.013155551959032057
+    },
+    {
+      "variant": "recorded_time",
+      "source": "B",
+      "hours": 189158,
+      "positives": 1697,
+      "average_precision": 0.03418163074180531,
+      "auroc": 0.6877189544012858,
+      "brier": 0.008745657826967384
+    },
+    {
+      "variant": "lactate_measured",
+      "source": "pooled",
+      "hours": 388644,
+      "positives": 4420,
+      "average_precision": 0.016664439427469036,
+      "auroc": 0.6267014655289693,
+      "brier": 0.011204775794727742
+    },
+    {
+      "variant": "lactate_measured",
+      "source": "A",
+      "hours": 199486,
+      "positives": 2723,
+      "average_precision": 0.01896452155767664,
+      "auroc": 0.6183201334681512,
+      "brier": 0.013423921190169132
+    },
+    {
+      "variant": "lactate_measured",
+      "source": "B",
+      "hours": 189158,
+      "positives": 1697,
+      "average_precision": 0.013533926603748012,
+      "auroc": 0.6243845032868388,
+      "brier": 0.00886446537510488
+    },
+    {
+      "variant": "recorded_time_and_lactate_measured",
+      "source": "pooled",
+      "hours": 388644,
+      "positives": 4420,
+      "average_precision": 0.04562172197059129,
+      "auroc": 0.7232952258100196,
+      "brier": 0.010998915489958648
+    },
+    {
+      "variant": "recorded_time_and_lactate_measured",
+      "source": "A",
+      "hours": 199486,
+      "positives": 2723,
+      "average_precision": 0.05016610758391746,
+      "auroc": 0.7177100211954351,
+      "brier": 0.013150762986429794
+    },
+    {
+      "variant": "recorded_time_and_lactate_measured",
+      "source": "B",
+      "hours": 189158,
+      "positives": 1697,
+      "average_precision": 0.03941481239223678,
+      "auroc": 0.7225634363886403,
+      "brier": 0.008729577425055004
+    }
+  ]
+}

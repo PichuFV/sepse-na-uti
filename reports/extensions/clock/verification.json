@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "Original fit/patient splits preserved; training-only preprocessing, both saved score arrays, thresholds and all12 source/clock scopes exactly reproduced",
+    "All three patient-held discovery folds, fit samples, preprocessing and held predictions independently reconstructed",
+    "All clocks reconcile with audit times/record limits;12 raw histories verify lactate flag uses current/prior measurements",
+    "Clock/source/split eligibility accounting reconciles all1,552,210 raw hours,1,299,870 eligible hours,224,424 incomplete-future exclusions and41 retained positives",
+    "Paired patient-bootstrap AP agrees with independent weighted sklearn AP on nine model/resample checks"
+  ],
+  "summary_sha256": "da3565dc5bc7dbd76b21a78303a20e3b662d75675fd2597847013f43e4f045d7",
+  "verifier_sha256": "55b312a01f2619314675cb21e0ca624ef4954d3400f3ae4c98ea93cada5c83ea"
+}

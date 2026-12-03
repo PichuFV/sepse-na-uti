@@ -1,0 +1,15 @@
+{
+  "source_files_modified": 0,
+  "hourly_values_clipped": 0,
+  "zero_values_changed_to_missing": 0,
+  "unit_conversions": 0,
+  "hourly_imputed_values": 0,
+  "parsing": "Numeric PSV values parsed as float64; literal NaN remains missing",
+  "baseline_aggregation": "Observed-value median over ICU hours1..24; all-missing variables remain NaN",
+  "baseline_hourly_cells": 18944256,
+  "baseline_missing_hourly_cells": 15247045,
+  "unmeasured_patient_variable_medians": 293555,
+  "imputed_selected_patient_medians": 20089,
+  "record_exclusions": "See reports/cohorts/primary_cohort_flow.csv; counts are mutually exclusive in audit order",
+  "future_data": "Later records determine descriptive outcome and followup duration only; never feature values"
+}

@@ -1,0 +1,10 @@
+source,first_positive_hours,primary_records,included_horizon48,excluded_before_hour48
+all,25_to_38,226,0,226
+all,39_to_48,147,142,5
+all,after_48,781,781,0
+A,25_to_38,111,0,111
+A,39_to_48,69,67,2
+A,after_48,414,414,0
+B,25_to_38,115,0,115
+B,39_to_48,78,75,3
+B,after_48,367,367,0

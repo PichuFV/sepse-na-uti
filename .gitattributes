@@ -1,0 +1,3 @@
+# As verificações de proveniência comparam os bytes de scripts e relatórios.
+scripts/** -text
+reports/** -text

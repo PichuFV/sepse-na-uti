@@ -1,0 +1,9 @@
+source,reason,patients,ever_positive
+A,eligible,15219,949
+A,fewer_than_24_recorded_hours,4499,649
+A,no_later_observation,426,0
+A,positive_in_first_24_recorded_hours,192,192
+B,eligible,14325,614
+B,fewer_than_24_recorded_hours,5176,439
+B,no_later_observation,410,0
+B,positive_in_first_24_recorded_hours,89,89

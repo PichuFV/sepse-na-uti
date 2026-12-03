@@ -1,0 +1,234 @@
+{
+  "seed": 42,
+  "python_version": "3.13.7",
+  "numpy_version": "2.2.6",
+  "global_split_sha256": "6ad34975417b13417f80265b34e08b403bf12f048cd60056296b9756a82f6e68",
+  "preprocessing_sha256": "e622ac25c26d9fc25c22eab643cc238c2c01e3bd39e84af654bc30ed64abc454",
+  "audit_patient_summary_sha256": "8b921ea2b28c50482a10fd0a35040fb3236e606cc07635090a92ae7e5ed0f8dc",
+  "script_sha256": "c3445de8d94cc17a9f3da5f227257a81ee5de0f9c5843649f2f473f8082efea2",
+  "source_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+  "positive_records_screened": 2932,
+  "matched_pairs": 1636,
+  "unmatched_reasons": {
+    "insufficient_pre_reference_history": 993,
+    "no_unused_eligible_control": 303
+  },
+  "matching_groups": [
+    {
+      "split": "discovery",
+      "source": "all",
+      "matched_cases": 1119,
+      "matched_controls": 1119,
+      "patients_in_both_roles": 209,
+      "unique_matched_patients": 2029,
+      "controls_with_later_positive_label": 420
+    },
+    {
+      "split": "discovery",
+      "source": "A",
+      "matched_cases": 672,
+      "matched_controls": 672,
+      "patients_in_both_roles": 131,
+      "unique_matched_patients": 1213,
+      "controls_with_later_positive_label": 285
+    },
+    {
+      "split": "discovery",
+      "source": "B",
+      "matched_cases": 447,
+      "matched_controls": 447,
+      "patients_in_both_roles": 78,
+      "unique_matched_patients": 816,
+      "controls_with_later_positive_label": 135
+    },
+    {
+      "split": "confirmation",
+      "source": "all",
+      "matched_cases": 517,
+      "matched_controls": 517,
+      "patients_in_both_roles": 85,
+      "unique_matched_patients": 949,
+      "controls_with_later_positive_label": 176
+    },
+    {
+      "split": "confirmation",
+      "source": "A",
+      "matched_cases": 300,
+      "matched_controls": 300,
+      "patients_in_both_roles": 50,
+      "unique_matched_patients": 550,
+      "controls_with_later_positive_label": 119
+    },
+    {
+      "split": "confirmation",
+      "source": "B",
+      "matched_cases": 217,
+      "matched_controls": 217,
+      "patients_in_both_roles": 35,
+      "unique_matched_patients": 399,
+      "controls_with_later_positive_label": 57
+    }
+  ],
+  "temporal_edges": {
+    "HR": [
+      76.0,
+      90.0
+    ],
+    "Resp": [
+      16.5,
+      19.58333333333303
+    ],
+    "MAP": [
+      76.0,
+      87.0
+    ],
+    "Temp": [
+      36.585,
+      37.028333333333336
+    ],
+    "O2Sat": [
+      97.0,
+      99.0
+    ]
+  },
+  "bin_boundary_semantics": "lower x<=q1; middle q1<x<=q2; upper x>q2; nonfinite unknown",
+  "edge_source": "Frozen observed patient medians from the primary discovery baseline; no temporal or confirmation refitting",
+  "matching": "One unused control per case, same source and global split, exact ICU reference hour, twelve preceding recorded hours, no positive label through reference",
+  "case_order": "split discovery then confirmation; source A then B; ascending reference hour then patient ID",
+  "control_reuse": "None within a split; a patient may occur once per role",
+  "sequence_support": "At most one occurrence per patient per role, regardless of repeated subsequences",
+  "selection": "Discovery case count threshold, then descending case-minus-control support, descending case count, lexical label; physiological and unknown-containing displays separate",
+  "uncertainty": "Descriptive frequencies only; no inferential confidence intervals or population prevalence estimates",
+  "sensitivities": "Same matched patients and references; forward fill at most two past hours within window; six-hour variant uses last six hours and permits only length-two patterns",
+  "primary_sensitivity_omissions": "Primary length-three patterns have no six-hour entry because two three-hour bins cannot contain them",
+  "variants": {
+    "12h_observed": {
+      "variant": "12h_observed",
+      "history_hours": 12,
+      "matched_discovery_case_n": 1119,
+      "minimum_case_count": 56,
+      "qualifying_patterns": 1688,
+      "qualifying_by_missingness_class": {
+        "fully_observed": 1427,
+        "mixed_unknown": 259,
+        "all_unknown": 2
+      },
+      "selected_pattern_ids": [
+        "p3_06_06_06",
+        "p2_06_06",
+        "p3_06_06_08",
+        "p3_06_16_06",
+        "p2_06_08",
+        "p3_06_06_16",
+        "p3_06_06_02",
+        "p3_06_08_06",
+        "p2_14_14",
+        "p2_14_06"
+      ],
+      "selected_observation_pattern_ids": [
+        "p2_06_15",
+        "p2_15_06",
+        "p2_02_15",
+        "p3_06_06_15",
+        "p3_06_15_06",
+        "p3_06_15_08",
+        "p3_15_06_08",
+        "p3_06_15_02",
+        "p3_02_06_15",
+        "p3_15_06_06"
+      ],
+      "total_filled_cells": 0,
+      "sequence_lengths": [
+        2,
+        3
+      ],
+      "pattern_search": "Consecutive bins only, one event per bin; lengths limited by available bins",
+      "observed_pattern_count_in_discovery_cases": 7962
+    },
+    "12h_ffill2h": {
+      "variant": "12h_ffill2h",
+      "history_hours": 12,
+      "matched_discovery_case_n": 1119,
+      "minimum_case_count": 56,
+      "qualifying_patterns": 1618,
+      "qualifying_by_missingness_class": {
+        "fully_observed": 1569,
+        "mixed_unknown": 47,
+        "all_unknown": 2
+      },
+      "selected_pattern_ids": [
+        "p2_06_06",
+        "p3_06_06_06",
+        "p2_06_08",
+        "p3_06_06_08",
+        "p2_06_14",
+        "p3_06_08_06",
+        "p2_14_14",
+        "p2_08_06",
+        "p3_06_06_16",
+        "p3_06_06_02"
+      ],
+      "selected_observation_pattern_ids": [
+        "p3_15_06_16",
+        "p3_15_06_06",
+        "p2_06_15",
+        "p3_15_01_06",
+        "p2_15_08",
+        "p2_15_06",
+        "p3_15_06_08",
+        "p3_15_06_02",
+        "p3_15_08_02",
+        "p3_15_16_06"
+      ],
+      "total_filled_cells": 21398,
+      "sequence_lengths": [
+        2,
+        3
+      ],
+      "pattern_search": "Consecutive bins only, one event per bin; lengths limited by available bins",
+      "observed_pattern_count_in_discovery_cases": 7511
+    },
+    "6h_observed": {
+      "variant": "6h_observed",
+      "history_hours": 6,
+      "matched_discovery_case_n": 1119,
+      "minimum_case_count": 56,
+      "qualifying_patterns": 204,
+      "qualifying_by_missingness_class": {
+        "fully_observed": 179,
+        "mixed_unknown": 24,
+        "all_unknown": 1
+      },
+      "selected_pattern_ids": [
+        "p2_06_06",
+        "p2_06_08",
+        "p2_14_14",
+        "p2_06_02",
+        "p2_02_02",
+        "p2_17_14",
+        "p2_01_14",
+        "p2_08_06",
+        "p2_08_14",
+        "p2_14_06"
+      ],
+      "selected_observation_pattern_ids": [
+        "p2_15_02",
+        "p2_06_15",
+        "p2_02_15",
+        "p2_08_15",
+        "p2_15_18",
+        "p2_15_06",
+        "p2_15_14",
+        "p2_15_08",
+        "p2_15_15",
+        "p2_16_15"
+      ],
+      "total_filled_cells": 0,
+      "sequence_lengths": [
+        2
+      ],
+      "pattern_search": "Consecutive bins only, one event per bin; lengths limited by available bins",
+      "observed_pattern_count_in_discovery_cases": 396
+    }
+  }
+}

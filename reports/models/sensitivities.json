@@ -1,0 +1,23 @@
+{
+  "original_standardized_space": {
+    "discovery_ari_to_primary": 0.9806449876238126,
+    "discovery_cluster_sizes": [
+      9055,
+      7196
+    ],
+    "silhouette": 0.10019333831083585,
+    "confirmation_ari_to_primary": 0.9862588007132054
+  },
+  "robust_scaling": {
+    "discovery_ari_to_primary": -0.009453053912970646,
+    "discovery_cluster_sizes": [
+      15184,
+      1067
+    ],
+    "silhouette": 0.6084769510932364,
+    "confirmation_ari_to_primary": -0.011149613877623355,
+    "n_components_80": 7,
+    "zero_IQR_features": []
+  },
+  "scope": "Same selected k, selected features and split; no second k search or stability search for sensitivities."
+}

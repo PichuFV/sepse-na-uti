@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "confirmation_rounding": "floor(0.30 * stratum_n + 0.5), nearest integer with half-up ties",
+  "split_order": "primary first then nonprimary, within each sourceA/B and outcome0/1; sorted patient IDs; one NumPy default_rng42 stream",
+  "raw_source_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+  "patient_split_sha256": "6ad34975417b13417f80265b34e08b403bf12f048cd60056296b9756a82f6e68"
+}

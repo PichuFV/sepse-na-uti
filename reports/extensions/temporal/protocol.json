@@ -1,0 +1,53 @@
+{
+  "seed": 42,
+  "outer_folds": 3,
+  "outer_strata": "patient source and any positive eligible target hour",
+  "inner_calibration": "20% of each outer-training patient stratum, never the outer held fold",
+  "variants": {
+    "baseline": "Original 104 raw hourly features",
+    "pattern": "Baseline plus frozen Resp upper-upper-upper shape",
+    "pattern_trends": "Baseline plus Resp pattern and 6-hour observed slopes/IQR/counts for Resp, HR, MAP, Temp, O2Sat"
+  },
+  "pattern": "Four observed-median three-hour bins spanning t-11..t; either consecutive triple entirely above upper tertile. Missing bins cannot match. Before 12 recorded hours the flag is NaN.",
+  "cutpoint": "Linear tertiles of observed first-day primary Resp medians, restricted to fitting-fold patients; original published edge is not applied",
+  "trends": "Observed-only t-5..t; partial early windows allowed; OLS slope and linear-quantile IQR need at least three measured hours; count always retained",
+  "preprocessing": "Same training-only median imputation, fixed missingness flags and standard scaling as original classifier",
+  "fit_rows": "Common uniform cap250000 per fit, within fitting patients; identical across variants; complete calibration/evaluation hours",
+  "model_parameters": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "learning_rate": 0.05,
+    "min_child_weight": 20,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 5.0,
+    "reg_alpha": 0.0,
+    "tree_method": "hist",
+    "max_bin": 256,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "importance_type": "total_gain",
+    "n_jobs": 2,
+    "random_state": 42
+  },
+  "thresholds": {
+    "f1": "Original max validation F1 rule",
+    "budgets": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "budget_unit": "False positive hours per 1000 negative scored hours",
+    "budget_rule": "Lowest score boundary satisfying the calibration budget, conservatively excluding an entire tied negative-score group when needed"
+  },
+  "fixed_comparison": "Original internal training/validation/confirmation patient roles and cap; no post-calibration refit; all variants evaluated",
+  "learning_curve": "Baseline250000 vs all729495 original internal-training hours, with preprocessing/class weights refitted on each training size and identical validation/confirmation",
+  "uncertainty": "200 paired patient bootstrap resamples of frozen scores; conditional on fold assignments/models/thresholds, no retraining or reselection",
+  "interpretation": "Exploratory: the pattern shape was selected in earlier whole-discovery analysis and confirmation has previously been inspected. Fold-only cutpoints prevent direct preprocessing leakage but do not erase prior feature-selection reuse.",
+  "threads": 2,
+  "scientific_sources_unchanged": true,
+  "data_metadata_sha256": "52c5cb5c04babdec49d07673758e8ceab64d0f153ed1681e7187839f4c578fd5",
+  "original_scores_sha256": "2c1ef196966cbf9aae6276f2bd3df6d1f4acb980db42bf98340a3cf324ed10bb",
+  "script_sha256": "47f4029825236636b29056825d57140c6a5845116ad117f9137b3c5c90c4fc6e"
+}

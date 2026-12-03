@@ -1,0 +1,71 @@
+{
+  "chosen_k": 2,
+  "candidates": [
+    {
+      "k": 2,
+      "silhouette": 0.11980949719089487,
+      "smallest_cluster_fraction": 0.4418804996615593,
+      "inertia": 191863.06842226148,
+      "converged_initializations": 10,
+      "stability_median_ari": 0.9755327935537527,
+      "stability_min": 0.9652233311778926,
+      "silhouette_rank": 2.0,
+      "stability_median_ari_rank": 1.0,
+      "smallest_cluster_fraction_rank": 1.0,
+      "mean_selection_rank": 1.3333333333333333
+    },
+    {
+      "k": 3,
+      "silhouette": 0.13062568381244183,
+      "smallest_cluster_fraction": 0.10399360039382192,
+      "inertia": 173467.59262544417,
+      "converged_initializations": 10,
+      "stability_median_ari": 0.9734355270598347,
+      "stability_min": 0.9520518860577364,
+      "silhouette_rank": 1.0,
+      "stability_median_ari_rank": 2.0,
+      "smallest_cluster_fraction_rank": 2.0,
+      "mean_selection_rank": 1.6666666666666667
+    },
+    {
+      "k": 4,
+      "silhouette": 0.11360860929940086,
+      "smallest_cluster_fraction": 0.08916374376961418,
+      "inertia": 163550.5955659923,
+      "converged_initializations": 10,
+      "stability_median_ari": 0.9212715352522071,
+      "stability_min": 0.30702971301256654,
+      "silhouette_rank": 3.0,
+      "stability_median_ari_rank": 5.0,
+      "smallest_cluster_fraction_rank": 3.0,
+      "mean_selection_rank": 3.6666666666666665
+    },
+    {
+      "k": 5,
+      "silhouette": 0.10717001166874565,
+      "smallest_cluster_fraction": 0.08307181096547905,
+      "inertia": 155008.77784027348,
+      "converged_initializations": 10,
+      "stability_median_ari": 0.931563873588789,
+      "stability_min": 0.48461696330242265,
+      "silhouette_rank": 5.0,
+      "stability_median_ari_rank": 4.0,
+      "smallest_cluster_fraction_rank": 4.0,
+      "mean_selection_rank": 4.333333333333333
+    },
+    {
+      "k": 6,
+      "silhouette": 0.10996711707019306,
+      "smallest_cluster_fraction": 0.06953418251184543,
+      "inertia": 147127.9359084259,
+      "converged_initializations": 10,
+      "stability_median_ari": 0.9417412893596704,
+      "stability_min": 0.8455574420535387,
+      "silhouette_rank": 4.0,
+      "stability_median_ari_rank": 3.0,
+      "smallest_cluster_fraction_rank": 5.0,
+      "mean_selection_rank": 4.0
+    }
+  ],
+  "selection": "Equal mean rank of discovery silhouette, median subsample ARI and minimum cluster fraction; lower k breaks ties"
+}

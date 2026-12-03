@@ -1,0 +1,12 @@
+# 48-hour sensitivity implementation decisions
+
+This executes the secondary population-and-endpoint comparison already specified in the analysis plan. Primary results and the global patient assignment remain unchanged.
+
+- Eligibility requires valid consecutive timing starting at ICU hour1, at least48 recorded hours, and no positive label through hour24. The endpoint is the first positive label in hours25–48. Positives after48 are negative within this horizon.
+- Baseline medians and observed counts are exact subsets of the verified primary hours1–24 table. No future measurement contributes to a feature. Discovery coverage70% in each source, imputation, scaling and empirical tertiles are refitted on the restricted discovery subset.
+- The original global split is reused, without re-stratifying on the new endpoint. Source and split outcome counts are shown explicitly.
+- The full PCA/K-means workflow uses the shared secondary engine: PCA80%, k2..6,20 initializations,30 patient subsamples and the predeclared equal-rank selection. Confirmation uses the frozen discovery model. Common-patient ARI describes assignment agreement with the primary partition.
+- Fresh rules use the unchanged support formula max(20,ceil(0.005*discovery N)), at most two distinct-variable antecedent items, and natural prevalence. Both physiological and observation-process branches are kept separate. If no rule qualifies, no threshold is relaxed. Candidate selection and top10-per-family ranking use discovery only.
+- The original10 frozen physiological rules receive no new selection or bin boundaries. Three explicitly named scenarios separate the original population/endpoint, the restricted population with the original endpoint, and the restricted population with the48-hour endpoint. For each scenario, counts, prevalence, lift and joint patient-bootstrap intervals use its own denominator. This is descriptive, not a significance test of changes between scenarios.
+- Bootstrap intervals use1000 replicates, seed42, and fixed boundaries/selection. They do not adjust for a large rule search; undefined estimates remain missing with valid-bootstrap counts disclosed.
+- The observed maximum of10 positive rows means this restricted cohort contains no first positives in hours25–38. This is selection on recorded duration, not proof of clinical survival, discharge, or event-driven truncation. Results cannot establish fixed-horizon incidence in all admitted patients.

@@ -1,0 +1,12 @@
+{
+  "signature": "eb6660fbe5a37048c4318c9c2a354c08560926ea8b1e653ba88395d501b4a1ee",
+  "selected_k": 2,
+  "n_components_80": 10,
+  "contrast_variables": [
+    "Hgb",
+    "Hct",
+    "SBP"
+  ],
+  "reference_cluster": 1,
+  "selection": "Minimum equal mean rank of descending discovery silhouette, median subsample ARI and smallest-cluster fraction; lower k breaks ties; no outcome used"
+}

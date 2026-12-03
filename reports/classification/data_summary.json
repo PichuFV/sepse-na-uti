@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "task": "First observed 0-to-1 label transition within the next six recorded hours",
+  "horizon_hours": 6,
+  "max_carry_hours": 24,
+  "shape": [
+    1299870,
+    104
+  ],
+  "feature_names": [
+    "HR__current",
+    "O2Sat__current",
+    "Temp__current",
+    "SBP__current",
+    "MAP__current",
+    "DBP__current",
+    "Resp__current",
+    "EtCO2__current",
+    "BaseExcess__current",
+    "HCO3__current",
+    "FiO2__current",
+    "pH__current",
+    "PaCO2__current",
+    "SaO2__current",
+    "AST__current",
+    "BUN__current",
+    "Alkalinephos__current",
+    "Calcium__current",
+    "Chloride__current",
+    "Creatinine__current",
+    "Bilirubin_direct__current",
+    "Glucose__current",
+    "Lactate__current",
+    "Magnesium__current",
+    "Phosphate__current",
+    "Potassium__current",
+    "Bilirubin_total__current",
+    "TroponinI__current",
+    "Hct__current",
+    "Hgb__current",
+    "PTT__current",
+    "WBC__current",
+    "Fibrinogen__current",
+    "Platelets__current",
+    "HR__locf24h",
+    "O2Sat__locf24h",
+    "Temp__locf24h",
+    "SBP__locf24h",
+    "MAP__locf24h",
+    "DBP__locf24h",
+    "Resp__locf24h",
+    "EtCO2__locf24h",
+    "BaseExcess__locf24h",
+    "HCO3__locf24h",
+    "FiO2__locf24h",
+    "pH__locf24h",
+    "PaCO2__locf24h",
+    "SaO2__locf24h",
+    "AST__locf24h",
+    "BUN__locf24h",
+    "Alkalinephos__locf24h",
+    "Calcium__locf24h",
+    "Chloride__locf24h",
+    "Creatinine__locf24h",
+    "Bilirubin_direct__locf24h",
+    "Glucose__locf24h",
+    "Lactate__locf24h",
+    "Magnesium__locf24h",
+    "Phosphate__locf24h",
+    "Potassium__locf24h",
+    "Bilirubin_total__locf24h",
+    "TroponinI__locf24h",
+    "Hct__locf24h",
+    "Hgb__locf24h",
+    "PTT__locf24h",
+    "WBC__locf24h",
+    "Fibrinogen__locf24h",
+    "Platelets__locf24h",
+    "HR__recency24h",
+    "O2Sat__recency24h",
+    "Temp__recency24h",
+    "SBP__recency24h",
+    "MAP__recency24h",
+    "DBP__recency24h",
+    "Resp__recency24h",
+    "EtCO2__recency24h",
+    "BaseExcess__recency24h",
+    "HCO3__recency24h",
+    "FiO2__recency24h",
+    "pH__recency24h",
+    "PaCO2__recency24h",
+    "SaO2__recency24h",
+    "AST__recency24h",
+    "BUN__recency24h",
+    "Alkalinephos__recency24h",
+    "Calcium__recency24h",
+    "Chloride__recency24h",
+    "Creatinine__recency24h",
+    "Bilirubin_direct__recency24h",
+    "Glucose__recency24h",
+    "Lactate__recency24h",
+    "Magnesium__recency24h",
+    "Phosphate__recency24h",
+    "Potassium__recency24h",
+    "Bilirubin_total__recency24h",
+    "TroponinI__recency24h",
+    "Hct__recency24h",
+    "Hgb__recency24h",
+    "PTT__recency24h",
+    "WBC__recency24h",
+    "Fibrinogen__recency24h",
+    "Platelets__recency24h",
+    "Age",
+    "Gender"
+  ],
+  "feature_blocks": {
+    "current_physiology": [
+      0,
+      34
+    ],
+    "locf_up_to_24_hours": [
+      34,
+      68
+    ],
+    "recency_capped_at_24_hours": [
+      68,
+      102
+    ],
+    "current_age_gender": [
+      102,
+      104
+    ]
+  },
+  "missing_values": "NaN; no imputation or preprocessing fitted in dataset construction",
+  "features_exclude": [
+    "SepsisLabel",
+    "source",
+    "ICULOS",
+    "recorded_row",
+    "final_record_length",
+    "future_followup",
+    "transition_distance",
+    "Unit1",
+    "Unit2",
+    "HospAdmTime"
+  ],
+  "row_order": "source, patient_id, recorded hour; patient_index maps to master patient arrays",
+  "target_policy": {
+    "positive": "At-risk row t with first observed transition at t+1 through t+6, inclusive",
+    "negative": "At-risk row t with all next six consecutive hours observed and no transition in those hours",
+    "incomplete_followup": "An observed positive transition resolves the target immediately; otherwise an incomplete six-hour future is excluded",
+    "first_row_positive": "Excluded: no observed 0-to-1 transition; all post-positive rows also excluded",
+    "delayed_record_starts": "Allowed when observed ICU hours are consecutive; features never backfill unobserved history",
+    "label_timing": "SepsisLabel is the challenge's operational label, already shifted relative to its defined sepsis onset; this is label-transition prediction"
+  },
+  "provenance": {
+    "raw_source_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+    "patient_split_sha256": "6ad34975417b13417f80265b34e08b403bf12f048cd60056296b9756a82f6e68",
+    "audit_patient_summary_sha256": "8b921ea2b28c50482a10fd0a35040fb3236e606cc07635090a92ae7e5ed0f8dc",
+    "builder_sha256": "cdd99bfee85a4c265fd99e95d491c06d8f4afd5f9f480591cc74ffdd3e87d147",
+    "numpy": "2.2.6",
+    "python": "3.13.7"
+  },
+  "groups": {
+    "all": {
+      "master_patients": 40336,
+      "eligible_patients": 39910,
+      "observable_transition_patients": 2506,
+      "first_row_positive_patients_excluded": 426,
+      "no_eligible_example_patients": 426,
+      "hourly_examples": 1299870,
+      "positive_examples": 14079,
+      "negative_examples": 1285791,
+      "positive_examples_with_incomplete_six_hour_followup": 41,
+      "positive_examples_with_complete_six_hour_followup": 14038,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 224424,
+      "rows_at_or_after_first_positive_excluded": 27916,
+      "raw_rows": 1552210,
+      "positive_example_fraction": 0.01083108310831083
+    },
+    "discovery": {
+      "master_patients": 28235,
+      "eligible_patients": 27902,
+      "observable_transition_patients": 1719,
+      "first_row_positive_patients_excluded": 333,
+      "no_eligible_example_patients": 333,
+      "hourly_examples": 911226,
+      "positive_examples": 9659,
+      "negative_examples": 901567,
+      "positive_examples_with_incomplete_six_hour_followup": 18,
+      "positive_examples_with_complete_six_hour_followup": 9641,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 157098,
+      "rows_at_or_after_first_positive_excluded": 19490,
+      "raw_rows": 1087814,
+      "positive_example_fraction": 0.01060000482865941
+    },
+    "confirmation": {
+      "master_patients": 12101,
+      "eligible_patients": 12008,
+      "observable_transition_patients": 787,
+      "first_row_positive_patients_excluded": 93,
+      "no_eligible_example_patients": 93,
+      "hourly_examples": 388644,
+      "positive_examples": 4420,
+      "negative_examples": 384224,
+      "positive_examples_with_incomplete_six_hour_followup": 23,
+      "positive_examples_with_complete_six_hour_followup": 4397,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 67326,
+      "rows_at_or_after_first_positive_excluded": 8426,
+      "raw_rows": 464396,
+      "positive_example_fraction": 0.011372875948168503
+    },
+    "A": {
+      "master_patients": 20336,
+      "eligible_patients": 20133,
+      "observable_transition_patients": 1587,
+      "first_row_positive_patients_excluded": 203,
+      "no_eligible_example_patients": 203,
+      "hourly_examples": 661803,
+      "positive_examples": 8894,
+      "negative_examples": 652909,
+      "positive_examples_with_incomplete_six_hour_followup": 0,
+      "positive_examples_with_complete_six_hour_followup": 8894,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 111276,
+      "rows_at_or_after_first_positive_excluded": 17136,
+      "raw_rows": 790215,
+      "positive_example_fraction": 0.013439044549510957
+    },
+    "B": {
+      "master_patients": 20000,
+      "eligible_patients": 19777,
+      "observable_transition_patients": 919,
+      "first_row_positive_patients_excluded": 223,
+      "no_eligible_example_patients": 223,
+      "hourly_examples": 638067,
+      "positive_examples": 5185,
+      "negative_examples": 632882,
+      "positive_examples_with_incomplete_six_hour_followup": 41,
+      "positive_examples_with_complete_six_hour_followup": 5144,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 113148,
+      "rows_at_or_after_first_positive_excluded": 10780,
+      "raw_rows": 761995,
+      "positive_example_fraction": 0.00812610587916316
+    },
+    "discovery_A": {
+      "master_patients": 14235,
+      "eligible_patients": 14079,
+      "observable_transition_patients": 1097,
+      "first_row_positive_patients_excluded": 156,
+      "no_eligible_example_patients": 156,
+      "hourly_examples": 462317,
+      "positive_examples": 6171,
+      "negative_examples": 456146,
+      "positive_examples_with_incomplete_six_hour_followup": 0,
+      "positive_examples_with_complete_six_hour_followup": 6171,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 77892,
+      "rows_at_or_after_first_positive_excluded": 11973,
+      "raw_rows": 552182,
+      "positive_example_fraction": 0.013347984175360197
+    },
+    "discovery_B": {
+      "master_patients": 14000,
+      "eligible_patients": 13823,
+      "observable_transition_patients": 622,
+      "first_row_positive_patients_excluded": 177,
+      "no_eligible_example_patients": 177,
+      "hourly_examples": 448909,
+      "positive_examples": 3488,
+      "negative_examples": 445421,
+      "positive_examples_with_incomplete_six_hour_followup": 18,
+      "positive_examples_with_complete_six_hour_followup": 3470,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 79206,
+      "rows_at_or_after_first_positive_excluded": 7517,
+      "raw_rows": 535632,
+      "positive_example_fraction": 0.0077699489206052895
+    },
+    "confirmation_A": {
+      "master_patients": 6101,
+      "eligible_patients": 6054,
+      "observable_transition_patients": 490,
+      "first_row_positive_patients_excluded": 47,
+      "no_eligible_example_patients": 47,
+      "hourly_examples": 199486,
+      "positive_examples": 2723,
+      "negative_examples": 196763,
+      "positive_examples_with_incomplete_six_hour_followup": 0,
+      "positive_examples_with_complete_six_hour_followup": 2723,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 33384,
+      "rows_at_or_after_first_positive_excluded": 5163,
+      "raw_rows": 238033,
+      "positive_example_fraction": 0.013650080707418064
+    },
+    "confirmation_B": {
+      "master_patients": 6000,
+      "eligible_patients": 5954,
+      "observable_transition_patients": 297,
+      "first_row_positive_patients_excluded": 46,
+      "no_eligible_example_patients": 46,
+      "hourly_examples": 189158,
+      "positive_examples": 1697,
+      "negative_examples": 187461,
+      "positive_examples_with_incomplete_six_hour_followup": 23,
+      "positive_examples_with_complete_six_hour_followup": 1674,
+      "at_risk_rows_excluded_incomplete_future_without_observed_transition": 33942,
+      "rows_at_or_after_first_positive_excluded": 3263,
+      "raw_rows": 226363,
+      "positive_example_fraction": 0.008971336131699426
+    }
+  },
+  "arrays": {
+    "X": {
+      "path": "derived/classification/X.npy",
+      "sha256": "542e73042f9be377e593baf4f4b27d104711ac43cf24e501db456400ce688816"
+    },
+    "y": {
+      "path": "derived/classification/y.npy",
+      "sha256": "c3a6ea634a888677bf083783869f879ce5bf6dd0506353f70ba393ecca174917"
+    },
+    "patient_index": {
+      "path": "derived/classification/patient_index.npy",
+      "sha256": "81e0d1ee25f2f152c77fc2ca89bff9f65c56d7ce42c809e507f659493eaff8cd"
+    },
+    "current_iculos": {
+      "path": "derived/classification/current_iculos.npy",
+      "sha256": "f507010199a885592c32e9a7a782082a9ee1366745a7c7ecfac4d4df3a2ca5ab"
+    },
+    "recorded_row": {
+      "path": "derived/classification/recorded_row.npy",
+      "sha256": "676fa16fda94620088ee8d2ca18b2dcfe0587615cfbc4ae46ed5210a61932b10"
+    },
+    "observed_future_hours": {
+      "path": "derived/classification/observed_future_hours.npy",
+      "sha256": "3a7cf82fe5f0180bbd8e909151a525d3ef5fc200baf3a1614cfc2f879051857c"
+    },
+    "transition_distance": {
+      "path": "derived/classification/transition_distance.npy",
+      "sha256": "e60bf7a9c121a6e1214601bdad9fa8a0d32004aadcbd35717559aad886293cdc"
+    },
+    "patient_ids": {
+      "path": "derived/classification/patient_ids.npy",
+      "sha256": "2d02baffd754a317b62aad79cb0bf3a38079cf37866b26a9bf45d055719382c2"
+    },
+    "patient_source": {
+      "path": "derived/classification/patient_source.npy",
+      "sha256": "36cafe4285521da4fedad4593bc20b8b8a7032a599cdd6b350a4c710e0a90682"
+    },
+    "patient_split": {
+      "path": "derived/classification/patient_split.npy",
+      "sha256": "ab6bf307a2613492f1b0e3655a17ac821ecd17448a0e1e44f6ad5fbafc48bc7c"
+    },
+    "patient_ever_positive": {
+      "path": "derived/classification/patient_ever_positive.npy",
+      "sha256": "cbde868ebe080d005a1ebd3a9faca58562d2ca6c49d1e6a1ae020b70f5ac43cc"
+    },
+    "patient_first_positive_row": {
+      "path": "derived/classification/patient_first_positive_row.npy",
+      "sha256": "21a6f2d4dfdcaa24882e6df02fab6797cd027aeaad48225c9a410c5a70317d91"
+    },
+    "patient_offsets": {
+      "path": "derived/classification/patient_offsets.npy",
+      "sha256": "a160c468e243d884ed25aa6c693bb59b568f8dceb0cb7e84699aa8b43ac9ee21"
+    }
+  },
+  "limitations": [
+    "Positive endpoints can be identified with shorter follow-up than negative endpoints; the counts are reported explicitly.",
+    "Hourly examples within patients are correlated; all model validation and resampling must group by patient.",
+    "Negative labels mean no observed transition within this six-hour window; the patient may have a transition later.",
+    "Recency and missingness can encode differences in measurement practices between sources."
+  ]
+}

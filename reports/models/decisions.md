@@ -1,0 +1,13 @@
+# PCA and clustering implementation decisions
+
+These choices implement details left open in the existing plan. They do not change cohort definitions, coverage/support thresholds, or discovery/confirmation roles.
+
+- PCA uses the covariance eigendecomposition of discovery-standardized data. Components have deterministic signs. Explained variance uses n−1. Projection and clustering retain enough components for at least80% variance and do not whiten them.
+- K-means uses k-means++ initialization and Lloyd updates, selecting the lowest SSE of20 initializations, seed42. Stop at identical assignments or squared center displacement no greater than1e-4 times the mean feature variance, with a300-iteration ceiling. Report convergence rather than concealing failed initializations.
+- For each k=2..6, compute silhouette on the same seeded5,000 discovery patients. Run30 subsamples of80% of discovery patients without replacement. Refit coverage selection, imputation, scaling, PCA, and K-means in every subsample. Compare with the original candidate's assignments on those same patients using adjusted Rand index.
+- Choose k by the lowest mean rank across higher silhouette, higher median stability ARI, and a larger smallest-cluster fraction. Use average ranks for tied values and lower k for a final tie. This makes all three planned criteria explicit without introducing outcome-based selection or an additional cutoff.
+- Freeze k, centers, and the three largest discovery profile contrasts before confirmation summaries. The largest discovery cluster is the profile-comparison reference. Cluster numbers are arbitrary identifiers.
+- Use1,000 patient bootstrap replicates for label proportions and selected median contrasts. These are exploratory intervals, not multiplicity-adjusted hypothesis tests. Label-proportion binomial resampling is mathematically equivalent to resampling patient outcome indicators within the cluster.
+- Compare the selected k in standardized original feature space and in a PCA space after median/IQR scaling. Reuse the primary selected variables and split. These limited sensitivities do not repeat model selection or the stability search.
+- NumPy2.2.6 and SciPy1.16.3 provide the numerical kernels. A scikit-learn installation attempt was blocked by network permissions. No permission bypass or external upload was used. Numerical tests compare PCA with an independent SVD and check K-means, silhouette, and ARI against hand-computable examples.
+- One initial ARI test compared floating-point values by exact equality. It differed by5.6e-17 from−0.5. The numerical expectation is unchanged; the assertion now allows1e-15 absolute roundoff.

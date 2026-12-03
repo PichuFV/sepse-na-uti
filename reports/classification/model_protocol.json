@@ -1,0 +1,83 @@
+{
+  "seed": 42,
+  "target": "First observed 0-to-1 challenge-label transition in the next 1–6 hours",
+  "unit": "Eligible patient-hour; all splits group entire patient records",
+  "internal_validation_fraction_of_discovery_patients": 0.2,
+  "stratification": "Source A/B and whether the eligible patient has any positive target hour",
+  "fit_row_cap": 250000,
+  "fit_sampling": "Uniform without replacement among internal-training hours, seed 43; identical sample for all models; no outcome oversampling",
+  "evaluation_rows": "All eligible internal-validation and confirmation hours; no row cap",
+  "preprocessing": "Fit on sampled internal-training hours only: median imputation (all-missing feature=0), fixed binary missingness indicator for every raw feature, then mean/standard-deviation scaling. No post-selection refit.",
+  "threshold_rule": "Maximize hourly validation F1 over unique predicted probabilities; exact ties choose the highest threshold. Predict positive when probability >= threshold.",
+  "model_selection": "No hyperparameter search. Comparison uses prespecified configurations; all three confirmation results are reported.",
+  "class_imbalance": "Balanced class weights for tree/forest; XGBoost scale_pos_weight=negative/positive fitting rows. Validation and confirmation preserve natural prevalence. Scores are not calibrated risk estimates.",
+  "parameters": {
+    "decision_tree": {
+      "criterion": "gini",
+      "max_depth": 5,
+      "min_samples_leaf": 100,
+      "class_weight": "balanced",
+      "random_state": 42
+    },
+    "random_forest": {
+      "n_estimators": 160,
+      "criterion": "gini",
+      "max_depth": 12,
+      "min_samples_leaf": 30,
+      "max_features": "sqrt",
+      "class_weight": "balanced",
+      "bootstrap": true,
+      "max_samples": 0.8,
+      "n_jobs": 4,
+      "random_state": 42
+    },
+    "xgboost": {
+      "n_estimators": 300,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "min_child_weight": 20,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 5.0,
+      "reg_alpha": 0.0,
+      "tree_method": "hist",
+      "max_bin": 256,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "importance_type": "total_gain",
+      "n_jobs": 4,
+      "random_state": 42
+    }
+  },
+  "threads": 4,
+  "importance": "Grouped normalized model-specific training split importance; no confirmation-based selection",
+  "uncertainty": "This module reports point estimates; patient-bootstrap uncertainty is evaluated independently from saved scores.",
+  "limitations": [
+    "The target is an observed label transition, not a validated clinical-onset endpoint.",
+    "Hourly observations within one patient are correlated; long stays contribute more training/evaluation hours.",
+    "Positive targets can be established with incomplete six-hour follow-up; negatives require all six hours, so retained outcomes are selected by observation availability.",
+    "The sample cap reduces fitting cost and excludes some training hours; all evaluation hours remain included.",
+    "Public A/B patient-held confirmation is not validation at an unseen hospital."
+  ],
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.1.2",
+    "joblib": "1.5.2"
+  },
+  "script_sha256": "0a76c3b669e2d47e6cf83ace636cc265afe2aace012506023aae18b3948dcd1f",
+  "dataset_metadata_sha256": "52c5cb5c04babdec49d07673758e8ceab64d0f153ed1681e7187839f4c578fd5",
+  "patient_split_sha256": "4b6779e4a22d3b2c5d0f35204b44789246083aa5bf90dea625ace3e99409258b",
+  "fitting_rows": 250000,
+  "fitting_patients": 22137,
+  "internal_training_rows_available": 729495,
+  "internal_training_patients": 22323,
+  "validation_patients": 5579,
+  "confirmation_patients": 12008,
+  "fit_positive_rows": 2706,
+  "fit_negative_rows": 247294,
+  "validation_rows": 181731,
+  "confirmation_rows": 388644
+}

@@ -1,0 +1,233 @@
+{
+  "method": "Apriori with a fixed positive consequent and at most two distinct-variable antecedent items",
+  "cohort": "First ICU day baseline, at least one later recorded hour, no positive label by hour 24",
+  "outcome": "Positive label observed later in the available record; unequal follow-up, not fixed-horizon risk",
+  "cohort_counts": [
+    {
+      "split": "discovery",
+      "source": "all",
+      "patients": 16251,
+      "positive": 808
+    },
+    {
+      "split": "discovery",
+      "source": "A",
+      "patients": 6838,
+      "positive": 416
+    },
+    {
+      "split": "discovery",
+      "source": "B",
+      "patients": 9413,
+      "positive": 392
+    },
+    {
+      "split": "confirmation",
+      "source": "all",
+      "patients": 6965,
+      "positive": 346
+    },
+    {
+      "split": "confirmation",
+      "source": "A",
+      "patients": 2931,
+      "positive": 178
+    },
+    {
+      "split": "confirmation",
+      "source": "B",
+      "patients": 4034,
+      "positive": 168
+    }
+  ],
+  "minimum_discovery_joint_count": 82,
+  "minimum_support_formula": "max(20, ceil(0.005 * discovery_N))",
+  "selected_physiological_variables": [
+    "HR",
+    "O2Sat",
+    "Temp",
+    "SBP",
+    "MAP",
+    "Resp",
+    "BUN",
+    "Calcium",
+    "Creatinine",
+    "Glucose",
+    "Magnesium",
+    "Potassium",
+    "Hct",
+    "Hgb",
+    "WBC",
+    "Platelets"
+  ],
+  "tertile_edges": {
+    "HR": [
+      76.0,
+      90.0
+    ],
+    "O2Sat": [
+      97.0,
+      99.0
+    ],
+    "Temp": [
+      36.585,
+      37.028333333333336
+    ],
+    "SBP": [
+      113.0,
+      130.5
+    ],
+    "MAP": [
+      76.0,
+      87.0
+    ],
+    "Resp": [
+      16.5,
+      19.58333333333303
+    ],
+    "BUN": [
+      13.0,
+      22.5
+    ],
+    "Calcium": [
+      8.0,
+      8.6
+    ],
+    "Creatinine": [
+      0.8,
+      1.165
+    ],
+    "Glucose": [
+      112.0,
+      138.0
+    ],
+    "Magnesium": [
+      1.9,
+      2.1
+    ],
+    "Potassium": [
+      3.8,
+      4.2
+    ],
+    "Hct": [
+      29.3,
+      34.6
+    ],
+    "Hgb": [
+      9.7,
+      11.5
+    ],
+    "WBC": [
+      8.2,
+      11.9
+    ],
+    "Platelets": [
+      163.5,
+      234.0
+    ]
+  },
+  "tertile_boundary_rule": "lower: x <= q1; middle: q1 < x <= q2; upper: x > q2; ties may leave a bin empty",
+  "missing_values": "Missing raw medians produce no physiological value item; no imputed item is used",
+  "observation_process_variables": [
+    "HR",
+    "O2Sat",
+    "Temp",
+    "SBP",
+    "MAP",
+    "DBP",
+    "Resp",
+    "EtCO2",
+    "BaseExcess",
+    "HCO3",
+    "FiO2",
+    "pH",
+    "PaCO2",
+    "SaO2",
+    "AST",
+    "BUN",
+    "Alkalinephos",
+    "Calcium",
+    "Chloride",
+    "Creatinine",
+    "Bilirubin_direct",
+    "Glucose",
+    "Lactate",
+    "Magnesium",
+    "Phosphate",
+    "Potassium",
+    "Bilirubin_total",
+    "TroponinI",
+    "Hct",
+    "Hgb",
+    "PTT",
+    "WBC",
+    "Fibrinogen",
+    "Platelets"
+  ],
+  "observation_process_items": "missing or observed for each of all physiological variables, in a separate search",
+  "selection": {
+    "top_n_per_family": 10,
+    "redundancy_filter": "Remove a pair when its discovery confidence is no greater than either singleton subset",
+    "ranking": [
+      "discovery lift descending",
+      "discovery joint count descending",
+      "antecedent name ascending"
+    ],
+    "minimum_lift": null,
+    "confirmation_filters": null,
+    "frozen_selection_sha256": "eb2ff700b9ffd290dd8107afe1b2c3942ffe5286c3f1a358a88f82ecc34ca38c"
+  },
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 42,
+    "interval": "95% percentile",
+    "method": "Multinomial resampling of four joint antecedent/outcome cells, equivalent to iid patient bootstrap",
+    "undefined_draws": "Omit undefined confidence/lift draws and report valid draw counts",
+    "scope": "Intervals condition on frozen item boundaries and selection; discovery intervals do not adjust for the rule search"
+  },
+  "complete_case_definition": "Restrict denominator and outcome prevalence to patients with all antecedent variables observed",
+  "families": {
+    "physiology": {
+      "items_tested": 48,
+      "qualifying_singletons": 48,
+      "pairs_tested_after_apriori_pruning": 1080,
+      "qualifying_pairs": 539,
+      "qualifying_candidates": 587,
+      "selected": 10,
+      "redundant_pairs_removed": 283,
+      "no_qualifying_rules": false
+    },
+    "observation_process": {
+      "items_tested": 68,
+      "qualifying_singletons": 51,
+      "pairs_tested_after_apriori_pruning": 1258,
+      "qualifying_pairs": 1144,
+      "qualifying_candidates": 1195,
+      "selected": 10,
+      "redundant_pairs_removed": 828,
+      "no_qualifying_rules": false
+    }
+  },
+  "limitations": [
+    "Observed-record associations depend on follow-up and measurement availability",
+    "Confirmation is internal to the public A/B data, not an unseen-hospital validation",
+    "Multiple discovery rules are screened; these are descriptive estimates, not multiplicity-adjusted hypothesis tests",
+    "No relaxed support threshold is used when rules do not qualify"
+  ],
+  "inputs": {
+    "features": {
+      "path": "derived\\primary_features.npz",
+      "sha256": "7f0e8968c76f30f2963a8a25bcf6c5fba51f3c856db77f696ce865c65deec6d4"
+    },
+    "preprocessing": {
+      "path": "reports\\features\\preprocessing.json",
+      "sha256": "e622ac25c26d9fc25c22eab643cc238c2c01e3bd39e84af654bc30ed64abc454"
+    }
+  },
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.2.6"
+  },
+  "raw_source_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+  "patient_split_sha256": "6ad34975417b13417f80265b34e08b403bf12f048cd60056296b9756a82f6e68"
+}

@@ -1,0 +1,239 @@
+{
+  "method": "Apriori with a fixed positive consequent and at most two distinct-variable antecedent items",
+  "cohort": "Consecutive ICU hours1..48 recorded, label0 through24; baseline features use only hours1..24",
+  "outcome": "first_positive_label_in_icu_hours_25_to_48",
+  "cohort_counts": [
+    {
+      "split": "discovery",
+      "source": "all",
+      "patients": 5466,
+      "positive": 100
+    },
+    {
+      "split": "discovery",
+      "source": "A",
+      "patients": 2411,
+      "positive": 48
+    },
+    {
+      "split": "discovery",
+      "source": "B",
+      "patients": 3055,
+      "positive": 52
+    },
+    {
+      "split": "confirmation",
+      "source": "all",
+      "patients": 2331,
+      "positive": 42
+    },
+    {
+      "split": "confirmation",
+      "source": "A",
+      "patients": 1022,
+      "positive": 19
+    },
+    {
+      "split": "confirmation",
+      "source": "B",
+      "patients": 1309,
+      "positive": 23
+    }
+  ],
+  "minimum_discovery_joint_count": 28,
+  "minimum_support_formula": "max(20, ceil(0.005 * discovery_N))",
+  "selected_physiological_variables": [
+    "HR",
+    "O2Sat",
+    "Temp",
+    "SBP",
+    "MAP",
+    "Resp",
+    "BUN",
+    "Calcium",
+    "Creatinine",
+    "Glucose",
+    "Magnesium",
+    "Potassium",
+    "Hct",
+    "Hgb",
+    "WBC",
+    "Platelets"
+  ],
+  "tertile_edges": {
+    "HR": [
+      76.5,
+      90.5
+    ],
+    "O2Sat": [
+      97.0,
+      99.0
+    ],
+    "Temp": [
+      36.585,
+      37.1
+    ],
+    "SBP": [
+      112.0,
+      130.0
+    ],
+    "MAP": [
+      75.22333333333331,
+      86.0
+    ],
+    "Resp": [
+      16.0,
+      20.0
+    ],
+    "BUN": [
+      14.0,
+      24.0
+    ],
+    "Calcium": [
+      7.9,
+      8.6
+    ],
+    "Creatinine": [
+      0.8,
+      1.2
+    ],
+    "Glucose": [
+      114.0,
+      139.5
+    ],
+    "Magnesium": [
+      1.9,
+      2.1
+    ],
+    "Potassium": [
+      3.8,
+      4.2
+    ],
+    "Hct": [
+      29.0,
+      34.2
+    ],
+    "Hgb": [
+      9.600000000000001,
+      11.4
+    ],
+    "WBC": [
+      8.466666666666663,
+      12.3
+    ],
+    "Platelets": [
+      163.0,
+      236.0
+    ]
+  },
+  "tertile_boundary_rule": "lower: x <= q1; middle: q1 < x <= q2; upper: x > q2; ties may leave a bin empty",
+  "missing_values": "Missing raw medians produce no physiological value item; no imputed item is used",
+  "observation_process_variables": [
+    "HR",
+    "O2Sat",
+    "Temp",
+    "SBP",
+    "MAP",
+    "DBP",
+    "Resp",
+    "EtCO2",
+    "BaseExcess",
+    "HCO3",
+    "FiO2",
+    "pH",
+    "PaCO2",
+    "SaO2",
+    "AST",
+    "BUN",
+    "Alkalinephos",
+    "Calcium",
+    "Chloride",
+    "Creatinine",
+    "Bilirubin_direct",
+    "Glucose",
+    "Lactate",
+    "Magnesium",
+    "Phosphate",
+    "Potassium",
+    "Bilirubin_total",
+    "TroponinI",
+    "Hct",
+    "Hgb",
+    "PTT",
+    "WBC",
+    "Fibrinogen",
+    "Platelets"
+  ],
+  "observation_process_items": "missing or observed for each of all physiological variables, in a separate search",
+  "selection": {
+    "top_n_per_family": 10,
+    "redundancy_filter": "Remove a pair when its discovery confidence is no greater than either singleton subset",
+    "ranking": [
+      "discovery lift descending",
+      "discovery joint count descending",
+      "antecedent name ascending"
+    ],
+    "minimum_lift": null,
+    "confirmation_filters": null,
+    "frozen_selection_sha256": "949bac70d6f9395d8a76d5bcdc225de0c354f1c467289b818f3f3d294ebf4004"
+  },
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 42,
+    "interval": "95% percentile",
+    "method": "Multinomial resampling of four joint antecedent/outcome cells, equivalent to iid patient bootstrap",
+    "undefined_draws": "Omit undefined confidence/lift draws and report valid draw counts",
+    "scope": "Intervals condition on frozen item boundaries and selection; discovery intervals do not adjust for the rule search"
+  },
+  "complete_case_definition": "Restrict denominator and outcome prevalence to patients with all antecedent variables observed",
+  "families": {
+    "physiology": {
+      "items_tested": 48,
+      "qualifying_singletons": 37,
+      "pairs_tested_after_apriori_pruning": 640,
+      "qualifying_pairs": 2,
+      "qualifying_candidates": 39,
+      "selected": 10,
+      "redundant_pairs_removed": 2,
+      "no_qualifying_rules": false
+    },
+    "observation_process": {
+      "items_tested": 68,
+      "qualifying_singletons": 46,
+      "pairs_tested_after_apriori_pruning": 1023,
+      "qualifying_pairs": 854,
+      "qualifying_candidates": 900,
+      "selected": 10,
+      "redundant_pairs_removed": 539,
+      "no_qualifying_rules": false
+    }
+  },
+  "limitations": [
+    "The cohort selects longer recorded stays and excludes first positives in hours25–38 because positive records contain at most10 positive rows",
+    "The endpoint and population differ from the primary analysis; later positives beyond48 count as horizon-negative",
+    "Internal confirmation and exploratory percentile intervals do not establish external validity or multiplicity-adjusted significance",
+    "No discovery threshold is relaxed when no rule qualifies"
+  ],
+  "inputs": {
+    "features": {
+      "path": "derived/secondary/horizon48/features.npz",
+      "sha256": "f7d06ba67ef61208b9578bc3acfbf1fdc67cb652e56bfc08593e8d4855e34f94"
+    },
+    "preprocessing": {
+      "path": "reports/secondary/horizon48/preprocessing.json",
+      "sha256": "d07b1a1872395968cbbd0c6e690afbb300fb3f25ac54ee520920cce0ce7c8b05"
+    }
+  },
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.2.6"
+  },
+  "raw_source_manifest_sha256": "15703baf9b00003e3bbbc814c7bd78e95f85761cc29a93ace4ae66b38d95c241",
+  "patient_split_sha256": "6ad34975417b13417f80265b34e08b403bf12f048cd60056296b9756a82f6e68",
+  "_publication": {
+    "source_sha256": "ee5e1c3ba032353104fe748dcdac705be2cc8c35f5623c1160289cef9682dbab",
+    "changes": [
+      "Replaced two absolute workstation input paths with project-relative provenance paths."
+    ]
+  }
+}
